@@ -1,0 +1,436 @@
+﻿# protocol/FormattedMessage.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/FormattedMessage.java`
+
+## Types
+
+### class `FormattedMessage`
+
+```java
+public class FormattedMessage
+```
+
+#### Fields
+
+- `int arrLen`
+- `< arrLen`
+- `MaybeBool bold`  
+  _public_
+- `FormattedMessage[] children`  
+  _public_
+- `int childrenCount`
+- `< childrenCount`
+- `int childrenCount`
+- `< childrenCount`
+- `int childrenOffset`
+- `int childrenOffsetSlot`
+- `int childrenSize`
+- `String color`  
+  _public_
+- `int colorLen`
+- `int colorLen`
+- `int colorOffset`
+- `int colorOffsetSlot`
+- `FormattedMessage copy`
+- `return copy`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int elemPos`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `MaybeBool italic`  
+  _public_
+- `String key`
+- `String key`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyVarLen`
+- `int keyVarLen`
+- `String link`  
+  _public_
+- `int linkLen`
+- `int linkLen`
+- `int linkOffset`
+- `int linkOffsetSlot`
+- `FormattedMessage> m`
+- `boolean markupEnabled`  
+  _public_
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `String messageId`  
+  _public_
+- `int messageIdLen`
+- `int messageIdLen`
+- `int messageIdOffset`
+- `int messageIdOffsetSlot`
+- `FormattedMessage> messageParams`
+- `int messageParamsCount`
+- `< messageParamsCount`
+- `int messageParamsCount`
+- `< messageParamsCount`
+- `int messageParamsOffset`
+- `int messageParamsOffsetSlot`
+- `int messageParamsSize`
+- `MaybeBool monospace`  
+  _public_
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte nullBits`
+- `byte nullBits`
+- `byte nullBits`
+- `byte nullBits`
+- `FormattedMessage obj`
+- `return obj`
+- `FormattedMessage other`
+- `ParamValue> params`
+- `int paramsCount`
+- `< paramsCount`
+- `int paramsCount`
+- `< paramsCount`
+- `int paramsOffset`
+- `int paramsOffsetSlot`
+- `int paramsSize`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `String rawText`  
+  _public_
+- `int rawTextLen`
+- `int rawTextLen`
+- `int rawTextOffset`
+- `int rawTextOffsetSlot`
+- `int result`
+- `return result`
+- `int size`
+- `return size`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int startPos`
+- `ValidationResult structResult`
+- `return true`
+- `MaybeBool underlined`  
+  _public_
+- `ParamValue val`
+- `FormattedMessage val`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("Children", childrenCount, 4096000)`
+- **ctor** `arrayTooLong("Children", this.children.length, 4096000)`
+- **method** `FormattedMessage clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos2)`
+- **ctor** `computeBytesConsumed(buf, pos3)`
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSizeWithTypeId()`
+- **method** `FormattedMessage deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `dictionaryTooLarge("Params", paramsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("MessageParams", messageParamsCount, 4096000)`
+- **ctor** `duplicateKey("params", key)`
+- **ctor** `duplicateKey("messageParams", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 34 bytes")`
+- **ctor** `error("Invalid offset for RawText")`
+- **ctor** `error("Offset out of bounds for RawText")`
+- **ctor** `error("Invalid string length for RawText")`
+- **ctor** `error("RawText exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading RawText")`
+- **ctor** `error("Invalid offset for MessageId")`
+- **ctor** `error("Offset out of bounds for MessageId")`
+- **ctor** `error("Invalid string length for MessageId")`
+- **ctor** `error("MessageId exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading MessageId")`
+- **ctor** `error("Invalid offset for Children")`
+- **ctor** `error("Offset out of bounds for Children")`
+- **ctor** `error("Invalid array count for Children")`
+- **ctor** `error("Children exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Params")`
+- **ctor** `error("Offset out of bounds for Params")`
+- **ctor** `error("Invalid dictionary count for Params")`
+- **ctor** `error("Params exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for MessageParams")`
+- **ctor** `error("Offset out of bounds for MessageParams")`
+- **ctor** `error("Invalid dictionary count for MessageParams")`
+- **ctor** `error("MessageParams exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for Color")`
+- **ctor** `error("Offset out of bounds for Color")`
+- **ctor** `error("Invalid string length for Color")`
+- **ctor** `error("Color exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Color")`
+- **ctor** `error("Invalid offset for Link")`
+- **ctor** `error("Offset out of bounds for Link")`
+- **ctor** `error("Invalid string length for Link")`
+- **ctor** `error("Link exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Link")`
+- **ctor** `for(int i = 0; i < childrenCount; i++)`
+- **ctor** `for(int i = 0; i < paramsCount; i++)`
+- **ctor** `for(int i = 0; i < messageParamsCount; i++)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < childrenCount; i++)`
+- **ctor** `for(int i = 0; i < paramsCount; i++)`
+- **ctor** `for(int i = 0; i < messageParamsCount; i++)`
+- **method** `public FormattedMessage(@Nullable String rawText, @Nullable String messageId, @Nullable FormattedMessage[] children, @Nullable Map<String, ParamValue> params, @Nullable Map<String, FormattedMessage> messageParams, @Nullable String color, @Nonnull MaybeBool bold, @Nonnull MaybeBool italic, @Nonnull MaybeBool monospace, @Nonnull MaybeBool underlined, @Nullable String link, boolean markupEnabled)`
+- **method** `public FormattedMessage(@Nonnull FormattedMessage other)`
+- **method** `new FormattedMessage()`
+- **method** `new FormattedMessage()`
+- **method** `public FormattedMessage()`
+- **ctor** `getByte(offset)`
+- **ctor** `getByte(offset)`
+- **ctor** `getByte(offset)`
+- **ctor** `getIntLE(offset + 6)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **ctor** `getIntLE(offset + 30)`
+- **ctor** `getIntLE(offset + 6)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **ctor** `getIntLE(offset + 30)`
+- **ctor** `getIntLE(offset + 6)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **ctor** `getIntLE(offset + 30)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.rawText)`
+- **ctor** `hashCode(this.messageId)`
+- **ctor** `hashCode(this.params)`
+- **ctor** `hashCode(this.messageParams)`
+- **ctor** `hashCode(this.color)`
+- **ctor** `hashCode(this.bold)`
+- **ctor** `hashCode(this.italic)`
+- **ctor** `hashCode(this.monospace)`
+- **ctor** `hashCode(this.underlined)`
+- **ctor** `hashCode(this.link)`
+- **ctor** `hashCode(this.markupEnabled)`
+- **ctor** `if(this.rawText != null)`
+- **ctor** `if(this.messageId != null)`
+- **ctor** `if(this.children != null)`
+- **ctor** `if(this.color != null)`
+- **ctor** `if(this.link != null)`
+- **ctor** `if(this.children != null)`
+- **ctor** `if(this.params != null)`
+- **ctor** `if(this.messageParams != null)`
+- **ctor** `if(rawTextOffset < 0)`
+- **ctor** `if(rawTextLen < 0)`
+- **ctor** `if(rawTextLen > 4096000)`
+- **ctor** `if(messageIdOffset < 0)`
+- **ctor** `if(messageIdLen < 0)`
+- **ctor** `if(messageIdLen > 4096000)`
+- **ctor** `if(childrenOffset < 0)`
+- **ctor** `if(childrenCount < 0)`
+- **ctor** `if(childrenCount > 4096000)`
+- **ctor** `if(paramsOffset < 0)`
+- **ctor** `if(paramsCount < 0)`
+- **ctor** `if(paramsCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(messageParamsOffset < 0)`
+- **ctor** `if(messageParamsCount < 0)`
+- **ctor** `if(messageParamsCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(colorOffset < 0)`
+- **ctor** `if(colorLen < 0)`
+- **ctor** `if(colorLen > 4096000)`
+- **ctor** `if(linkOffset < 0)`
+- **ctor** `if(linkLen < 0)`
+- **ctor** `if(linkLen > 4096000)`
+- **ctor** `if(this.messageParams != null)`
+- **ctor** `if(obj instanceof FormattedMessage)`
+- **ctor** `length(buf, varPos2)`
+- **ctor** `length(buf, varPos3)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos4)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, pos2)`
+- **ctor** `length(buf, pos3)`
+- **ctor** `length(buf, pos4)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("RawText", rawTextLen)`
+- **ctor** `negativeLength("MessageId", messageIdLen)`
+- **ctor** `negativeLength("Children", childrenCount)`
+- **ctor** `negativeLength("Params", paramsCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("MessageParams", messageParamsCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("Color", colorLen)`
+- **ctor** `negativeLength("Link", linkLen)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos5)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos5)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readVarString(buf, varPos0, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos1, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, varPos5, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos6, PacketIO.UTF8)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serializeWithTypeId(buf)`
+- **ctor** `setIntLE(rawTextOffsetSlot, -1)`
+- **ctor** `setIntLE(messageIdOffsetSlot, -1)`
+- **ctor** `setIntLE(childrenOffsetSlot, -1)`
+- **ctor** `setIntLE(paramsOffsetSlot, -1)`
+- **ctor** `setIntLE(messageParamsOffsetSlot, -1)`
+- **ctor** `setIntLE(colorOffsetSlot, -1)`
+- **ctor** `setIntLE(linkOffsetSlot, -1)`
+- **ctor** `stringSize(this.rawText)`
+- **ctor** `stringSize(this.messageId)`
+- **ctor** `stringSize(this.color)`
+- **ctor** `stringSize(this.link)`
+- **ctor** `stringTooLong("RawText", rawTextLen, 4096000)`
+- **ctor** `stringTooLong("MessageId", messageIdLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `stringTooLong("Color", colorLen, 4096000)`
+- **ctor** `stringTooLong("Link", linkLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `write(buf, this.children.length)`
+- **ctor** `writeByte(nullBits)`
+- **ctor** `writeByte(this.markupEnabled ? 1 : 0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeVarString(buf, this.rawText, 4096000)`
+- **ctor** `writeVarString(buf, this.messageId, 4096000)`
+- **ctor** `writeVarString(buf, this.color, 4096000)`
+- **ctor** `writeVarString(buf, this.link, 4096000)`
+

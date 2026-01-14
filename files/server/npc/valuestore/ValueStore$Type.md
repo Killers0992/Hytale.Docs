@@ -1,0 +1,5 @@
+﻿# server/npc/valuestore/ValueStore$Type.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/npc/valuestore/ValueStore$Type.java`
+
+_No top-level types found (parser is best-effort)._

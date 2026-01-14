@@ -1,0 +1,402 @@
+﻿# protocol/WieldingInteraction.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/WieldingInteraction.java`
+
+## Types
+
+### class `WieldingInteraction`
+
+```java
+public class WieldingInteraction extends ChargingInteraction /* */
+```
+
+#### Fields
+
+- `AngledWielding angledWielding`  
+  _public_
+- `int arrLen`
+- `DamageEffects blockedEffects`  
+  _public_
+- `int blockedEffectsOffset`
+- `int blockedEffectsOffsetSlot`
+- `ValidationResult blockedEffectsResult`
+- `int cameraOffset`
+- `int cameraOffsetSlot`
+- `ValidationResult cameraResult`
+- `int chargedNextCount`
+- `< chargedNextCount`
+- `int chargedNextCount`
+- `< chargedNextCount`
+- `int chargedNextOffset`
+- `int chargedNextOffsetSlot`
+- `WieldingInteraction copy`
+- `return copy`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int effectsOffset`
+- `int effectsOffsetSlot`
+- `ValidationResult effectsResult`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `int forksCount`
+- `< forksCount`
+- `int forksCount`
+- `< forksCount`
+- `int forksOffset`
+- `int forksOffsetSlot`
+- `boolean hasModifiers`  
+  _public_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `GameMode key`
+- `float key`
+- `InteractionType key`
+- `InteractionSettings> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `WieldingInteraction obj`
+- `return obj`
+- `WieldingInteraction other`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int result`
+- `return result`
+- `int rulesOffset`
+- `int rulesOffsetSlot`
+- `ValidationResult rulesResult`
+- `int settingsCount`
+- `< settingsCount`
+- `int settingsCount`
+- `< settingsCount`
+- `int settingsOffset`
+- `int settingsOffsetSlot`
+- `int size`
+- `return size`
+- `int startPos`
+- `int tagsCount`
+- `< tagsCount`
+- `int tagsCount`
+- `int tagsOffset`
+- `int tagsOffsetSlot`
+- `return true`
+- `InteractionSettings val`
+- `int val`
+- `int val`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("Tags", tagsCount, 4096000)`
+- **ctor** `arrayTooLong("Tags", this.tags.length, 4096000)`
+- **method** `WieldingInteraction clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos0)`
+- **ctor** `computeBytesConsumed(buf, pos1)`
+- **ctor** `computeBytesConsumed(buf, pos2)`
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `WieldingInteraction deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, offset + 28)`
+- **ctor** `deserialize(buf, offset + 49)`
+- **ctor** `deserialize(buf, varPos0)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, varPos2)`
+- **ctor** `deserialize(buf, varPos4)`
+- **ctor** `deserialize(buf, varPos7)`
+- **ctor** `dictionaryTooLarge("Settings", settingsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("ChargedNext", chargedNextCount, 4096000)`
+- **ctor** `dictionaryTooLarge("Forks", forksCount, 4096000)`
+- **ctor** `duplicateKey("settings", key)`
+- **ctor** `duplicateKey("forks", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 90 bytes")`
+- **ctor** `error("Invalid offset for Effects")`
+- **ctor** `error("Offset out of bounds for Effects")`
+- **ctor** `error("Invalid offset for Settings")`
+- **ctor** `error("Offset out of bounds for Settings")`
+- **ctor** `error("Invalid dictionary count for Settings")`
+- **ctor** `error("Settings exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Rules")`
+- **ctor** `error("Offset out of bounds for Rules")`
+- **ctor** `error("Invalid offset for Tags")`
+- **ctor** `error("Offset out of bounds for Tags")`
+- **ctor** `error("Invalid array count for Tags")`
+- **ctor** `error("Tags exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Tags")`
+- **ctor** `error("Invalid offset for Camera")`
+- **ctor** `error("Offset out of bounds for Camera")`
+- **ctor** `error("Invalid offset for ChargedNext")`
+- **ctor** `error("Offset out of bounds for ChargedNext")`
+- **ctor** `error("Invalid dictionary count for ChargedNext")`
+- **ctor** `error("ChargedNext exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for Forks")`
+- **ctor** `error("Offset out of bounds for Forks")`
+- **ctor** `error("Invalid dictionary count for Forks")`
+- **ctor** `error("Forks exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for BlockedEffects")`
+- **ctor** `error("Offset out of bounds for BlockedEffects")`
+- **ctor** `for(int i = 0; i < settingsCount; i++)`
+- **ctor** `for(int i = 0; i < tagsCount; i++)`
+- **ctor** `for(int i = 0; i < chargedNextCount; i++)`
+- **ctor** `for(int i = 0; i < forksCount; i++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < settingsCount; i++)`
+- **ctor** `for(int i = 0; i < chargedNextCount; i++)`
+- **ctor** `for(int i = 0; i < forksCount; i++)`
+- **ctor** `getFloatLE(offset + 3)`
+- **ctor** `getFloatLE(offset + 7)`
+- **ctor** `getFloatLE(offset + 20)`
+- **ctor** `getFloatLE(offset + 24)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getIntLE(offset + 12)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(varPos3 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 86)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(offset + 86)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(offset + 86)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.waitForDataFrom)`
+- **ctor** `hashCode(this.effects)`
+- **ctor** `hashCode(this.horizontalSpeedMultiplier)`
+- **ctor** `hashCode(this.runTime)`
+- **ctor** `hashCode(this.cancelOnItemChange)`
+- **ctor** `hashCode(this.settings)`
+- **ctor** `hashCode(this.rules)`
+- **ctor** `hashCode(this.tags)`
+- **ctor** `hashCode(this.camera)`
+- **ctor** `hashCode(this.failed)`
+- **ctor** `hashCode(this.allowIndefiniteHold)`
+- **ctor** `hashCode(this.displayProgress)`
+- **ctor** `hashCode(this.cancelOnOtherClick)`
+- **ctor** `hashCode(this.failOnDamage)`
+- **ctor** `hashCode(this.mouseSensitivityAdjustmentTarget)`
+- **ctor** `hashCode(this.mouseSensitivityAdjustmentDuration)`
+- **ctor** `hashCode(this.chargedNext)`
+- **ctor** `hashCode(this.forks)`
+- **ctor** `hashCode(this.chargingDelay)`
+- **ctor** `hashCode(this.blockedEffects)`
+- **ctor** `hashCode(this.hasModifiers)`
+- **ctor** `hashCode(this.angledWielding)`
+- **ctor** `if(this.chargingDelay != null)`
+- **ctor** `if(this.angledWielding != null)`
+- **ctor** `if(this.effects != null)`
+- **ctor** `if(this.rules != null)`
+- **ctor** `if(this.tags != null)`
+- **ctor** `if(this.camera != null)`
+- **ctor** `if(this.blockedEffects != null)`
+- **ctor** `if(effectsOffset < 0)`
+- **ctor** `if(settingsOffset < 0)`
+- **ctor** `if(settingsCount < 0)`
+- **ctor** `if(settingsCount > 4096000)`
+- **ctor** `if(rulesOffset < 0)`
+- **ctor** `if(tagsOffset < 0)`
+- **ctor** `if(tagsCount < 0)`
+- **ctor** `if(tagsCount > 4096000)`
+- **ctor** `if(cameraOffset < 0)`
+- **ctor** `if(chargedNextOffset < 0)`
+- **ctor** `if(chargedNextCount < 0)`
+- **ctor** `if(chargedNextCount > 4096000)`
+- **ctor** `if(forksOffset < 0)`
+- **ctor** `if(forksCount < 0)`
+- **ctor** `if(forksCount > 4096000)`
+- **ctor** `if(blockedEffectsOffset < 0)`
+- **ctor** `if(this.settings != null)`
+- **ctor** `if(obj instanceof WieldingInteraction)`
+- **ctor** `length(buf, varPos1)`
+- **ctor** `length(buf, varPos3)`
+- **ctor** `length(buf, varPos5)`
+- **ctor** `length(buf, varPos6)`
+- **ctor** `length(buf, pos1)`
+- **ctor** `length(buf, pos5)`
+- **ctor** `length(buf, pos6)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("Settings", settingsCount)`
+- **ctor** `negativeLength("Tags", tagsCount)`
+- **ctor** `negativeLength("ChargedNext", chargedNextCount)`
+- **ctor** `negativeLength("Forks", forksCount)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, varPos5)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos5)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buffer, offset, 2)`
+- **method** `int serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(effectsOffsetSlot, -1)`
+- **ctor** `setIntLE(settingsOffsetSlot, -1)`
+- **ctor** `setIntLE(rulesOffsetSlot, -1)`
+- **ctor** `setIntLE(tagsOffsetSlot, -1)`
+- **ctor** `setIntLE(cameraOffsetSlot, -1)`
+- **ctor** `setIntLE(chargedNextOffsetSlot, -1)`
+- **ctor** `setIntLE(forksOffsetSlot, -1)`
+- **ctor** `setIntLE(blockedEffectsOffsetSlot, -1)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **method** `public WieldingInteraction(@Nonnull WaitForDataFrom waitForDataFrom, @Nullable InteractionEffects effects, float horizontalSpeedMultiplier, float runTime, boolean cancelOnItemChange, @Nullable Map<GameMode, InteractionSettings> settings, @Nullable InteractionRules rules, @Nullable int[] tags, @Nullable InteractionCameraSettings camera, int failed, boolean allowIndefiniteHold, boolean displayProgress, boolean cancelOnOtherClick, boolean failOnDamage, float mouseSensitivityAdjustmentTarget, float mouseSensitivityAdjustmentDuration, @Nullable Map<Float, Integer> chargedNext, @Nullable Map<InteractionType, Integer> forks, @Nullable ChargingDelay chargingDelay, @Nullable DamageEffects blockedEffects, boolean hasModifiers, @Nullable AngledWielding angledWielding)`
+- **method** `public WieldingInteraction()`
+- **method** `public WieldingInteraction(@Nonnull WieldingInteraction other)`
+- **method** `new WieldingInteraction()`
+- **method** `new WieldingInteraction()`
+- **ctor** `write(buf, this.tags.length)`
+- **ctor** `writeByte(this.cancelOnItemChange ? 1 : 0)`
+- **ctor** `writeByte(this.allowIndefiniteHold ? 1 : 0)`
+- **ctor** `writeByte(this.displayProgress ? 1 : 0)`
+- **ctor** `writeByte(this.cancelOnOtherClick ? 1 : 0)`
+- **ctor** `writeByte(this.failOnDamage ? 1 : 0)`
+- **ctor** `writeByte(this.hasModifiers ? 1 : 0)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeFloatLE(this.horizontalSpeedMultiplier)`
+- **ctor** `writeFloatLE(this.runTime)`
+- **ctor** `writeFloatLE(this.mouseSensitivityAdjustmentTarget)`
+- **ctor** `writeFloatLE(this.mouseSensitivityAdjustmentDuration)`
+- **ctor** `writeIntLE(this.failed)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeZero(20)`
+- **ctor** `writeZero(9)`
+

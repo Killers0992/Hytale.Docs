@@ -1,0 +1,274 @@
+﻿# server/core/prefab/config/SelectionPrefabSerializer.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/core/prefab/config/SelectionPrefabSerializer.java`
+
+## Types
+
+### class `SelectionPrefabSerializer`
+
+```java
+public class SelectionPrefabSerializer
+```
+
+#### Fields
+
+- `BsonDocument aDoc`
+- `BsonDocument aDoc`
+- `int anchorX`
+- `int anchorY`
+- `int anchorZ`
+- `BlockType> assetMap`
+- `Fluid> assetMap`
+- `BlockType> assetMap`
+- `BsonDocument bDoc`
+- `BsonDocument bDoc`
+- `int blockId`
+- `int blockIdVersion`
+- `String> blockMigration`
+- `BlockMigration> blockMigrationMap`
+- `BlockState> blockStateClass`
+- `BsonValue blocksValue`
+- `String blockTypeKey`
+- `String blockTypeStr`
+- `BsonArray bsonArray`
+- `BsonArray bsonArray`
+- `BsonDocument bsonDocument`
+- `Entity> codec`
+- `Comparator<BsonDocument> COMPARE_BLOCK_POSITION`  
+  _final_
+- `BlockState> componentType`
+- `Entity> constructor`
+- `BsonArray contentOut`
+- `BsonInt32 DEFAULT_FILLER_VALUE`  
+  _final_
+- `BsonInt32 DEFAULT_ROTATION_VALUE`  
+  _final_
+- `BsonInt32 DEFAULT_SUPPORT_VALUE`  
+  _final_
+- `int end`
+- `int end`
+- `int end`
+- `int end`
+- `int end`
+- `int endOfName`
+- `BsonArray entities`
+- `BsonArray entities`
+- `BsonValue entitiesValues`
+- `Entity entity`
+- `Entity> entityType`
+- `String entityTypeStr`
+- `int entityVersion`
+- `BsonValue entityVersionValue`
+- `ExtraInfo extraInto`
+- `int filler`
+- `int fillerX`
+- `int fillerY`
+- `int fillerZ`
+- `int firstComma`
+- `BsonArray fluidContentOut`
+- `int fluidId`
+- `byte fluidLevel`
+- `Fluid> fluidMap`
+- `String fluidName`
+- `BsonValue fluidsValue`
+- `Holder<ChunkStore> holder`
+- `return holder`
+- `Holder<ChunkStore> holder1`
+- `return holder1`
+- `int i`
+- `int i`
+- `int i`
+- `BsonDocument innerObj`
+- `BsonDocument innerObj`
+- `BsonDocument innerObj`
+- `BsonDocument innerObj`
+- `boolean legacyStripName`
+- `BlockMigration migration`
+- `return null`
+- `BsonDocument out`
+- `return out`
+- `Rotation pitch`
+- `Fluid.ConversionResult result`
+- `Rotation roll`
+- `int rotation`
+- `int secondComma`
+- `BlockSelection selection`
+- `return selection`
+- `int start`
+- `int start`
+- `int start`
+- `int start`
+- `int start`
+- `BsonValue stateValue`
+- `BsonValue stateValue`
+- `int support`
+- `BlockState t`
+- `String type`
+- `UnknownComponents unknownComponents`
+- `UnknownComponents<ChunkStore> unknownComponents`
+- `int v`
+- `int version`
+- `int VERSION`  
+  _final_
+- `BsonValue versionValue`
+- `int worldVersion`
+- `int worldVersion`
+- `return worldVersion`
+- `Holder<ChunkStore> wrapper`
+- `int x`
+- `int x`
+- `int y`
+- `int y`
+- `Rotation yaw`
+- `int z`
+- `int z`
+
+#### Methods / Constructors
+
+- **ctor** `addBlockAtLocalPos(x, y, z, blockId, rotation, filler, support, wrapper)`
+- **ctor** `addFluidAtLocalPos(x, y, z, result.fluidId, result.fluidLevel)`
+- **ctor** `addFluidAtLocalPos(x, y, z, fluidId, fluidLevel)`
+- **ctor** `andThen(migration::getMigration)`
+- **ctor** `apply(blockTypeKey)`
+- **ctor** `apply(null)`
+- **ctor** `asArray()`
+- **ctor** `asArray()`
+- **ctor** `asArray()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **ctor** `asDocument()`
+- **method** `new BlockSelection()`
+- **method** `new BsonArray()`
+- **method** `new BsonArray()`
+- **method** `new BsonArray()`
+- **method** `new BsonDocument()`
+- **method** `new BsonDocument()`
+- **method** `new BsonDocument()`
+- **method** `new BsonInt32(0)`
+- **method** `new BsonInt32(0)`
+- **method** `new BsonInt32(0)`
+- **ctor** `catch(Throwable t)`
+- **ctor** `catch(com.hypixel.hytale.codec.lookup.ACodecMapCodec.UnknownIdException unknownIdException)`
+- **ctor** `compare(aDoc, bDoc)`
+- **ctor** `compare(aDoc, bDoc)`
+- **ctor** `convertBlockToFluid(blockTypeStr)`
+- **method** `BlockSelection deserialize(@Nonnull BsonDocument doc)`  
+  _static_
+- **ctor** `for(int i = 0; i < bsonArray.size()`
+- **ctor** `for(int i = 0; i < bsonArray.size()`
+- **ctor** `for(int i = 0; i < entities.size()`
+- **ctor** `get("version")`
+- **ctor** `get("entityVersion")`
+- **ctor** `get("blocks")`
+- **ctor** `get("state")`
+- **ctor** `get("components")`
+- **ctor** `get("fluids")`
+- **ctor** `get("entities")`
+- **ctor** `get()`
+- **ctor** `getAssetMap()`
+- **ctor** `getAssetMap()`
+- **ctor** `getAssetMap()`
+- **ctor** `getAssetMap()`
+- **ctor** `getAssetMap()`
+- **ctor** `getBlockIdOrUnknown(assetMap, blockTypeKey, "Failed to find block '%s' in unknown legacy prefab!", new Object[] { blockTypeStr })`
+- **ctor** `getClass(entityTypeStr)`
+- **ctor** `getClassFor(type)`
+- **ctor** `getCodec(entityType)`
+- **ctor** `getComponentType(blockStateClass)`
+- **ctor** `getConstructor(entityType)`
+- **ctor** `getFluidIdOrUnknown(assetMap, fluidName, "Failed to find fluid '%s' in unknown legacy prefab!", new Object[] { fluidName })`
+- **ctor** `getNow(document, extraInto)`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `if(blockMigration == null)`
+- **ctor** `if(blocksValue != null)`
+- **ctor** `if(version <= 4)`
+- **ctor** `if(result != null)`
+- **ctor** `if(version >= 6)`
+- **ctor** `if(version >= 7)`
+- **ctor** `if(version >= 8)`
+- **ctor** `if(legacyStripName)`
+- **ctor** `if(endOfName != -1)`
+- **ctor** `if(version <= 2)`
+- **ctor** `if(stateValue != null)`
+- **ctor** `if(stateValue != null)`
+- **ctor** `if(version < 4)`
+- **ctor** `if(fluidsValue != null)`
+- **ctor** `if(entitiesValues != null)`
+- **ctor** `if(version <= 1)`
+- **ctor** `if(worldVersion > 23)`
+- **ctor** `if(entityType == null)`
+- **ctor** `if(blockStateClass != null)`
+- **method** `new IllegalArgumentException("Prefab version is too old: " + version)`
+- **method** `new IllegalArgumentException("Prefab version is too new: " + version + " by expected 8")`
+- **method** `new IllegalArgumentException("Invalid filler metadata! Missing comma")`
+- **method** `new IllegalArgumentException("Invalid filler metadata! Missing second comma")`
+- **method** `new IllegalArgumentException("WorldChunk version old format! Update!")`
+- **method** `new IllegalArgumentException("WorldChunk version is newer than we understand! Version: " + worldVersion + ", Latest Version: 23")`
+- **ctor** `index(yaw, pitch, roll)`
+- **ctor** `indexOf('|', start)`
+- **ctor** `indexOf(',', start)`
+- **ctor** `indexOf(',', firstComma + 1)`
+- **ctor** `indexOf('|', start)`
+- **ctor** `indexOf('|', start)`
+- **ctor** `indexOf('|', start)`
+- **ctor** `indexOf('|', start)`
+- **ctor** `indexOf('|')`
+- **method** `Holder<EntityStore> legacyEntityDecode(@Nonnull BsonDocument document, int version)`  
+  _static_
+- **method** `Holder<ChunkStore> legacyStateDecode(@Nonnull BsonDocument document)`  
+  _static_
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `log("Exception when loading entity state %s", bsonDocument)`
+- **ctor** `newHolder()`
+- **ctor** `newHolder()`
+- **ctor** `pack(fillerX, fillerY, fillerZ)`
+- **ctor** `parseInt(blockTypeStr, start, end, 10)`
+- **ctor** `parseInt(blockTypeStr, start, firstComma, 10)`
+- **ctor** `parseInt(blockTypeStr, firstComma + 1, secondComma, 10)`
+- **ctor** `parseInt(blockTypeStr, secondComma + 1, end, 10)`
+- **method** `int readWorldVersion(@Nonnull BsonDocument document)`  
+  _static_
+- **ctor** `requireNonNull(migration)`
+- **ctor** `requireNonNull(migration)`
+- **ctor** `requireNonNull(prefab, "null prefab")`
+- **ctor** `requireNonNull(codec, "Unable to create entity because there is no associated codec")`
+- **method** `BsonDocument serialize(@Nonnull BlockSelection prefab)`  
+  _static_
+- **ctor** `setAnchor(anchorX, anchorY, anchorZ)`
+- **ctor** `substring(0, endOfName)`
+- **ctor** `toHolder()`
+- **method** `new UnknownComponents()`
+- **method** `new UnknownComponents()`
+- **ctor** `while(migration != null)`
+

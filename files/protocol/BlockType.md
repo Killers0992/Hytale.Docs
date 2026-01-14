@@ -1,0 +1,1216 @@
+﻿# protocol/BlockType.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/BlockType.java`
+
+## Types
+
+### class `BlockType`
+
+```java
+public class BlockType
+```
+
+#### Fields
+
+- `int al`
+- `< al`
+- `int al`
+- `< al`
+- `int ambientSoundEventIndex`  
+  _public_
+- `int arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `int arrLen`
+- `Bench bench`  
+  _public_
+- `int benchOffset`
+- `int benchOffsetSlot`
+- `ValidationResult benchResult`
+- `Tint biomeTint`  
+  _public_
+- `String blockBreakingDecalId`  
+  _public_
+- `int blockBreakingDecalIdLen`
+- `int blockBreakingDecalIdLen`
+- `int blockBreakingDecalIdOffset`
+- `int blockBreakingDecalIdOffsetSlot`
+- `String blockParticleSetId`  
+  _public_
+- `int blockParticleSetIdLen`
+- `int blockParticleSetIdLen`
+- `int blockParticleSetIdOffset`
+- `int blockParticleSetIdOffsetSlot`
+- `int blockSoundSetIndex`  
+  _public_
+- `BlockSupportsRequiredForType blockSupportsRequiredFor`  
+  _public_
+- `ConnectedBlockRuleSet connectedBlockRuleSet`  
+  _public_
+- `int connectedBlockRuleSetOffset`
+- `int connectedBlockRuleSetOffsetSlot`
+- `ValidationResult connectedBlockRuleSetResult`
+- `BlockType copy`
+- `return copy`
+- `ShadingMode cubeShadingMode`  
+  _public_
+- `String cubeSideMaskTexture`  
+  _public_
+- `int cubeSideMaskTextureLen`
+- `int cubeSideMaskTextureLen`
+- `int cubeSideMaskTextureOffset`
+- `int cubeSideMaskTextureOffsetSlot`
+- `BlockTextures[] cubeTextures`  
+  _public_
+- `int cubeTexturesCount`
+- `< cubeTexturesCount`
+- `int cubeTexturesCount`
+- `< cubeTexturesCount`
+- `int cubeTexturesOffset`
+- `int cubeTexturesOffsetSlot`
+- `int cubeTexturesSize`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `ModelDisplay display`  
+  _public_
+- `int displayOffset`
+- `int displayOffsetSlot`
+- `ValidationResult displayResult`
+- `DrawType drawType`  
+  _public_
+- `int elemPos`
+- `int elemPos`
+- `int elemPos`
+- `int elemPos`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset10`
+- `int fieldOffset11`
+- `int fieldOffset12`
+- `int fieldOffset13`
+- `int fieldOffset14`
+- `int fieldOffset15`
+- `int fieldOffset16`
+- `int fieldOffset17`
+- `int fieldOffset18`
+- `int fieldOffset19`
+- `int fieldOffset2`
+- `int fieldOffset20`
+- `int fieldOffset21`
+- `int fieldOffset22`
+- `int fieldOffset23`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int fieldOffset9`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `BlockFlags flags`  
+  _public_
+- `BlockGathering gathering`  
+  _public_
+- `int gatheringOffset`
+- `int gatheringOffsetSlot`
+- `ValidationResult gatheringResult`
+- `int group`  
+  _public_
+- `int hitbox`  
+  _public_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `boolean ignoreSupportWhenPlaced`  
+  _public_
+- `String interactionHint`  
+  _public_
+- `int interactionHintLen`
+- `int interactionHintLen`
+- `int interactionHintOffset`
+- `int interactionHintOffsetSlot`
+- `int interactionHitbox`  
+  _public_
+- `Integer> interactions`
+- `int interactionsCount`
+- `< interactionsCount`
+- `int interactionsCount`
+- `< interactionsCount`
+- `int interactionsOffset`
+- `int interactionsOffsetSlot`
+- `String item`  
+  _public_
+- `int itemLen`
+- `int itemLen`
+- `int itemOffset`
+- `int itemOffsetSlot`
+- `BlockNeighbor key`
+- `BlockNeighbor key`
+- `InteractionType key`
+- `String key`
+- `int keyLen`
+- `int keyLen`
+- `int keyVarLen`
+- `ColorLight light`  
+  _public_
+- `boolean looping`  
+  _public_
+- `RequiredBlockFaceSupport[]> m`
+- `BlockFaceSupport[]> m`
+- `BlockMaterial material`  
+  _public_
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `int maxSupportDistance`  
+  _public_
+- `String model`  
+  _public_
+- `String modelAnimation`  
+  _public_
+- `int modelAnimationLen`
+- `int modelAnimationLen`
+- `int modelAnimationOffset`
+- `int modelAnimationOffsetSlot`
+- `int modelLen`
+- `int modelLen`
+- `int modelOffset`
+- `int modelOffsetSlot`
+- `float modelScale`  
+  _public_
+- `ModelTexture[] modelTexture`  
+  _public_
+- `int modelTextureCount`
+- `< modelTextureCount`
+- `int modelTextureCount`
+- `< modelTextureCount`
+- `int modelTextureOffset`
+- `int modelTextureOffsetSlot`
+- `int modelTextureSize`
+- `BlockMovementSettings movementSettings`  
+  _public_
+- `String name`  
+  _public_
+- `int nameLen`
+- `int nameLen`
+- `int nameOffset`
+- `int nameOffsetSlot`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `BlockType obj`
+- `return obj`
+- `Opacity opacity`  
+  _public_
+- `BlockType other`
+- `Color particleColor`  
+  _public_
+- `ModelParticle[] particles`  
+  _public_
+- `int particlesCount`
+- `< particlesCount`
+- `int particlesCount`
+- `< particlesCount`
+- `int particlesOffset`
+- `int particlesOffsetSlot`
+- `int particlesSize`
+- `BlockPlacementSettings placementSettings`  
+  _public_
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos10`
+- `int pos11`
+- `int pos12`
+- `int pos13`
+- `int pos14`
+- `int pos15`
+- `int pos16`
+- `int pos17`
+- `int pos18`
+- `int pos19`
+- `int pos2`
+- `int pos20`
+- `int pos21`
+- `int pos22`
+- `int pos23`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int pos9`
+- `RailConfig rail`  
+  _public_
+- `int railOffset`
+- `int railOffsetSlot`
+- `ValidationResult railResult`
+- `RandomRotation randomRotation`  
+  _public_
+- `boolean requiresAlphaBlending`  
+  _public_
+- `int result`
+- `return result`
+- `Rotation rotationYawPlacementOffset`  
+  _public_
+- `ShaderType[] shaderEffect`  
+  _public_
+- `int shaderEffectCount`
+- `< shaderEffectCount`
+- `int shaderEffectCount`
+- `int shaderEffectOffset`
+- `int shaderEffectOffsetSlot`
+- `int size`
+- `return size`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int startPos`
+- `Integer> states`
+- `int statesCount`
+- `< statesCount`
+- `int statesCount`
+- `< statesCount`
+- `int statesOffset`
+- `int statesOffsetSlot`
+- `int statesSize`
+- `ValidationResult structResult`
+- `ValidationResult structResult`
+- `ValidationResult structResult`
+- `RequiredBlockFaceSupport[]> support`
+- `int supportCount`
+- `< supportCount`
+- `int supportCount`
+- `< supportCount`
+- `BlockFaceSupport[]> supporting`
+- `int supportingCount`
+- `< supportingCount`
+- `int supportingCount`
+- `< supportingCount`
+- `int supportingOffset`
+- `int supportingOffsetSlot`
+- `int supportingSize`
+- `int supportOffset`
+- `int supportOffsetSlot`
+- `int supportSize`
+- `int[] tagIndexes`  
+  _public_
+- `int tagIndexesCount`
+- `< tagIndexesCount`
+- `int tagIndexesCount`
+- `int tagIndexesOffset`
+- `int tagIndexesOffsetSlot`
+- `Tint tint`  
+  _public_
+- `String transitionTexture`  
+  _public_
+- `int transitionTextureLen`
+- `int transitionTextureLen`
+- `int transitionTextureOffset`
+- `int transitionTextureOffsetSlot`
+- `int[] transitionToGroups`  
+  _public_
+- `int transitionToGroupsCount`
+- `< transitionToGroupsCount`
+- `int transitionToGroupsCount`
+- `int transitionToGroupsOffset`
+- `int transitionToGroupsOffsetSlot`
+- `int transitionToTag`  
+  _public_
+- `return true`
+- `boolean unknown`  
+  _public_
+- `RequiredBlockFaceSupport[] val`
+- `BlockFaceSupport[] val`
+- `int val`
+- `int val`
+- `int valIdx`
+- `int valIdx`
+- `int valLen`
+- `< valLen`
+- `int valLen`
+- `< valLen`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrIdx`
+- `int valueArrIdx`
+- `int valVarLen`
+- `int valVarLen`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `VariantRotation variantRotation`  
+  _public_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos10`
+- `int varPos11`
+- `int varPos12`
+- `int varPos13`
+- `int varPos14`
+- `int varPos15`
+- `int varPos16`
+- `int varPos17`
+- `int varPos18`
+- `int varPos19`
+- `int varPos2`
+- `int varPos20`
+- `int varPos21`
+- `int varPos22`
+- `int varPos23`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+- `int varPos9`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("ShaderEffect", shaderEffectCount, 4096000)`
+- **ctor** `arrayTooLong("ModelTexture", modelTextureCount, 4096000)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("CubeTextures", cubeTexturesCount, 4096000)`
+- **ctor** `arrayTooLong("Particles", particlesCount, 4096000)`
+- **ctor** `arrayTooLong("TransitionToGroups", transitionToGroupsCount, 4096000)`
+- **ctor** `arrayTooLong("TagIndexes", tagIndexesCount, 4096000)`
+- **ctor** `arrayTooLong("ShaderEffect", this.shaderEffect.length, 4096000)`
+- **ctor** `arrayTooLong("ModelTexture", this.modelTexture.length, 4096000)`
+- **ctor** `arrayTooLong("CubeTextures", this.cubeTextures.length, 4096000)`
+- **ctor** `arrayTooLong("Particles", this.particles.length, 4096000)`
+- **ctor** `arrayTooLong("TransitionToGroups", this.transitionToGroups.length, 4096000)`
+- **ctor** `arrayTooLong("TagIndexes", this.tagIndexes.length, 4096000)`
+- **method** `public BlockType(@Nullable String item, @Nullable String name, boolean unknown, @Nonnull DrawType drawType, @Nonnull BlockMaterial material, @Nonnull Opacity opacity, @Nullable ShaderType[] shaderEffect, int hitbox, int interactionHitbox, @Nullable String model, @Nullable ModelTexture[] modelTexture, float modelScale, @Nullable String modelAnimation, boolean looping, int maxSupportDistance, @Nonnull BlockSupportsRequiredForType blockSupportsRequiredFor, @Nullable Map<BlockNeighbor, RequiredBlockFaceSupport[]> support, @Nullable Map<BlockNeighbor, BlockFaceSupport[]> supporting, boolean requiresAlphaBlending, @Nullable BlockTextures[] cubeTextures, @Nullable String cubeSideMaskTexture, @Nonnull ShadingMode cubeShadingMode, @Nonnull RandomRotation randomRotation, @Nonnull VariantRotation variantRotation, @Nonnull Rotation rotationYawPlacementOffset, int blockSoundSetIndex, int ambientSoundEventIndex, @Nullable ModelParticle[] particles, @Nullable String blockParticleSetId, @Nullable String blockBreakingDecalId, @Nullable Color particleColor, @Nullable ColorLight light, @Nullable Tint tint, @Nullable Tint biomeTint, int group, @Nullable String transitionTexture, @Nullable int[] transitionToGroups, @Nullable BlockMovementSettings movementSettings, @Nullable BlockFlags flags, @Nullable String interactionHint, @Nullable BlockGathering gathering, @Nullable BlockPlacementSettings placementSettings, @Nullable ModelDisplay display, @Nullable RailConfig rail, boolean ignoreSupportWhenPlaced, @Nullable Map<InteractionType, Integer> interactions, @Nullable Map<String, Integer> states, int transitionToTag, @Nullable int[] tagIndexes, @Nullable Bench bench, @Nullable ConnectedBlockRuleSet connectedBlockRuleSet)`
+- **method** `public BlockType(@Nonnull BlockType other)`
+- **method** `new BlockType()`
+- **method** `new BlockType()`
+- **method** `public BlockType()`
+- **method** `BlockType clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buf, pos6)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buf, pos8)`
+- **ctor** `computeBytesConsumed(buf, pos10)`
+- **ctor** `computeBytesConsumed(buf, pos16)`
+- **ctor** `computeBytesConsumed(buf, pos17)`
+- **ctor** `computeBytesConsumed(buf, pos18)`
+- **ctor** `computeBytesConsumed(buf, pos22)`
+- **ctor** `computeBytesConsumed(buf, pos23)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `BlockType deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, offset + 39)`
+- **ctor** `deserialize(buf, offset + 42)`
+- **ctor** `deserialize(buf, offset + 46)`
+- **ctor** `deserialize(buf, offset + 70)`
+- **ctor** `deserialize(buf, offset + 98)`
+- **ctor** `deserialize(buf, offset + 140)`
+- **ctor** `deserialize(buf, offset + 142)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, varPos16)`
+- **ctor** `deserialize(buf, varPos17)`
+- **ctor** `deserialize(buf, varPos18)`
+- **ctor** `deserialize(buf, varPos22)`
+- **ctor** `deserialize(buf, varPos23)`
+- **ctor** `dictionaryTooLarge("Support", supportCount, 4096000)`
+- **ctor** `dictionaryTooLarge("Supporting", supportingCount, 4096000)`
+- **ctor** `dictionaryTooLarge("Interactions", interactionsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("States", statesCount, 4096000)`
+- **ctor** `duplicateKey("support", key)`
+- **ctor** `duplicateKey("supporting", key)`
+- **ctor** `duplicateKey("interactions", key)`
+- **ctor** `duplicateKey("states", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 259 bytes")`
+- **ctor** `error("Invalid offset for Item")`
+- **ctor** `error("Offset out of bounds for Item")`
+- **ctor** `error("Invalid string length for Item")`
+- **ctor** `error("Item exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Item")`
+- **ctor** `error("Invalid offset for Name")`
+- **ctor** `error("Offset out of bounds for Name")`
+- **ctor** `error("Invalid string length for Name")`
+- **ctor** `error("Name exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Name")`
+- **ctor** `error("Invalid offset for ShaderEffect")`
+- **ctor** `error("Offset out of bounds for ShaderEffect")`
+- **ctor** `error("Invalid array count for ShaderEffect")`
+- **ctor** `error("ShaderEffect exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading ShaderEffect")`
+- **ctor** `error("Invalid offset for Model")`
+- **ctor** `error("Offset out of bounds for Model")`
+- **ctor** `error("Invalid string length for Model")`
+- **ctor** `error("Model exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Model")`
+- **ctor** `error("Invalid offset for ModelTexture")`
+- **ctor** `error("Offset out of bounds for ModelTexture")`
+- **ctor** `error("Invalid array count for ModelTexture")`
+- **ctor** `error("ModelTexture exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for ModelAnimation")`
+- **ctor** `error("Offset out of bounds for ModelAnimation")`
+- **ctor** `error("Invalid string length for ModelAnimation")`
+- **ctor** `error("ModelAnimation exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading ModelAnimation")`
+- **ctor** `error("Invalid offset for Support")`
+- **ctor** `error("Offset out of bounds for Support")`
+- **ctor** `error("Invalid dictionary count for Support")`
+- **ctor** `error("Support exceeds max length 4096000")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for Supporting")`
+- **ctor** `error("Offset out of bounds for Supporting")`
+- **ctor** `error("Invalid dictionary count for Supporting")`
+- **ctor** `error("Supporting exceeds max length 4096000")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for CubeTextures")`
+- **ctor** `error("Offset out of bounds for CubeTextures")`
+- **ctor** `error("Invalid array count for CubeTextures")`
+- **ctor** `error("CubeTextures exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for CubeSideMaskTexture")`
+- **ctor** `error("Offset out of bounds for CubeSideMaskTexture")`
+- **ctor** `error("Invalid string length for CubeSideMaskTexture")`
+- **ctor** `error("CubeSideMaskTexture exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading CubeSideMaskTexture")`
+- **ctor** `error("Invalid offset for Particles")`
+- **ctor** `error("Offset out of bounds for Particles")`
+- **ctor** `error("Invalid array count for Particles")`
+- **ctor** `error("Particles exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for BlockParticleSetId")`
+- **ctor** `error("Offset out of bounds for BlockParticleSetId")`
+- **ctor** `error("Invalid string length for BlockParticleSetId")`
+- **ctor** `error("BlockParticleSetId exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading BlockParticleSetId")`
+- **ctor** `error("Invalid offset for BlockBreakingDecalId")`
+- **ctor** `error("Offset out of bounds for BlockBreakingDecalId")`
+- **ctor** `error("Invalid string length for BlockBreakingDecalId")`
+- **ctor** `error("BlockBreakingDecalId exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading BlockBreakingDecalId")`
+- **ctor** `error("Invalid offset for TransitionTexture")`
+- **ctor** `error("Offset out of bounds for TransitionTexture")`
+- **ctor** `error("Invalid string length for TransitionTexture")`
+- **ctor** `error("TransitionTexture exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading TransitionTexture")`
+- **ctor** `error("Invalid offset for TransitionToGroups")`
+- **ctor** `error("Offset out of bounds for TransitionToGroups")`
+- **ctor** `error("Invalid array count for TransitionToGroups")`
+- **ctor** `error("TransitionToGroups exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading TransitionToGroups")`
+- **ctor** `error("Invalid offset for InteractionHint")`
+- **ctor** `error("Offset out of bounds for InteractionHint")`
+- **ctor** `error("Invalid string length for InteractionHint")`
+- **ctor** `error("InteractionHint exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading InteractionHint")`
+- **ctor** `error("Invalid offset for Gathering")`
+- **ctor** `error("Offset out of bounds for Gathering")`
+- **ctor** `error("Invalid offset for Display")`
+- **ctor** `error("Offset out of bounds for Display")`
+- **ctor** `error("Invalid offset for Rail")`
+- **ctor** `error("Offset out of bounds for Rail")`
+- **ctor** `error("Invalid offset for Interactions")`
+- **ctor** `error("Offset out of bounds for Interactions")`
+- **ctor** `error("Invalid dictionary count for Interactions")`
+- **ctor** `error("Interactions exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for States")`
+- **ctor** `error("Offset out of bounds for States")`
+- **ctor** `error("Invalid dictionary count for States")`
+- **ctor** `error("States exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for TagIndexes")`
+- **ctor** `error("Offset out of bounds for TagIndexes")`
+- **ctor** `error("Invalid array count for TagIndexes")`
+- **ctor** `error("TagIndexes exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading TagIndexes")`
+- **ctor** `error("Invalid offset for Bench")`
+- **ctor** `error("Offset out of bounds for Bench")`
+- **ctor** `error("Invalid offset for ConnectedBlockRuleSet")`
+- **ctor** `error("Offset out of bounds for ConnectedBlockRuleSet")`
+- **ctor** `for(int i = 0; i < shaderEffectCount; i++)`
+- **ctor** `for(int i = 0; i < modelTextureCount; i++)`
+- **ctor** `for(int i = 0; i < supportCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < supportingCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < cubeTexturesCount; i++)`
+- **ctor** `for(int i = 0; i < particlesCount; i++)`
+- **ctor** `for(int i = 0; i < transitionToGroupsCount; i++)`
+- **ctor** `for(int i = 0; i < interactionsCount; i++)`
+- **ctor** `for(int i = 0; i < statesCount; i++)`
+- **ctor** `for(int i = 0; i < tagIndexesCount; i++)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < modelTextureCount; i++)`
+- **ctor** `for(int i = 0; i < supportCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < supportingCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < cubeTexturesCount; i++)`
+- **ctor** `for(int i = 0; i < particlesCount; i++)`
+- **ctor** `for(int i = 0; i < interactionsCount; i++)`
+- **ctor** `for(int i = 0; i < statesCount; i++)`
+- **ctor** `getFloatLE(offset + 16)`
+- **ctor** `getIntLE(offset + 8)`
+- **ctor** `getIntLE(offset + 12)`
+- **ctor** `getIntLE(offset + 21)`
+- **ctor** `getIntLE(offset + 31)`
+- **ctor** `getIntLE(offset + 35)`
+- **ctor** `getIntLE(offset + 94)`
+- **ctor** `getIntLE(offset + 159)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **ctor** `getIntLE(offset + 211)`
+- **ctor** `getIntLE(offset + 215)`
+- **ctor** `getIntLE(offset + 219)`
+- **ctor** `getIntLE(varPos14 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 223)`
+- **ctor** `getIntLE(offset + 227)`
+- **ctor** `getIntLE(offset + 231)`
+- **ctor** `getIntLE(offset + 235)`
+- **ctor** `getIntLE(offset + 239)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 243)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 247)`
+- **ctor** `getIntLE(varPos21 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 251)`
+- **ctor** `getIntLE(offset + 255)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **ctor** `getIntLE(offset + 211)`
+- **ctor** `getIntLE(offset + 215)`
+- **ctor** `getIntLE(offset + 219)`
+- **ctor** `getIntLE(offset + 223)`
+- **ctor** `getIntLE(offset + 227)`
+- **ctor** `getIntLE(offset + 231)`
+- **ctor** `getIntLE(offset + 235)`
+- **ctor** `getIntLE(offset + 239)`
+- **ctor** `getIntLE(offset + 243)`
+- **ctor** `getIntLE(offset + 247)`
+- **ctor** `getIntLE(offset + 251)`
+- **ctor** `getIntLE(offset + 255)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **ctor** `getIntLE(offset + 211)`
+- **ctor** `getIntLE(offset + 215)`
+- **ctor** `getIntLE(offset + 219)`
+- **ctor** `getIntLE(offset + 223)`
+- **ctor** `getIntLE(offset + 227)`
+- **ctor** `getIntLE(offset + 231)`
+- **ctor** `getIntLE(offset + 235)`
+- **ctor** `getIntLE(offset + 239)`
+- **ctor** `getIntLE(offset + 243)`
+- **ctor** `getIntLE(offset + 247)`
+- **ctor** `getIntLE(offset + 251)`
+- **ctor** `getIntLE(offset + 255)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.item)`
+- **ctor** `hashCode(this.name)`
+- **ctor** `hashCode(this.unknown)`
+- **ctor** `hashCode(this.drawType)`
+- **ctor** `hashCode(this.material)`
+- **ctor** `hashCode(this.opacity)`
+- **ctor** `hashCode(this.hitbox)`
+- **ctor** `hashCode(this.interactionHitbox)`
+- **ctor** `hashCode(this.model)`
+- **ctor** `hashCode(this.modelScale)`
+- **ctor** `hashCode(this.modelAnimation)`
+- **ctor** `hashCode(this.looping)`
+- **ctor** `hashCode(this.maxSupportDistance)`
+- **ctor** `hashCode(this.blockSupportsRequiredFor)`
+- **ctor** `hashCode(this.support)`
+- **ctor** `hashCode(this.supporting)`
+- **ctor** `hashCode(this.requiresAlphaBlending)`
+- **ctor** `hashCode(this.cubeSideMaskTexture)`
+- **ctor** `hashCode(this.cubeShadingMode)`
+- **ctor** `hashCode(this.randomRotation)`
+- **ctor** `hashCode(this.variantRotation)`
+- **ctor** `hashCode(this.rotationYawPlacementOffset)`
+- **ctor** `hashCode(this.blockSoundSetIndex)`
+- **ctor** `hashCode(this.ambientSoundEventIndex)`
+- **ctor** `hashCode(this.blockParticleSetId)`
+- **ctor** `hashCode(this.blockBreakingDecalId)`
+- **ctor** `hashCode(this.particleColor)`
+- **ctor** `hashCode(this.light)`
+- **ctor** `hashCode(this.tint)`
+- **ctor** `hashCode(this.biomeTint)`
+- **ctor** `hashCode(this.group)`
+- **ctor** `hashCode(this.transitionTexture)`
+- **ctor** `hashCode(this.transitionToGroups)`
+- **ctor** `hashCode(this.movementSettings)`
+- **ctor** `hashCode(this.flags)`
+- **ctor** `hashCode(this.interactionHint)`
+- **ctor** `hashCode(this.gathering)`
+- **ctor** `hashCode(this.placementSettings)`
+- **ctor** `hashCode(this.display)`
+- **ctor** `hashCode(this.rail)`
+- **ctor** `hashCode(this.ignoreSupportWhenPlaced)`
+- **ctor** `hashCode(this.interactions)`
+- **ctor** `hashCode(this.states)`
+- **ctor** `hashCode(this.transitionToTag)`
+- **ctor** `hashCode(this.tagIndexes)`
+- **ctor** `hashCode(this.bench)`
+- **ctor** `hashCode(this.connectedBlockRuleSet)`
+- **ctor** `if(this.particleColor != null)`
+- **ctor** `if(this.light != null)`
+- **ctor** `if(this.tint != null)`
+- **ctor** `if(this.biomeTint != null)`
+- **ctor** `if(this.movementSettings != null)`
+- **ctor** `if(this.flags != null)`
+- **ctor** `if(this.placementSettings != null)`
+- **ctor** `if(this.item != null)`
+- **ctor** `if(this.name != null)`
+- **ctor** `if(this.shaderEffect != null)`
+- **ctor** `if(this.model != null)`
+- **ctor** `if(this.modelTexture != null)`
+- **ctor** `if(this.modelAnimation != null)`
+- **ctor** `if(this.cubeTextures != null)`
+- **ctor** `if(this.cubeSideMaskTexture != null)`
+- **ctor** `if(this.particles != null)`
+- **ctor** `if(this.blockParticleSetId != null)`
+- **ctor** `if(this.blockBreakingDecalId != null)`
+- **ctor** `if(this.transitionTexture != null)`
+- **ctor** `if(this.transitionToGroups != null)`
+- **ctor** `if(this.interactionHint != null)`
+- **ctor** `if(this.gathering != null)`
+- **ctor** `if(this.display != null)`
+- **ctor** `if(this.rail != null)`
+- **ctor** `if(this.tagIndexes != null)`
+- **ctor** `if(this.bench != null)`
+- **ctor** `if(this.connectedBlockRuleSet != null)`
+- **ctor** `if(this.modelTexture != null)`
+- **ctor** `if(this.support != null)`
+- **ctor** `if(this.supporting != null)`
+- **ctor** `if(this.cubeTextures != null)`
+- **ctor** `if(this.particles != null)`
+- **ctor** `if(this.states != null)`
+- **ctor** `if(itemOffset < 0)`
+- **ctor** `if(itemLen < 0)`
+- **ctor** `if(itemLen > 4096000)`
+- **ctor** `if(nameOffset < 0)`
+- **ctor** `if(nameLen < 0)`
+- **ctor** `if(nameLen > 4096000)`
+- **ctor** `if(shaderEffectOffset < 0)`
+- **ctor** `if(shaderEffectCount < 0)`
+- **ctor** `if(shaderEffectCount > 4096000)`
+- **ctor** `if(modelOffset < 0)`
+- **ctor** `if(modelLen < 0)`
+- **ctor** `if(modelLen > 4096000)`
+- **ctor** `if(modelTextureOffset < 0)`
+- **ctor** `if(modelTextureCount < 0)`
+- **ctor** `if(modelTextureCount > 4096000)`
+- **ctor** `if(modelAnimationOffset < 0)`
+- **ctor** `if(modelAnimationLen < 0)`
+- **ctor** `if(modelAnimationLen > 4096000)`
+- **ctor** `if(supportOffset < 0)`
+- **ctor** `if(supportCount < 0)`
+- **ctor** `if(supportCount > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(supportingOffset < 0)`
+- **ctor** `if(supportingCount < 0)`
+- **ctor** `if(supportingCount > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(cubeTexturesOffset < 0)`
+- **ctor** `if(cubeTexturesCount < 0)`
+- **ctor** `if(cubeTexturesCount > 4096000)`
+- **ctor** `if(cubeSideMaskTextureOffset < 0)`
+- **ctor** `if(cubeSideMaskTextureLen < 0)`
+- **ctor** `if(cubeSideMaskTextureLen > 4096000)`
+- **ctor** `if(particlesOffset < 0)`
+- **ctor** `if(particlesCount < 0)`
+- **ctor** `if(particlesCount > 4096000)`
+- **ctor** `if(blockParticleSetIdOffset < 0)`
+- **ctor** `if(blockParticleSetIdLen < 0)`
+- **ctor** `if(blockParticleSetIdLen > 4096000)`
+- **ctor** `if(blockBreakingDecalIdOffset < 0)`
+- **ctor** `if(blockBreakingDecalIdLen < 0)`
+- **ctor** `if(blockBreakingDecalIdLen > 4096000)`
+- **ctor** `if(transitionTextureOffset < 0)`
+- **ctor** `if(transitionTextureLen < 0)`
+- **ctor** `if(transitionTextureLen > 4096000)`
+- **ctor** `if(transitionToGroupsOffset < 0)`
+- **ctor** `if(transitionToGroupsCount < 0)`
+- **ctor** `if(transitionToGroupsCount > 4096000)`
+- **ctor** `if(interactionHintOffset < 0)`
+- **ctor** `if(interactionHintLen < 0)`
+- **ctor** `if(interactionHintLen > 4096000)`
+- **ctor** `if(gatheringOffset < 0)`
+- **ctor** `if(displayOffset < 0)`
+- **ctor** `if(railOffset < 0)`
+- **ctor** `if(interactionsOffset < 0)`
+- **ctor** `if(interactionsCount < 0)`
+- **ctor** `if(interactionsCount > 4096000)`
+- **ctor** `if(statesOffset < 0)`
+- **ctor** `if(statesCount < 0)`
+- **ctor** `if(statesCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(tagIndexesOffset < 0)`
+- **ctor** `if(tagIndexesCount < 0)`
+- **ctor** `if(tagIndexesCount > 4096000)`
+- **ctor** `if(benchOffset < 0)`
+- **ctor** `if(connectedBlockRuleSetOffset < 0)`
+- **ctor** `if(this.support != null)`
+- **ctor** `if(this.supporting != null)`
+- **ctor** `if(obj instanceof BlockType)`
+- **ctor** `length(buf, varPos2)`
+- **ctor** `length(buf, varPos4)`
+- **ctor** `length(buf, varPos6)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos7)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos8)`
+- **ctor** `length(buf, varPos10)`
+- **ctor** `length(buf, varPos14)`
+- **ctor** `length(buf, varPos19)`
+- **ctor** `length(buf, varPos20)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos21)`
+- **ctor** `length(buf, pos4)`
+- **ctor** `length(buf, pos6)`
+- **ctor** `length(buf, pos7)`
+- **ctor** `length(buf, pos8)`
+- **ctor** `length(buf, pos10)`
+- **ctor** `length(buf, pos19)`
+- **ctor** `length(buf, pos20)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("Item", itemLen)`
+- **ctor** `negativeLength("Name", nameLen)`
+- **ctor** `negativeLength("ShaderEffect", shaderEffectCount)`
+- **ctor** `negativeLength("Model", modelLen)`
+- **ctor** `negativeLength("ModelTexture", modelTextureCount)`
+- **ctor** `negativeLength("ModelAnimation", modelAnimationLen)`
+- **ctor** `negativeLength("Support", supportCount)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("Supporting", supportingCount)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("CubeTextures", cubeTexturesCount)`
+- **ctor** `negativeLength("CubeSideMaskTexture", cubeSideMaskTextureLen)`
+- **ctor** `negativeLength("Particles", particlesCount)`
+- **ctor** `negativeLength("BlockParticleSetId", blockParticleSetIdLen)`
+- **ctor** `negativeLength("BlockBreakingDecalId", blockBreakingDecalIdLen)`
+- **ctor** `negativeLength("TransitionTexture", transitionTextureLen)`
+- **ctor** `negativeLength("TransitionToGroups", transitionToGroupsCount)`
+- **ctor** `negativeLength("InteractionHint", interactionHintLen)`
+- **ctor** `negativeLength("Interactions", interactionsCount)`
+- **ctor** `negativeLength("States", statesCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("TagIndexes", tagIndexesCount)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, varPos5)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, varPos9)`
+- **ctor** `peek(buf, varPos10)`
+- **ctor** `peek(buf, varPos11)`
+- **ctor** `peek(buf, varPos12)`
+- **ctor** `peek(buf, varPos13)`
+- **ctor** `peek(buf, varPos14)`
+- **ctor** `peek(buf, varPos15)`
+- **ctor** `peek(buf, varPos19)`
+- **ctor** `peek(buf, varPos20)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos21)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos5)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buf, pos9)`
+- **ctor** `peek(buf, pos10)`
+- **ctor** `peek(buf, pos11)`
+- **ctor** `peek(buf, pos12)`
+- **ctor** `peek(buf, pos13)`
+- **ctor** `peek(buf, pos14)`
+- **ctor** `peek(buf, pos15)`
+- **ctor** `peek(buf, pos19)`
+- **ctor** `peek(buf, pos20)`
+- **ctor** `peek(buf, pos20)`
+- **ctor** `peek(buf, pos21)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 4)`
+- **ctor** `readBytes(buf, offset, 4)`
+- **ctor** `readBytes(buffer, offset, 4)`
+- **ctor** `readVarString(buf, varPos0, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos1, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos3, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos5, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos9, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos11, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos12, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos13, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos15, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, dictPos)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(itemOffsetSlot, -1)`
+- **ctor** `setIntLE(nameOffsetSlot, -1)`
+- **ctor** `setIntLE(shaderEffectOffsetSlot, -1)`
+- **ctor** `setIntLE(modelOffsetSlot, -1)`
+- **ctor** `setIntLE(modelTextureOffsetSlot, -1)`
+- **ctor** `setIntLE(modelAnimationOffsetSlot, -1)`
+- **ctor** `setIntLE(supportOffsetSlot, -1)`
+- **ctor** `setIntLE(supportingOffsetSlot, -1)`
+- **ctor** `setIntLE(cubeTexturesOffsetSlot, -1)`
+- **ctor** `setIntLE(cubeSideMaskTextureOffsetSlot, -1)`
+- **ctor** `setIntLE(particlesOffsetSlot, -1)`
+- **ctor** `setIntLE(blockParticleSetIdOffsetSlot, -1)`
+- **ctor** `setIntLE(blockBreakingDecalIdOffsetSlot, -1)`
+- **ctor** `setIntLE(transitionTextureOffsetSlot, -1)`
+- **ctor** `setIntLE(transitionToGroupsOffsetSlot, -1)`
+- **ctor** `setIntLE(interactionHintOffsetSlot, -1)`
+- **ctor** `setIntLE(gatheringOffsetSlot, -1)`
+- **ctor** `setIntLE(displayOffsetSlot, -1)`
+- **ctor** `setIntLE(railOffsetSlot, -1)`
+- **ctor** `setIntLE(interactionsOffsetSlot, -1)`
+- **ctor** `setIntLE(statesOffsetSlot, -1)`
+- **ctor** `setIntLE(tagIndexesOffsetSlot, -1)`
+- **ctor** `setIntLE(benchOffsetSlot, -1)`
+- **ctor** `setIntLE(connectedBlockRuleSetOffsetSlot, -1)`
+- **ctor** `stringSize(this.item)`
+- **ctor** `stringSize(this.name)`
+- **ctor** `stringSize(this.model)`
+- **ctor** `stringSize(this.modelAnimation)`
+- **ctor** `stringSize(this.cubeSideMaskTexture)`
+- **ctor** `stringSize(this.blockParticleSetId)`
+- **ctor** `stringSize(this.blockBreakingDecalId)`
+- **ctor** `stringSize(this.transitionTexture)`
+- **ctor** `stringSize(this.interactionHint)`
+- **ctor** `stringTooLong("Item", itemLen, 4096000)`
+- **ctor** `stringTooLong("Name", nameLen, 4096000)`
+- **ctor** `stringTooLong("Model", modelLen, 4096000)`
+- **ctor** `stringTooLong("ModelAnimation", modelAnimationLen, 4096000)`
+- **ctor** `stringTooLong("CubeSideMaskTexture", cubeSideMaskTextureLen, 4096000)`
+- **ctor** `stringTooLong("BlockParticleSetId", blockParticleSetIdLen, 4096000)`
+- **ctor** `stringTooLong("BlockBreakingDecalId", blockBreakingDecalIdLen, 4096000)`
+- **ctor** `stringTooLong("TransitionTexture", transitionTextureLen, 4096000)`
+- **ctor** `stringTooLong("InteractionHint", interactionHintLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `sum()`
+- **ctor** `sum()`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `write(buf, this.shaderEffect.length)`
+- **ctor** `write(buf, this.modelTexture.length)`
+- **ctor** `write(buf, this.cubeTextures.length)`
+- **ctor** `write(buf, this.particles.length)`
+- **ctor** `write(buf, this.transitionToGroups.length)`
+- **ctor** `write(buf, this.tagIndexes.length)`
+- **ctor** `writeByte(this.unknown ? 1 : 0)`
+- **ctor** `writeByte(this.looping ? 1 : 0)`
+- **ctor** `writeByte(this.requiresAlphaBlending ? 1 : 0)`
+- **ctor** `writeByte(this.ignoreSupportWhenPlaced ? 1 : 0)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeFloatLE(this.modelScale)`
+- **ctor** `writeIntLE(this.hitbox)`
+- **ctor** `writeIntLE(this.interactionHitbox)`
+- **ctor** `writeIntLE(this.maxSupportDistance)`
+- **ctor** `writeIntLE(this.blockSoundSetIndex)`
+- **ctor** `writeIntLE(this.ambientSoundEventIndex)`
+- **ctor** `writeIntLE(this.group)`
+- **ctor** `writeIntLE(this.transitionToTag)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeVarString(buf, this.item, 4096000)`
+- **ctor** `writeVarString(buf, this.name, 4096000)`
+- **ctor** `writeVarString(buf, this.model, 4096000)`
+- **ctor** `writeVarString(buf, this.modelAnimation, 4096000)`
+- **ctor** `writeVarString(buf, this.cubeSideMaskTexture, 4096000)`
+- **ctor** `writeVarString(buf, this.blockParticleSetId, 4096000)`
+- **ctor** `writeVarString(buf, this.blockBreakingDecalId, 4096000)`
+- **ctor** `writeVarString(buf, this.transitionTexture, 4096000)`
+- **ctor** `writeVarString(buf, this.interactionHint, 4096000)`
+- **ctor** `writeZero(3)`
+- **ctor** `writeZero(4)`
+- **ctor** `writeZero(24)`
+- **ctor** `writeZero(24)`
+- **ctor** `writeZero(42)`
+- **ctor** `writeZero(2)`
+- **ctor** `writeZero(16)`
+

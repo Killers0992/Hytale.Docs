@@ -1,0 +1,669 @@
+﻿# protocol/Model.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/Model.java`
+
+## Types
+
+### class `Model`
+
+```java
+public class Model
+```
+
+#### Fields
+
+- `< al`
+- `AnimationSet> animationSets`
+- `int animationSetsCount`
+- `< animationSetsCount`
+- `int animationSetsCount`
+- `< animationSetsCount`
+- `int animationSetsOffset`
+- `int animationSetsOffsetSlot`
+- `int animationSetsSize`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `< arrLen`
+- `String assetId`  
+  _public_
+- `int assetIdLen`
+- `int assetIdLen`
+- `int assetIdOffset`
+- `int assetIdOffsetSlot`
+- `ModelAttachment[] attachments`  
+  _public_
+- `int attachmentsCount`
+- `< attachmentsCount`
+- `int attachmentsCount`
+- `< attachmentsCount`
+- `int attachmentsOffset`
+- `int attachmentsOffsetSlot`
+- `int attachmentsSize`
+- `CameraSettings camera`  
+  _public_
+- `int cameraOffset`
+- `int cameraOffsetSlot`
+- `ValidationResult cameraResult`
+- `Model copy`
+- `return copy`
+- `float crouchOffset`  
+  _public_
+- `DetailBox[]> detailBoxes`
+- `int detailBoxesCount`
+- `< detailBoxesCount`
+- `int detailBoxesCount`
+- `< detailBoxesCount`
+- `int detailBoxesOffset`
+- `int detailBoxesOffsetSlot`
+- `int detailBoxesSize`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int elemPos`
+- `int elemPos`
+- `int elemPos`
+- `float eyeHeight`  
+  _public_
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset10`
+- `int fieldOffset11`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int fieldOffset9`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `String gradientId`  
+  _public_
+- `int gradientIdLen`
+- `int gradientIdLen`
+- `int gradientIdOffset`
+- `int gradientIdOffsetSlot`
+- `String gradientSet`  
+  _public_
+- `int gradientSetLen`
+- `int gradientSetLen`
+- `int gradientSetOffset`
+- `int gradientSetOffsetSlot`
+- `Hitbox hitbox`  
+  _public_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `String key`
+- `String key`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyVarLen`
+- `int keyVarLen`
+- `ColorLight light`  
+  _public_
+- `AnimationSet> m`
+- `DetailBox[]> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `Model obj`
+- `return obj`
+- `Model other`
+- `ModelParticle[] particles`  
+  _public_
+- `int particlesCount`
+- `< particlesCount`
+- `int particlesCount`
+- `< particlesCount`
+- `int particlesOffset`
+- `int particlesOffsetSlot`
+- `int particlesSize`
+- `String path`  
+  _public_
+- `int pathLen`
+- `int pathLen`
+- `int pathOffset`
+- `int pathOffsetSlot`
+- `Phobia phobia`  
+  _public_
+- `Model phobiaModel`  
+  _public_
+- `int phobiaModelOffset`
+- `int phobiaModelOffsetSlot`
+- `ValidationResult phobiaModelResult`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos10`
+- `int pos11`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int pos9`
+- `int result`
+- `return result`
+- `float scale`  
+  _public_
+- `int size`
+- `return size`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int startPos`
+- `ValidationResult structResult`
+- `ValidationResult structResult`
+- `ValidationResult structResult`
+- `String texture`  
+  _public_
+- `int textureLen`
+- `int textureLen`
+- `int textureOffset`
+- `int textureOffsetSlot`
+- `ModelTrail[] trails`  
+  _public_
+- `int trailsCount`
+- `< trailsCount`
+- `int trailsCount`
+- `< trailsCount`
+- `int trailsOffset`
+- `int trailsOffsetSlot`
+- `int trailsSize`
+- `return true`
+- `AnimationSet val`
+- `DetailBox[] val`
+- `int valIdx`
+- `int valLen`
+- `< valLen`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrIdx`
+- `int valVarLen`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos10`
+- `int varPos11`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+- `int varPos9`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("Attachments", attachmentsCount, 4096000)`
+- **ctor** `arrayTooLong("Particles", particlesCount, 4096000)`
+- **ctor** `arrayTooLong("Trails", trailsCount, 4096000)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("Attachments", this.attachments.length, 4096000)`
+- **ctor** `arrayTooLong("Particles", this.particles.length, 4096000)`
+- **ctor** `arrayTooLong("Trails", this.trails.length, 4096000)`
+- **method** `Model clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos5)`
+- **ctor** `computeBytesConsumed(buf, pos6)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buf, pos8)`
+- **ctor** `computeBytesConsumed(buf, pos9)`
+- **ctor** `computeBytesConsumed(buf, pos10)`
+- **ctor** `computeBytesConsumed(buf, pos11)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `Model deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, offset + 14)`
+- **ctor** `deserialize(buf, offset + 38)`
+- **ctor** `deserialize(buf, varPos5)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, varPos11)`
+- **ctor** `dictionaryTooLarge("AnimationSets", animationSetsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("DetailBoxes", detailBoxesCount, 4096000)`
+- **ctor** `duplicateKey("animationSets", key)`
+- **ctor** `duplicateKey("detailBoxes", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 91 bytes")`
+- **ctor** `error("Invalid offset for AssetId")`
+- **ctor** `error("Offset out of bounds for AssetId")`
+- **ctor** `error("Invalid string length for AssetId")`
+- **ctor** `error("AssetId exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading AssetId")`
+- **ctor** `error("Invalid offset for Path")`
+- **ctor** `error("Offset out of bounds for Path")`
+- **ctor** `error("Invalid string length for Path")`
+- **ctor** `error("Path exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Path")`
+- **ctor** `error("Invalid offset for Texture")`
+- **ctor** `error("Offset out of bounds for Texture")`
+- **ctor** `error("Invalid string length for Texture")`
+- **ctor** `error("Texture exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Texture")`
+- **ctor** `error("Invalid offset for GradientSet")`
+- **ctor** `error("Offset out of bounds for GradientSet")`
+- **ctor** `error("Invalid string length for GradientSet")`
+- **ctor** `error("GradientSet exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading GradientSet")`
+- **ctor** `error("Invalid offset for GradientId")`
+- **ctor** `error("Offset out of bounds for GradientId")`
+- **ctor** `error("Invalid string length for GradientId")`
+- **ctor** `error("GradientId exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading GradientId")`
+- **ctor** `error("Invalid offset for Camera")`
+- **ctor** `error("Offset out of bounds for Camera")`
+- **ctor** `error("Invalid offset for AnimationSets")`
+- **ctor** `error("Offset out of bounds for AnimationSets")`
+- **ctor** `error("Invalid dictionary count for AnimationSets")`
+- **ctor** `error("AnimationSets exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for Attachments")`
+- **ctor** `error("Offset out of bounds for Attachments")`
+- **ctor** `error("Invalid array count for Attachments")`
+- **ctor** `error("Attachments exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Particles")`
+- **ctor** `error("Offset out of bounds for Particles")`
+- **ctor** `error("Invalid array count for Particles")`
+- **ctor** `error("Particles exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Trails")`
+- **ctor** `error("Offset out of bounds for Trails")`
+- **ctor** `error("Invalid array count for Trails")`
+- **ctor** `error("Trails exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for DetailBoxes")`
+- **ctor** `error("Offset out of bounds for DetailBoxes")`
+- **ctor** `error("Invalid dictionary count for DetailBoxes")`
+- **ctor** `error("DetailBoxes exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for PhobiaModel")`
+- **ctor** `error("Offset out of bounds for PhobiaModel")`
+- **ctor** `for(int i = 0; i < animationSetsCount; i++)`
+- **ctor** `for(int i = 0; i < attachmentsCount; i++)`
+- **ctor** `for(int i = 0; i < particlesCount; i++)`
+- **ctor** `for(int i = 0; i < trailsCount; i++)`
+- **ctor** `for(int i = 0; i < detailBoxesCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < animationSetsCount; i++)`
+- **ctor** `for(int i = 0; i < attachmentsCount; i++)`
+- **ctor** `for(int i = 0; i < particlesCount; i++)`
+- **ctor** `for(int i = 0; i < trailsCount; i++)`
+- **ctor** `for(int i = 0; i < detailBoxesCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `getFloatLE(offset + 2)`
+- **ctor** `getFloatLE(offset + 6)`
+- **ctor** `getFloatLE(offset + 10)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `getIntLE(offset + 83)`
+- **ctor** `getIntLE(offset + 87)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `getIntLE(offset + 83)`
+- **ctor** `getIntLE(offset + 87)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `getIntLE(offset + 83)`
+- **ctor** `getIntLE(offset + 87)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.assetId)`
+- **ctor** `hashCode(this.path)`
+- **ctor** `hashCode(this.texture)`
+- **ctor** `hashCode(this.gradientSet)`
+- **ctor** `hashCode(this.gradientId)`
+- **ctor** `hashCode(this.camera)`
+- **ctor** `hashCode(this.scale)`
+- **ctor** `hashCode(this.eyeHeight)`
+- **ctor** `hashCode(this.crouchOffset)`
+- **ctor** `hashCode(this.animationSets)`
+- **ctor** `hashCode(this.hitbox)`
+- **ctor** `hashCode(this.light)`
+- **ctor** `hashCode(this.detailBoxes)`
+- **ctor** `hashCode(this.phobia)`
+- **ctor** `hashCode(this.phobiaModel)`
+- **ctor** `if(this.hitbox != null)`
+- **ctor** `if(this.light != null)`
+- **ctor** `if(this.assetId != null)`
+- **ctor** `if(this.path != null)`
+- **ctor** `if(this.texture != null)`
+- **ctor** `if(this.gradientSet != null)`
+- **ctor** `if(this.gradientId != null)`
+- **ctor** `if(this.camera != null)`
+- **ctor** `if(this.attachments != null)`
+- **ctor** `if(this.particles != null)`
+- **ctor** `if(this.trails != null)`
+- **ctor** `if(this.phobiaModel != null)`
+- **ctor** `if(this.animationSets != null)`
+- **ctor** `if(this.attachments != null)`
+- **ctor** `if(this.particles != null)`
+- **ctor** `if(this.trails != null)`
+- **ctor** `if(this.detailBoxes != null)`
+- **ctor** `if(assetIdOffset < 0)`
+- **ctor** `if(assetIdLen < 0)`
+- **ctor** `if(assetIdLen > 4096000)`
+- **ctor** `if(pathOffset < 0)`
+- **ctor** `if(pathLen < 0)`
+- **ctor** `if(pathLen > 4096000)`
+- **ctor** `if(textureOffset < 0)`
+- **ctor** `if(textureLen < 0)`
+- **ctor** `if(textureLen > 4096000)`
+- **ctor** `if(gradientSetOffset < 0)`
+- **ctor** `if(gradientSetLen < 0)`
+- **ctor** `if(gradientSetLen > 4096000)`
+- **ctor** `if(gradientIdOffset < 0)`
+- **ctor** `if(gradientIdLen < 0)`
+- **ctor** `if(gradientIdLen > 4096000)`
+- **ctor** `if(cameraOffset < 0)`
+- **ctor** `if(animationSetsOffset < 0)`
+- **ctor** `if(animationSetsCount < 0)`
+- **ctor** `if(animationSetsCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(attachmentsOffset < 0)`
+- **ctor** `if(attachmentsCount < 0)`
+- **ctor** `if(attachmentsCount > 4096000)`
+- **ctor** `if(particlesOffset < 0)`
+- **ctor** `if(particlesCount < 0)`
+- **ctor** `if(particlesCount > 4096000)`
+- **ctor** `if(trailsOffset < 0)`
+- **ctor** `if(trailsCount < 0)`
+- **ctor** `if(trailsCount > 4096000)`
+- **ctor** `if(detailBoxesOffset < 0)`
+- **ctor** `if(detailBoxesCount < 0)`
+- **ctor** `if(detailBoxesCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(phobiaModelOffset < 0)`
+- **ctor** `if(this.animationSets != null)`
+- **ctor** `if(this.detailBoxes != null)`
+- **ctor** `if(obj instanceof Model)`
+- **ctor** `length(buf, varPos6)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos7)`
+- **ctor** `length(buf, varPos8)`
+- **ctor** `length(buf, varPos9)`
+- **ctor** `length(buf, varPos10)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, pos6)`
+- **ctor** `length(buf, pos7)`
+- **ctor** `length(buf, pos8)`
+- **ctor** `length(buf, pos9)`
+- **ctor** `length(buf, pos10)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **method** `public Model(@Nullable String assetId, @Nullable String path, @Nullable String texture, @Nullable String gradientSet, @Nullable String gradientId, @Nullable CameraSettings camera, float scale, float eyeHeight, float crouchOffset, @Nullable Map<String, AnimationSet> animationSets, @Nullable ModelAttachment[] attachments, @Nullable Hitbox hitbox, @Nullable ModelParticle[] particles, @Nullable ModelTrail[] trails, @Nullable ColorLight light, @Nullable Map<String, DetailBox[]> detailBoxes, @Nonnull Phobia phobia, @Nullable Model phobiaModel)`
+- **method** `public Model(@Nonnull Model other)`
+- **method** `new Model()`
+- **method** `new Model()`
+- **method** `public Model()`
+- **ctor** `negativeLength("AssetId", assetIdLen)`
+- **ctor** `negativeLength("Path", pathLen)`
+- **ctor** `negativeLength("Texture", textureLen)`
+- **ctor** `negativeLength("GradientSet", gradientSetLen)`
+- **ctor** `negativeLength("GradientId", gradientIdLen)`
+- **ctor** `negativeLength("AnimationSets", animationSetsCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("Attachments", attachmentsCount)`
+- **ctor** `negativeLength("Particles", particlesCount)`
+- **ctor** `negativeLength("Trails", trailsCount)`
+- **ctor** `negativeLength("DetailBoxes", detailBoxesCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, varPos9)`
+- **ctor** `peek(buf, varPos10)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buf, pos9)`
+- **ctor** `peek(buf, pos10)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buffer, offset, 2)`
+- **ctor** `readVarString(buf, varPos0, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos1, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos2, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos3, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos4, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, dictPos)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(assetIdOffsetSlot, -1)`
+- **ctor** `setIntLE(pathOffsetSlot, -1)`
+- **ctor** `setIntLE(textureOffsetSlot, -1)`
+- **ctor** `setIntLE(gradientSetOffsetSlot, -1)`
+- **ctor** `setIntLE(gradientIdOffsetSlot, -1)`
+- **ctor** `setIntLE(cameraOffsetSlot, -1)`
+- **ctor** `setIntLE(animationSetsOffsetSlot, -1)`
+- **ctor** `setIntLE(attachmentsOffsetSlot, -1)`
+- **ctor** `setIntLE(particlesOffsetSlot, -1)`
+- **ctor** `setIntLE(trailsOffsetSlot, -1)`
+- **ctor** `setIntLE(detailBoxesOffsetSlot, -1)`
+- **ctor** `setIntLE(phobiaModelOffsetSlot, -1)`
+- **ctor** `stringSize(this.assetId)`
+- **ctor** `stringSize(this.path)`
+- **ctor** `stringSize(this.texture)`
+- **ctor** `stringSize(this.gradientSet)`
+- **ctor** `stringSize(this.gradientId)`
+- **ctor** `stringTooLong("AssetId", assetIdLen, 4096000)`
+- **ctor** `stringTooLong("Path", pathLen, 4096000)`
+- **ctor** `stringTooLong("Texture", textureLen, 4096000)`
+- **ctor** `stringTooLong("GradientSet", gradientSetLen, 4096000)`
+- **ctor** `stringTooLong("GradientId", gradientIdLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `write(buf, this.attachments.length)`
+- **ctor** `write(buf, this.particles.length)`
+- **ctor** `write(buf, this.trails.length)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeFloatLE(this.scale)`
+- **ctor** `writeFloatLE(this.eyeHeight)`
+- **ctor** `writeFloatLE(this.crouchOffset)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeVarString(buf, this.assetId, 4096000)`
+- **ctor** `writeVarString(buf, this.path, 4096000)`
+- **ctor** `writeVarString(buf, this.texture, 4096000)`
+- **ctor** `writeVarString(buf, this.gradientSet, 4096000)`
+- **ctor** `writeVarString(buf, this.gradientId, 4096000)`
+- **ctor** `writeZero(24)`
+- **ctor** `writeZero(4)`
+

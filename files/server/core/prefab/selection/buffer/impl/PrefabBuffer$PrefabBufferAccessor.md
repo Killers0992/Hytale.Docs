@@ -1,0 +1,442 @@
+﻿# server/core/prefab/selection/buffer/impl/PrefabBuffer$PrefabBufferAccessor.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/core/prefab/selection/buffer/impl/PrefabBuffer$PrefabBufferAccessor.java`
+
+## Types
+
+### class `PrefabBufferAccessor`
+
+```java
+public class PrefabBufferAccessor implements IPrefabBuffer /* */
+```
+
+#### Fields
+
+- `Holder[] arrayOfHolder`
+- `Holder[] arrayOfHolder`
+- `Holder[] arrayOfHolder`
+- `BlockType> assetMap`
+- `BlockType> assetMap`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockBytes`
+- `int blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockCount`
+- `< blockCount`
+- `int blockId`
+- `int blockId`
+- `int blockId`
+- `int blockId`
+- `return blockId`
+- `int blockId`
+- `int blockId`
+- `int blockY`
+- `int blockY`
+- `int blockY`
+- `boolean bool`
+- `boolean bool`
+- `ByteBuf buffer`  
+  _private_
+- `float chance`
+- `float chance`
+- `float chance`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn column`
+- `PrefabBufferColumn columnData`
+- `int columnIndex`
+- `int columnIndex`
+- `int columnIndex`
+- `int columnIndex`
+- `int columnIndex`
+- `int columnIndex`
+- `IntOpenHashSet columnIndexes`
+- `IntIterator columnIterator`
+- `int cx`
+- `int cx`
+- `int cz`
+- `int cz`
+- `Int2ObjectMap.Entry<PrefabBufferColumn> entry`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `int filler`
+- `int filler`
+- `int filler`
+- `int filler`
+- `return filler`
+- `PrefabBufferColumn firstColumn`
+- `int firstColumnBlockCount`
+- `int firstColumnBlockId`
+- `int firstColumnBlocksRead`
+- `float firstColumnChance`
+- `Holder<ChunkStore> firstColumnComponents`
+- `int firstColumnFiller`
+- `int firstColumnRotation`
+- `int firstColumnY`
+- `int fluidBytes`
+- `int fluidBytes`
+- `int fluidBytes`
+- `int fluidBytes`
+- `int fluidBytes`
+- `int fluidBytes`
+- `int fluidId`
+- `int fluidId`
+- `int fluidId`
+- `int fluidLevel`
+- `byte fluidLevel`
+- `byte fluidLevel`
+- `Holder<ChunkStore> holder`
+- `Holder<ChunkStore> holder`
+- `Holder<ChunkStore> holder`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `continue label112`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `int mask`
+- `ObjectIterator<Int2ObjectMap.Entry<PrefabBufferColumn>> objectIterator`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int offsetBytes`
+- `int oldFirstColumnReaderIndex`
+- `int oldFirstColumnY`
+- `int oldSecondColumnReaderIndex`
+- `int oldSecondColumnY`
+- `int position`
+- `int position`
+- `PrefabBuffer prefabBuffer`  
+  _final_
+- `int rotatedX`
+- `int rotatedX`
+- `int rotatedZ`
+- `int rotatedZ`
+- `int rotation`
+- `int rotation`
+- `short rotation`
+- `int rotation`
+- `return rotation`
+- `PrefabBufferColumn secondColumn`
+- `int secondColumnBlockCount`
+- `int secondColumnBlockId`
+- `int secondColumnBlocksRead`
+- `float secondColumnChance`
+- `Holder<ChunkStore> secondColumnComponents`
+- `int secondColumnFiller`
+- `int secondColumnRotation`
+- `int secondColumnY`
+- `PrefabBufferAccessor secondPrefab`
+- `Int2ObjectMap<PrefabBufferColumn> secondPrefabColumns`
+- `int supportValue`
+- `int supportValue`
+- `int supportValue`
+- `boolean test`
+- `return true`
+- `return true`
+- `int x`
+- `int x`
+- `int x`
+- `int x`
+- `int x`
+- `int y`
+- `return y`
+- `int y`
+- `int y`
+- `int y`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+
+#### Methods / Constructors
+
+- **ctor** `accept(x, y, z, blockId, holder, supportValue, rotation, filler, t, fluidId, fluidLevel)`
+- **ctor** `accept(x, childPrefab.y, z, childPrefab.path, childPrefab.fitHeightmap, childPrefab.inheritSeed, childPrefab.inheritHeightCondition, childPrefab.weights, childPrefab.rotation, t)`
+- **ctor** `accept(x, y, z, mask, blockId, chance, holder, supportValue, rotation, filler, t)`
+- **ctor** `accept(x, y, z, fluidId, fluidLevel, t)`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **ctor** `checkReleased()`
+- **method** `boolean compare(@Nonnull IPrefabBuffer.BlockComparingPrefabPredicate<T> blockComparingIterator, @Nonnull T t, @Nonnull IPrefabBuffer otherPrefab)`
+- **ctor** `compare(blockComparingIterator, t, otherPrefab)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(PrefabBuffer.ChildPrefab childPrefab : this.prefabBuffer.childPrefabs)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **ctor** `for(int i = 0; i < blockCount; i++)`
+- **method** `void forEach(@Nonnull IPrefabBuffer.ColumnPredicate<T> columnPredicate, @Nonnull IPrefabBuffer.BlockConsumer<T> blockConsumer, @Nullable IPrefabBuffer.EntityConsumer<T> entityConsumer, @Nullable IPrefabBuffer.ChildConsumer<T> childConsumer, @Nonnull T t)`
+- **ctor** `forEach(entry -> { /* */ int columnIndex = entry.getIntKey()`
+- **ctor** `forEach(entry -> { /* */ int columnIndex = entry.getIntKey()`
+- **method** `void forEachRaw(@Nonnull IPrefabBuffer.ColumnPredicate<T> columnPredicate, @Nonnull IPrefabBuffer.RawBlockConsumer<T> blockConsumer, @Nonnull IPrefabBuffer.FluidConsumer<T> fluidConsumer, @Nullable IPrefabBuffer.EntityConsumer<T> entityConsumer, @Nullable T t)`
+- **method** `boolean forEachRaw(@Nonnull IPrefabBuffer.ColumnPredicate<T> columnPredicate, @Nonnull IPrefabBuffer.RawBlockPredicate<T> blockPredicate, @Nonnull IPrefabBuffer.FluidPredicate<T> fluidPredicate, @Nullable IPrefabBuffer.EntityPredicate<T> entityPredicate, @Nullable T t)`
+- **ctor** `get(columnIndex)`
+- **ctor** `get(columnIndex)`
+- **ctor** `get(columnIndex)`
+- **ctor** `get(columnIndex)`
+- **method** `int getAnchorX()`  
+  _public_
+- **ctor** `getAnchorX()`
+- **method** `int getAnchorY()`  
+  _public_
+- **ctor** `getAnchorY()`
+- **method** `int getAnchorZ()`  
+  _public_
+- **ctor** `getAnchorZ()`
+- **ctor** `getAssetMap()`
+- **ctor** `getAssetMap()`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **ctor** `getBlockBytes(mask)`
+- **method** `int getBlockId(int x, int y, int z)`  
+  _public_
+- **method** `PrefabBuffer.ChildPrefab[] getChildPrefabs()`  
+  _public_
+- **method** `int getColumnCount()`  
+  _public_
+- **ctor** `getEntityHolders()`
+- **ctor** `getEntityHolders()`
+- **ctor** `getEntityHolders()`
+- **method** `int getFiller(int x, int y, int z)`  
+  _public_
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getFluidBytes(mask)`
+- **ctor** `getIntKey()`
+- **method** `int getMaxX(@Nonnull PrefabRotation rotation)`  
+  _public_
+- **method** `int getMaxY()`  
+  _public_
+- **method** `int getMaxYAt(@Nonnull PrefabRotation rotation, int x, int z)`  
+  _public_
+- **method** `int getMaxZ(@Nonnull PrefabRotation rotation)`  
+  _public_
+- **method** `int getMinX(@Nonnull PrefabRotation rotation)`  
+  _public_
+- **method** `int getMinY()`  
+  _public_
+- **method** `int getMinYAt(@Nonnull PrefabRotation rotation, int x, int z)`  
+  _public_
+- **method** `int getMinZ(@Nonnull PrefabRotation rotation)`  
+  _public_
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getOffsetBytes(mask)`
+- **ctor** `getRotation(rotation)`
+- **method** `int getRotationIndex(int x, int y, int z)`  
+  _public_
+- **ctor** `getSupportValue(mask)`
+- **ctor** `getSupportValue(mask)`
+- **ctor** `getSupportValue(mask)`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getValue()`
+- **ctor** `getX(x, z)`
+- **ctor** `getX(x, z)`
+- **ctor** `getX(cx, cz)`
+- **ctor** `getX(childPrefab.x, childPrefab.z)`
+- **ctor** `getX(cx, cz)`
+- **ctor** `getY()`
+- **ctor** `getY()`
+- **ctor** `getZ(x, z)`
+- **ctor** `getZ(x, z)`
+- **ctor** `getZ(cx, cz)`
+- **ctor** `getZ(childPrefab.x, childPrefab.z)`
+- **ctor** `getZ(cx, cz)`
+- **ctor** `hasNext()`
+- **ctor** `if(columnData != null)`
+- **ctor** `if(blockCount > 0)`
+- **ctor** `if(blockCount > 0)`
+- **ctor** `if(blockCount > 0)`
+- **ctor** `if(fluidBytes != 0)`
+- **ctor** `if(arrayOfHolder != null && entityConsumer != null)`
+- **ctor** `if(this.prefabBuffer.childPrefabs != null && childConsumer != null)`
+- **ctor** `if(blockCount > 0)`
+- **ctor** `if(fluidBytes != 0)`
+- **ctor** `if(entityConsumer != null)`
+- **ctor** `if(blockCount > 0)`
+- **ctor** `if(fluidBytes != 0)`
+- **ctor** `if(otherPrefab instanceof PrefabBufferAccessor)`
+- **ctor** `if(firstColumnBlockCount == 0 && secondColumnBlockCount == 0)`
+- **ctor** `if(firstColumnBlocksRead < firstColumnBlockCount || secondColumnBlocksRead < secondColumnBlockCount)`
+- **ctor** `if(firstColumnBlocksRead < firstColumnBlockCount)`
+- **ctor** `if(secondColumnBlocksRead < secondColumnBlockCount)`
+- **ctor** `if(firstColumnY == secondColumnY)`
+- **ctor** `if(oldSecondColumnReaderIndex != -1)`
+- **ctor** `if(oldFirstColumnReaderIndex != -1)`
+- **ctor** `if(blockY == y)`
+- **ctor** `if(blockY == y)`
+- **ctor** `if(blockY == y)`
+- **ctor** `iterator()`
+- **ctor** `iterator()`
+- **ctor** `next()`
+- **ctor** `nextInt()`
+- **ctor** `packInt(rotatedX, rotatedZ)`
+- **ctor** `packInt(rotatedX, rotatedZ)`
+- **method** `private PrefabBufferAccessor(@Nonnull PrefabBuffer prefabBuffer)`
+- **ctor** `readByte()`
+- **ctor** `readByte()`
+- **ctor** `readByte()`
+- **ctor** `readerIndex()`
+- **ctor** `readerIndex(position)`
+- **ctor** `readerIndex()`
+- **ctor** `readerIndex(position)`
+- **ctor** `readerIndex()`
+- **ctor** `readerIndex(position)`
+- **ctor** `readerIndex()`
+- **ctor** `readerIndex(position)`
+- **ctor** `readerIndex(oldSecondColumnReaderIndex)`
+- **ctor** `readerIndex(oldFirstColumnReaderIndex)`
+- **ctor** `readFloat()`
+- **ctor** `readFloat()`
+- **ctor** `readFloat()`
+- **ctor** `readFloat()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readInt()`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, fluidBytes - 1)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, fluidBytes - 1)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, fluidBytes - 1)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(secondPrefab.buffer, blockBytes)`
+- **ctor** `readNumber(secondPrefab.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readNumber(this.buffer, blockBytes)`
+- **ctor** `readNumber(this.buffer, offsetBytes)`
+- **ctor** `readUnsignedByte()`
+- **ctor** `readUnsignedByte()`
+- **ctor** `readUnsignedByte()`
+- **ctor** `readUnsignedByte()`
+- **ctor** `readUnsignedByte()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **ctor** `readUnsignedShort()`
+- **method** `void release()`  
+  _public_
+- **ctor** `release()`
+- **ctor** `retainedDuplicate()`
+- **ctor** `size()`
+- **ctor** `skipBytes(4)`
+- **ctor** `skipBytes(1)`
+- **ctor** `skipBytes(2)`
+- **ctor** `skipBytes(2)`
+- **ctor** `skipBytes(fluidBytes)`
+- **ctor** `skipBytes(fluidBytes)`
+- **ctor** `skipBytes(fluidBytes)`
+- **ctor** `test(x, firstColumnY, z, firstColumnBlockId, firstColumnComponents, firstColumnChance, firstColumnRotation, firstColumnFiller, secondColumnBlockId, secondColumnComponents, secondColumnChance, secondColumnRotation, secondColumnFiller, t)`
+- **ctor** `test(x, firstColumnY, z, firstColumnBlockId, firstColumnComponents, firstColumnChance, firstColumnRotation, firstColumnFiller, -2147483648, null, 1.0F, 0, 0, t)`
+- **ctor** `test(x, secondColumnY, z, -2147483648, null, 1.0F, 0, 0, secondColumnBlockId, secondColumnComponents, secondColumnChance, secondColumnRotation, secondColumnFiller, t)`
+- **ctor** `unpackLeft(columnIndex)`
+- **ctor** `unpackLeft(columnIndex)`
+- **ctor** `unpackLeft(columnIndex)`
+- **ctor** `unpackLeft(columnIndex)`
+- **ctor** `unpackRight(columnIndex)`
+- **ctor** `unpackRight(columnIndex)`
+- **ctor** `unpackRight(columnIndex)`
+- **ctor** `unpackRight(columnIndex)`
+- **method** `new UnsupportedOperationException("Unable to access block with chance!")`
+- **method** `new UnsupportedOperationException("Unable to access block with chance!")`
+- **method** `new UnsupportedOperationException("Unable to access block with chance!")`
+- **ctor** `while(true)`
+

@@ -1,0 +1,775 @@
+﻿# protocol/PlayerSkin.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/PlayerSkin.java`
+
+## Types
+
+### class `PlayerSkin`
+
+```java
+public class PlayerSkin
+```
+
+#### Fields
+
+- `String bodyCharacteristic`  
+  _public_
+- `int bodyCharacteristicLen`
+- `int bodyCharacteristicLen`
+- `int bodyCharacteristicOffset`
+- `int bodyCharacteristicOffsetSlot`
+- `String cape`  
+  _public_
+- `int capeLen`
+- `int capeLen`
+- `int capeOffset`
+- `int capeOffsetSlot`
+- `PlayerSkin copy`
+- `return copy`
+- `String earAccessory`  
+  _public_
+- `int earAccessoryLen`
+- `int earAccessoryLen`
+- `int earAccessoryOffset`
+- `int earAccessoryOffsetSlot`
+- `String ears`  
+  _public_
+- `int earsLen`
+- `int earsLen`
+- `int earsOffset`
+- `int earsOffsetSlot`
+- `String eyebrows`  
+  _public_
+- `int eyebrowsLen`
+- `int eyebrowsLen`
+- `int eyebrowsOffset`
+- `int eyebrowsOffsetSlot`
+- `String eyes`  
+  _public_
+- `int eyesLen`
+- `int eyesLen`
+- `int eyesOffset`
+- `int eyesOffsetSlot`
+- `String face`  
+  _public_
+- `String faceAccessory`  
+  _public_
+- `int faceAccessoryLen`
+- `int faceAccessoryLen`
+- `int faceAccessoryOffset`
+- `int faceAccessoryOffsetSlot`
+- `int faceLen`
+- `int faceLen`
+- `int faceOffset`
+- `int faceOffsetSlot`
+- `String facialHair`  
+  _public_
+- `int facialHairLen`
+- `int facialHairLen`
+- `int facialHairOffset`
+- `int facialHairOffsetSlot`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset10`
+- `int fieldOffset11`
+- `int fieldOffset12`
+- `int fieldOffset13`
+- `int fieldOffset14`
+- `int fieldOffset15`
+- `int fieldOffset16`
+- `int fieldOffset17`
+- `int fieldOffset18`
+- `int fieldOffset19`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int fieldOffset9`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `String gloves`  
+  _public_
+- `int glovesLen`
+- `int glovesLen`
+- `int glovesOffset`
+- `int glovesOffsetSlot`
+- `String haircut`  
+  _public_
+- `int haircutLen`
+- `int haircutLen`
+- `int haircutOffset`
+- `int haircutOffsetSlot`
+- `String headAccessory`  
+  _public_
+- `int headAccessoryLen`
+- `int headAccessoryLen`
+- `int headAccessoryOffset`
+- `int headAccessoryOffsetSlot`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `String mouth`  
+  _public_
+- `int mouthLen`
+- `int mouthLen`
+- `int mouthOffset`
+- `int mouthOffsetSlot`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `PlayerSkin obj`
+- `return obj`
+- `PlayerSkin other`
+- `String overpants`  
+  _public_
+- `int overpantsLen`
+- `int overpantsLen`
+- `int overpantsOffset`
+- `int overpantsOffsetSlot`
+- `String overtop`  
+  _public_
+- `int overtopLen`
+- `int overtopLen`
+- `int overtopOffset`
+- `int overtopOffsetSlot`
+- `String pants`  
+  _public_
+- `int pantsLen`
+- `int pantsLen`
+- `int pantsOffset`
+- `int pantsOffsetSlot`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos10`
+- `int pos11`
+- `int pos12`
+- `int pos13`
+- `int pos14`
+- `int pos15`
+- `int pos16`
+- `int pos17`
+- `int pos18`
+- `int pos19`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int pos9`
+- `String shoes`  
+  _public_
+- `int shoesLen`
+- `int shoesLen`
+- `int shoesOffset`
+- `int shoesOffsetSlot`
+- `int size`
+- `return size`
+- `String skinFeature`  
+  _public_
+- `int skinFeatureLen`
+- `int skinFeatureLen`
+- `int skinFeatureOffset`
+- `int skinFeatureOffsetSlot`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int startPos`
+- `return true`
+- `String undertop`  
+  _public_
+- `int undertopLen`
+- `int undertopLen`
+- `int undertopOffset`
+- `int undertopOffsetSlot`
+- `String underwear`  
+  _public_
+- `int underwearLen`
+- `int underwearLen`
+- `int underwearOffset`
+- `int underwearOffsetSlot`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varPos0`
+- `int varPos1`
+- `int varPos10`
+- `int varPos11`
+- `int varPos12`
+- `int varPos13`
+- `int varPos14`
+- `int varPos15`
+- `int varPos16`
+- `int varPos17`
+- `int varPos18`
+- `int varPos19`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+- `int varPos9`
+
+#### Methods / Constructors
+
+- **method** `PlayerSkin clone()`  
+  _public_
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **method** `int computeSize()`  
+  _public_
+- **method** `PlayerSkin deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 83 bytes")`
+- **ctor** `error("Invalid offset for BodyCharacteristic")`
+- **ctor** `error("Offset out of bounds for BodyCharacteristic")`
+- **ctor** `error("Invalid string length for BodyCharacteristic")`
+- **ctor** `error("BodyCharacteristic exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading BodyCharacteristic")`
+- **ctor** `error("Invalid offset for Underwear")`
+- **ctor** `error("Offset out of bounds for Underwear")`
+- **ctor** `error("Invalid string length for Underwear")`
+- **ctor** `error("Underwear exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Underwear")`
+- **ctor** `error("Invalid offset for Face")`
+- **ctor** `error("Offset out of bounds for Face")`
+- **ctor** `error("Invalid string length for Face")`
+- **ctor** `error("Face exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Face")`
+- **ctor** `error("Invalid offset for Eyes")`
+- **ctor** `error("Offset out of bounds for Eyes")`
+- **ctor** `error("Invalid string length for Eyes")`
+- **ctor** `error("Eyes exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Eyes")`
+- **ctor** `error("Invalid offset for Ears")`
+- **ctor** `error("Offset out of bounds for Ears")`
+- **ctor** `error("Invalid string length for Ears")`
+- **ctor** `error("Ears exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Ears")`
+- **ctor** `error("Invalid offset for Mouth")`
+- **ctor** `error("Offset out of bounds for Mouth")`
+- **ctor** `error("Invalid string length for Mouth")`
+- **ctor** `error("Mouth exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Mouth")`
+- **ctor** `error("Invalid offset for FacialHair")`
+- **ctor** `error("Offset out of bounds for FacialHair")`
+- **ctor** `error("Invalid string length for FacialHair")`
+- **ctor** `error("FacialHair exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading FacialHair")`
+- **ctor** `error("Invalid offset for Haircut")`
+- **ctor** `error("Offset out of bounds for Haircut")`
+- **ctor** `error("Invalid string length for Haircut")`
+- **ctor** `error("Haircut exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Haircut")`
+- **ctor** `error("Invalid offset for Eyebrows")`
+- **ctor** `error("Offset out of bounds for Eyebrows")`
+- **ctor** `error("Invalid string length for Eyebrows")`
+- **ctor** `error("Eyebrows exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Eyebrows")`
+- **ctor** `error("Invalid offset for Pants")`
+- **ctor** `error("Offset out of bounds for Pants")`
+- **ctor** `error("Invalid string length for Pants")`
+- **ctor** `error("Pants exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Pants")`
+- **ctor** `error("Invalid offset for Overpants")`
+- **ctor** `error("Offset out of bounds for Overpants")`
+- **ctor** `error("Invalid string length for Overpants")`
+- **ctor** `error("Overpants exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Overpants")`
+- **ctor** `error("Invalid offset for Undertop")`
+- **ctor** `error("Offset out of bounds for Undertop")`
+- **ctor** `error("Invalid string length for Undertop")`
+- **ctor** `error("Undertop exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Undertop")`
+- **ctor** `error("Invalid offset for Overtop")`
+- **ctor** `error("Offset out of bounds for Overtop")`
+- **ctor** `error("Invalid string length for Overtop")`
+- **ctor** `error("Overtop exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Overtop")`
+- **ctor** `error("Invalid offset for Shoes")`
+- **ctor** `error("Offset out of bounds for Shoes")`
+- **ctor** `error("Invalid string length for Shoes")`
+- **ctor** `error("Shoes exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Shoes")`
+- **ctor** `error("Invalid offset for HeadAccessory")`
+- **ctor** `error("Offset out of bounds for HeadAccessory")`
+- **ctor** `error("Invalid string length for HeadAccessory")`
+- **ctor** `error("HeadAccessory exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading HeadAccessory")`
+- **ctor** `error("Invalid offset for FaceAccessory")`
+- **ctor** `error("Offset out of bounds for FaceAccessory")`
+- **ctor** `error("Invalid string length for FaceAccessory")`
+- **ctor** `error("FaceAccessory exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading FaceAccessory")`
+- **ctor** `error("Invalid offset for EarAccessory")`
+- **ctor** `error("Offset out of bounds for EarAccessory")`
+- **ctor** `error("Invalid string length for EarAccessory")`
+- **ctor** `error("EarAccessory exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading EarAccessory")`
+- **ctor** `error("Invalid offset for SkinFeature")`
+- **ctor** `error("Offset out of bounds for SkinFeature")`
+- **ctor** `error("Invalid string length for SkinFeature")`
+- **ctor** `error("SkinFeature exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading SkinFeature")`
+- **ctor** `error("Invalid offset for Gloves")`
+- **ctor** `error("Offset out of bounds for Gloves")`
+- **ctor** `error("Invalid string length for Gloves")`
+- **ctor** `error("Gloves exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Gloves")`
+- **ctor** `error("Invalid offset for Cape")`
+- **ctor** `error("Offset out of bounds for Cape")`
+- **ctor** `error("Invalid string length for Cape")`
+- **ctor** `error("Cape exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Cape")`
+- **ctor** `getIntLE(offset + 3)`
+- **ctor** `getIntLE(offset + 7)`
+- **ctor** `getIntLE(offset + 11)`
+- **ctor** `getIntLE(offset + 15)`
+- **ctor** `getIntLE(offset + 19)`
+- **ctor** `getIntLE(offset + 23)`
+- **ctor** `getIntLE(offset + 27)`
+- **ctor** `getIntLE(offset + 31)`
+- **ctor** `getIntLE(offset + 35)`
+- **ctor** `getIntLE(offset + 39)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `getIntLE(offset + 3)`
+- **ctor** `getIntLE(offset + 7)`
+- **ctor** `getIntLE(offset + 11)`
+- **ctor** `getIntLE(offset + 15)`
+- **ctor** `getIntLE(offset + 19)`
+- **ctor** `getIntLE(offset + 23)`
+- **ctor** `getIntLE(offset + 27)`
+- **ctor** `getIntLE(offset + 31)`
+- **ctor** `getIntLE(offset + 35)`
+- **ctor** `getIntLE(offset + 39)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `getIntLE(offset + 3)`
+- **ctor** `getIntLE(offset + 7)`
+- **ctor** `getIntLE(offset + 11)`
+- **ctor** `getIntLE(offset + 15)`
+- **ctor** `getIntLE(offset + 19)`
+- **ctor** `getIntLE(offset + 23)`
+- **ctor** `getIntLE(offset + 27)`
+- **ctor** `getIntLE(offset + 31)`
+- **ctor** `getIntLE(offset + 35)`
+- **ctor** `getIntLE(offset + 39)`
+- **ctor** `getIntLE(offset + 43)`
+- **ctor** `getIntLE(offset + 47)`
+- **ctor** `getIntLE(offset + 51)`
+- **ctor** `getIntLE(offset + 55)`
+- **ctor** `getIntLE(offset + 59)`
+- **ctor** `getIntLE(offset + 63)`
+- **ctor** `getIntLE(offset + 67)`
+- **ctor** `getIntLE(offset + 71)`
+- **ctor** `getIntLE(offset + 75)`
+- **ctor** `getIntLE(offset + 79)`
+- **ctor** `hash(new Object[] { this.bodyCharacteristic, this.underwear, this.face, this.eyes, this.ears, this.mouth, this.facialHair, this.haircut, this.eyebrows, this.pants, this.overpants, this.undertop, this.overtop, this.shoes, this.headAccessory, this.faceAccessory, this.earAccessory, this.skinFeature, this.gloves, this.cape })`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `if(this.bodyCharacteristic != null)`
+- **ctor** `if(this.underwear != null)`
+- **ctor** `if(this.face != null)`
+- **ctor** `if(this.eyes != null)`
+- **ctor** `if(this.ears != null)`
+- **ctor** `if(this.mouth != null)`
+- **ctor** `if(this.facialHair != null)`
+- **ctor** `if(this.haircut != null)`
+- **ctor** `if(this.eyebrows != null)`
+- **ctor** `if(this.pants != null)`
+- **ctor** `if(this.overpants != null)`
+- **ctor** `if(this.undertop != null)`
+- **ctor** `if(this.overtop != null)`
+- **ctor** `if(this.shoes != null)`
+- **ctor** `if(this.headAccessory != null)`
+- **ctor** `if(this.faceAccessory != null)`
+- **ctor** `if(this.earAccessory != null)`
+- **ctor** `if(this.skinFeature != null)`
+- **ctor** `if(this.gloves != null)`
+- **ctor** `if(this.cape != null)`
+- **ctor** `if(bodyCharacteristicOffset < 0)`
+- **ctor** `if(bodyCharacteristicLen < 0)`
+- **ctor** `if(bodyCharacteristicLen > 4096000)`
+- **ctor** `if(underwearOffset < 0)`
+- **ctor** `if(underwearLen < 0)`
+- **ctor** `if(underwearLen > 4096000)`
+- **ctor** `if(faceOffset < 0)`
+- **ctor** `if(faceLen < 0)`
+- **ctor** `if(faceLen > 4096000)`
+- **ctor** `if(eyesOffset < 0)`
+- **ctor** `if(eyesLen < 0)`
+- **ctor** `if(eyesLen > 4096000)`
+- **ctor** `if(earsOffset < 0)`
+- **ctor** `if(earsLen < 0)`
+- **ctor** `if(earsLen > 4096000)`
+- **ctor** `if(mouthOffset < 0)`
+- **ctor** `if(mouthLen < 0)`
+- **ctor** `if(mouthLen > 4096000)`
+- **ctor** `if(facialHairOffset < 0)`
+- **ctor** `if(facialHairLen < 0)`
+- **ctor** `if(facialHairLen > 4096000)`
+- **ctor** `if(haircutOffset < 0)`
+- **ctor** `if(haircutLen < 0)`
+- **ctor** `if(haircutLen > 4096000)`
+- **ctor** `if(eyebrowsOffset < 0)`
+- **ctor** `if(eyebrowsLen < 0)`
+- **ctor** `if(eyebrowsLen > 4096000)`
+- **ctor** `if(pantsOffset < 0)`
+- **ctor** `if(pantsLen < 0)`
+- **ctor** `if(pantsLen > 4096000)`
+- **ctor** `if(overpantsOffset < 0)`
+- **ctor** `if(overpantsLen < 0)`
+- **ctor** `if(overpantsLen > 4096000)`
+- **ctor** `if(undertopOffset < 0)`
+- **ctor** `if(undertopLen < 0)`
+- **ctor** `if(undertopLen > 4096000)`
+- **ctor** `if(overtopOffset < 0)`
+- **ctor** `if(overtopLen < 0)`
+- **ctor** `if(overtopLen > 4096000)`
+- **ctor** `if(shoesOffset < 0)`
+- **ctor** `if(shoesLen < 0)`
+- **ctor** `if(shoesLen > 4096000)`
+- **ctor** `if(headAccessoryOffset < 0)`
+- **ctor** `if(headAccessoryLen < 0)`
+- **ctor** `if(headAccessoryLen > 4096000)`
+- **ctor** `if(faceAccessoryOffset < 0)`
+- **ctor** `if(faceAccessoryLen < 0)`
+- **ctor** `if(faceAccessoryLen > 4096000)`
+- **ctor** `if(earAccessoryOffset < 0)`
+- **ctor** `if(earAccessoryLen < 0)`
+- **ctor** `if(earAccessoryLen > 4096000)`
+- **ctor** `if(skinFeatureOffset < 0)`
+- **ctor** `if(skinFeatureLen < 0)`
+- **ctor** `if(skinFeatureLen > 4096000)`
+- **ctor** `if(glovesOffset < 0)`
+- **ctor** `if(glovesLen < 0)`
+- **ctor** `if(glovesLen > 4096000)`
+- **ctor** `if(capeOffset < 0)`
+- **ctor** `if(capeLen < 0)`
+- **ctor** `if(capeLen > 4096000)`
+- **ctor** `if(obj instanceof PlayerSkin)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("BodyCharacteristic", bodyCharacteristicLen)`
+- **ctor** `negativeLength("Underwear", underwearLen)`
+- **ctor** `negativeLength("Face", faceLen)`
+- **ctor** `negativeLength("Eyes", eyesLen)`
+- **ctor** `negativeLength("Ears", earsLen)`
+- **ctor** `negativeLength("Mouth", mouthLen)`
+- **ctor** `negativeLength("FacialHair", facialHairLen)`
+- **ctor** `negativeLength("Haircut", haircutLen)`
+- **ctor** `negativeLength("Eyebrows", eyebrowsLen)`
+- **ctor** `negativeLength("Pants", pantsLen)`
+- **ctor** `negativeLength("Overpants", overpantsLen)`
+- **ctor** `negativeLength("Undertop", undertopLen)`
+- **ctor** `negativeLength("Overtop", overtopLen)`
+- **ctor** `negativeLength("Shoes", shoesLen)`
+- **ctor** `negativeLength("HeadAccessory", headAccessoryLen)`
+- **ctor** `negativeLength("FaceAccessory", faceAccessoryLen)`
+- **ctor** `negativeLength("EarAccessory", earAccessoryLen)`
+- **ctor** `negativeLength("SkinFeature", skinFeatureLen)`
+- **ctor** `negativeLength("Gloves", glovesLen)`
+- **ctor** `negativeLength("Cape", capeLen)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, varPos5)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, varPos9)`
+- **ctor** `peek(buf, varPos10)`
+- **ctor** `peek(buf, varPos11)`
+- **ctor** `peek(buf, varPos12)`
+- **ctor** `peek(buf, varPos13)`
+- **ctor** `peek(buf, varPos14)`
+- **ctor** `peek(buf, varPos15)`
+- **ctor** `peek(buf, varPos16)`
+- **ctor** `peek(buf, varPos17)`
+- **ctor** `peek(buf, varPos18)`
+- **ctor** `peek(buf, varPos19)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos5)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buf, pos9)`
+- **ctor** `peek(buf, pos10)`
+- **ctor** `peek(buf, pos11)`
+- **ctor** `peek(buf, pos12)`
+- **ctor** `peek(buf, pos13)`
+- **ctor** `peek(buf, pos14)`
+- **ctor** `peek(buf, pos15)`
+- **ctor** `peek(buf, pos16)`
+- **ctor** `peek(buf, pos17)`
+- **ctor** `peek(buf, pos18)`
+- **ctor** `peek(buf, pos19)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **method** `public PlayerSkin(@Nullable String bodyCharacteristic, @Nullable String underwear, @Nullable String face, @Nullable String eyes, @Nullable String ears, @Nullable String mouth, @Nullable String facialHair, @Nullable String haircut, @Nullable String eyebrows, @Nullable String pants, @Nullable String overpants, @Nullable String undertop, @Nullable String overtop, @Nullable String shoes, @Nullable String headAccessory, @Nullable String faceAccessory, @Nullable String earAccessory, @Nullable String skinFeature, @Nullable String gloves, @Nullable String cape)`
+- **method** `public PlayerSkin()`
+- **method** `public PlayerSkin(@Nonnull PlayerSkin other)`
+- **method** `new PlayerSkin()`
+- **method** `new PlayerSkin()`
+- **ctor** `readBytes(buf, offset, 3)`
+- **ctor** `readBytes(buf, offset, 3)`
+- **ctor** `readBytes(buffer, offset, 3)`
+- **ctor** `readVarString(buf, varPos0, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos1, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos2, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos3, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos4, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos5, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos6, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos7, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos8, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos9, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos10, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos11, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos12, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos13, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos14, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos15, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos16, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos17, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos18, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos19, PacketIO.UTF8)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `setIntLE(bodyCharacteristicOffsetSlot, -1)`
+- **ctor** `setIntLE(underwearOffsetSlot, -1)`
+- **ctor** `setIntLE(faceOffsetSlot, -1)`
+- **ctor** `setIntLE(eyesOffsetSlot, -1)`
+- **ctor** `setIntLE(earsOffsetSlot, -1)`
+- **ctor** `setIntLE(mouthOffsetSlot, -1)`
+- **ctor** `setIntLE(facialHairOffsetSlot, -1)`
+- **ctor** `setIntLE(haircutOffsetSlot, -1)`
+- **ctor** `setIntLE(eyebrowsOffsetSlot, -1)`
+- **ctor** `setIntLE(pantsOffsetSlot, -1)`
+- **ctor** `setIntLE(overpantsOffsetSlot, -1)`
+- **ctor** `setIntLE(undertopOffsetSlot, -1)`
+- **ctor** `setIntLE(overtopOffsetSlot, -1)`
+- **ctor** `setIntLE(shoesOffsetSlot, -1)`
+- **ctor** `setIntLE(headAccessoryOffsetSlot, -1)`
+- **ctor** `setIntLE(faceAccessoryOffsetSlot, -1)`
+- **ctor** `setIntLE(earAccessoryOffsetSlot, -1)`
+- **ctor** `setIntLE(skinFeatureOffsetSlot, -1)`
+- **ctor** `setIntLE(glovesOffsetSlot, -1)`
+- **ctor** `setIntLE(capeOffsetSlot, -1)`
+- **ctor** `stringSize(this.bodyCharacteristic)`
+- **ctor** `stringSize(this.underwear)`
+- **ctor** `stringSize(this.face)`
+- **ctor** `stringSize(this.eyes)`
+- **ctor** `stringSize(this.ears)`
+- **ctor** `stringSize(this.mouth)`
+- **ctor** `stringSize(this.facialHair)`
+- **ctor** `stringSize(this.haircut)`
+- **ctor** `stringSize(this.eyebrows)`
+- **ctor** `stringSize(this.pants)`
+- **ctor** `stringSize(this.overpants)`
+- **ctor** `stringSize(this.undertop)`
+- **ctor** `stringSize(this.overtop)`
+- **ctor** `stringSize(this.shoes)`
+- **ctor** `stringSize(this.headAccessory)`
+- **ctor** `stringSize(this.faceAccessory)`
+- **ctor** `stringSize(this.earAccessory)`
+- **ctor** `stringSize(this.skinFeature)`
+- **ctor** `stringSize(this.gloves)`
+- **ctor** `stringSize(this.cape)`
+- **ctor** `stringTooLong("BodyCharacteristic", bodyCharacteristicLen, 4096000)`
+- **ctor** `stringTooLong("Underwear", underwearLen, 4096000)`
+- **ctor** `stringTooLong("Face", faceLen, 4096000)`
+- **ctor** `stringTooLong("Eyes", eyesLen, 4096000)`
+- **ctor** `stringTooLong("Ears", earsLen, 4096000)`
+- **ctor** `stringTooLong("Mouth", mouthLen, 4096000)`
+- **ctor** `stringTooLong("FacialHair", facialHairLen, 4096000)`
+- **ctor** `stringTooLong("Haircut", haircutLen, 4096000)`
+- **ctor** `stringTooLong("Eyebrows", eyebrowsLen, 4096000)`
+- **ctor** `stringTooLong("Pants", pantsLen, 4096000)`
+- **ctor** `stringTooLong("Overpants", overpantsLen, 4096000)`
+- **ctor** `stringTooLong("Undertop", undertopLen, 4096000)`
+- **ctor** `stringTooLong("Overtop", overtopLen, 4096000)`
+- **ctor** `stringTooLong("Shoes", shoesLen, 4096000)`
+- **ctor** `stringTooLong("HeadAccessory", headAccessoryLen, 4096000)`
+- **ctor** `stringTooLong("FaceAccessory", faceAccessoryLen, 4096000)`
+- **ctor** `stringTooLong("EarAccessory", earAccessoryLen, 4096000)`
+- **ctor** `stringTooLong("SkinFeature", skinFeatureLen, 4096000)`
+- **ctor** `stringTooLong("Gloves", glovesLen, 4096000)`
+- **ctor** `stringTooLong("Cape", capeLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeVarString(buf, this.bodyCharacteristic, 4096000)`
+- **ctor** `writeVarString(buf, this.underwear, 4096000)`
+- **ctor** `writeVarString(buf, this.face, 4096000)`
+- **ctor** `writeVarString(buf, this.eyes, 4096000)`
+- **ctor** `writeVarString(buf, this.ears, 4096000)`
+- **ctor** `writeVarString(buf, this.mouth, 4096000)`
+- **ctor** `writeVarString(buf, this.facialHair, 4096000)`
+- **ctor** `writeVarString(buf, this.haircut, 4096000)`
+- **ctor** `writeVarString(buf, this.eyebrows, 4096000)`
+- **ctor** `writeVarString(buf, this.pants, 4096000)`
+- **ctor** `writeVarString(buf, this.overpants, 4096000)`
+- **ctor** `writeVarString(buf, this.undertop, 4096000)`
+- **ctor** `writeVarString(buf, this.overtop, 4096000)`
+- **ctor** `writeVarString(buf, this.shoes, 4096000)`
+- **ctor** `writeVarString(buf, this.headAccessory, 4096000)`
+- **ctor** `writeVarString(buf, this.faceAccessory, 4096000)`
+- **ctor** `writeVarString(buf, this.earAccessory, 4096000)`
+- **ctor** `writeVarString(buf, this.skinFeature, 4096000)`
+- **ctor** `writeVarString(buf, this.gloves, 4096000)`
+- **ctor** `writeVarString(buf, this.cape, 4096000)`
+

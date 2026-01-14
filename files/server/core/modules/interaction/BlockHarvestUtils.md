@@ -1,0 +1,454 @@
+﻿# server/core/modules/interaction/BlockHarvestUtils.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/core/modules/interaction/BlockHarvestUtils.java`
+
+## Types
+
+### class `BlockHarvestUtils`
+
+```java
+public class BlockHarvestUtils
+```
+
+#### Fields
+
+- `byte activeHotbarSlot`
+- `Vector3i affectedBlock`
+- `Vector3i affectedBlock`
+- `Vector3i affectedBlock`
+- `Holder[] arrayOfHolder`
+- `Holder[] arrayOfHolder`
+- `Holder[] arrayOfHolder`
+- `BlockChunk blockChunk`
+- `BlockChunk blockChunk`
+- `BlockChunk blockChunkComponent`
+- `BlockChunk blockChunkComponent`
+- `BlockChunk blockChunkComponent`
+- `BlockChunk blockChunkComponent`
+- `BlockChunk blockChunkComponent`
+- `BlockChunk blockChunkComponent`
+- `BlockHealth blockDamage`
+- `BlockGathering blockGathering`
+- `BlockGathering blockGathering`
+- `BlockHealthChunk blockHealthComponent`
+- `BlockHealthChunk blockHealthComponent`
+- `BlockHealthChunk> blockHealthComponentType`
+- `BlockSection blockSection`
+- `BlockSection blockSection1`
+- `BlockSection blockSection1`
+- `int[] blockSetIndexes`
+- `BlockSetModule blockSetModule`
+- `BlockType blockTypeAsset`
+- `int blockTypeIndex`
+- `int[] blockTypeIndexes`
+- `BlockBreakingDropType breaking`
+- `BlockBreakingDropType breaking`
+- `BlockBreakingDropType breaking`
+- `boolean brokeBlock`
+- `return brokeBlock`
+- `BrokenPenalties brokenPenalties`
+- `boolean canApplyItemStackPenalties`
+- `Vector3d centerPosition`
+- `Vector3d centerPosition`
+- `ChunkColumn chunkColumnComponent`
+- `long chunkIndex`
+- `Ref<ChunkStore> chunkSectionRef`
+- `float current`
+- `float damage`
+- `BlockPhysics decoBlocks`
+- `String dropListId`
+- `String dropListId`
+- `Vector3d dropPosition`
+- `Vector3d dropPosition`
+- `Vector3d dropPosition`
+- `int dropQuantity`
+- `double durability`
+- `ItemTool.DurabilityLossBlockTypes[] durabilityLossBlockTypes`
+- `Environment environmentAsset`
+- `int environmentId`
+- `DamageBlockEvent event`
+- `BreakBlockEvent event`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `return false`
+- `int filler`
+- `int filler`
+- `int filler`
+- `int fillerX`
+- `int fillerX`
+- `int fillerX`
+- `int fillerX`
+- `int fillerY`
+- `int fillerY`
+- `int fillerY`
+- `int fillerY`
+- `int fillerZ`
+- `int fillerZ`
+- `int fillerZ`
+- `int fillerZ`
+- `GameplayConfig gameplayConfig`
+- `BlockGathering gathering`
+- `String gatherType`
+- `HarvestingDropType harvest`
+- `HarvestingDropType harvest`
+- `Item heldItem`
+- `String hitBlockTypeId`
+- `int hitBlockTypeIndex`
+- `BlockBoundingBoxes hitBoxType`
+- `int hitSoundEventLayerIndex`
+- `int hitSoundEventLayerIndex`
+- `ItemContainer hotbar`
+- `int i`
+- `GatheringEffectsConfig incorrectToolConfig`
+- `boolean isDeco`
+- `boolean isNaturalBlockBreak`
+- `Item item`
+- `String itemId`
+- `String itemId`
+- `ItemModule itemModule`
+- `List<ItemStack> itemStacks`
+- `List<ItemStack> itemStacks`
+- `ItemTool itemTool`
+- `ItemToolSpec itemToolSpec`
+- `BlockType newBlockType`
+- `return null`
+- `return null`
+- `return null`
+- `return null`
+- `return null`
+- `return null`
+- `ObjectArrayList<ItemStack> objectArrayList`
+- `String oldBlockTypeKey`
+- `String oldBlockTypeKey`
+- `String oldBlockTypeKey`
+- `Vector3i originBlock`
+- `BlockType originBlock`
+- `String particleSystemId`
+- `String particleSystemId`
+- `PhysicsDropType physics`
+- `EntityStore> playerSpatialResource`
+- `int quantity`
+- `< quantity`
+- `List<ItemStack> randomItemsToDrop`
+- `BlockGathering.BlockToolData requiredTool`
+- `ObjectList<Ref<EntityStore>> results`
+- `ObjectList<Ref<EntityStore>> results`
+- `int rotationIndex`
+- `int rotationIndex`
+- `int rotationIndex`
+- `BlockSection section`
+- `BlockSection section`
+- `BlockSection section`
+- `int setBlockSettings`
+- `boolean shouldChangeState`
+- `SoftBlockDropType soft`
+- `SoftBlockDropType soft`
+- `int soundEventIndex`
+- `int soundEventIndex`
+- `int soundEventIndex`
+- `int soundEventIndex`
+- `int soundEventIndex`
+- `int soundEventIndex`
+- `BlockSoundSet soundSet`
+- `BlockSoundSet soundSet`
+- `BlockSoundSet soundSet`
+- `BlockSoundSet soundSet`
+- `return spec`
+- `float specPower`
+- `Store store`
+- `Vector3d targetBlockCenterPos`
+- `Vector3i targetBlockPosition`
+- `BlockSection targetBlockSection`
+- `BlockType targetBlockType`
+- `BlockType targetBlockTypeAsset`
+- `int targetBlockTypeIndex`
+- `int targetBlockX`
+- `int targetBlockY`
+- `int targetBlockZ`
+- `Ref<ChunkStore> targetChunkReference`
+- `ComponentAccessor<ChunkStore> targetChunkStore`
+- `int targetRotationIndex`
+- `BlockSection targetSection`
+- `World targetWorld`
+- `TimeResource timeResource`
+- `List<ItemStack> toolDrops`
+- `boolean toolsMatch`
+- `String toolStateId`
+- `return true`
+- `GatheringEffectsConfig unbreakableBlockConfig`
+- `World world`
+- `World world`
+- `World world`
+- `WorldChunk worldChunkComponent`
+- `WorldChunk worldChunkComponent`
+- `WorldChunk worldChunkComponent`
+- `WorldChunk worldChunkComponent`
+- `WorldChunk worldChunkComponent`
+- `int x`
+- `int y`
+- `int z`
+
+#### Methods / Constructors
+
+- **ctor** `add(targetBlockPos)`
+- **ctor** `add(targetBlockPos)`
+- **ctor** `add(blockPosition)`
+- **ctor** `add(0.5D, 0.0D, 0.5D)`
+- **ctor** `add(targetBlock)`
+- **ctor** `addAll(randomItemsToDrop)`
+- **ctor** `addEntities(arrayOfHolder, AddReason.SPAWN)`
+- **ctor** `addEntities(arrayOfHolder, AddReason.SPAWN)`
+- **ctor** `addEntities(arrayOfHolder, AddReason.SPAWN)`
+- **ctor** `breakBlock(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `breakBlock(targetBlockX, targetBlockY, targetBlockZ, setBlockSettings)`
+- **method** `new BreakBlockEvent(heldItemStack, targetBlockPosition, targetBlockTypeKey)`
+- **method** `double calculateDurabilityUse(@Nonnull Item item, @Nullable BlockType blockType)`  
+  _static_
+- **ctor** `calculateDurabilityUse(heldItem, targetBlockType)`
+- **method** `new DamageBlockEvent(itemStack, originBlock, targetBlockType, current, damage)`
+- **ctor** `emptyList()`
+- **ctor** `for(ItemTool.DurabilityLossBlockTypes durabilityLossBlockType : durabilityLossBlockTypes)`
+- **ctor** `for(int blockTypeIndex : blockTypeIndexes)`
+- **ctor** `for(int blockSetIndex : blockSetIndexes)`
+- **ctor** `for(int i = 0; i < quantity; i++)`
+- **ctor** `generateItemDrops(entityStore, itemStacks, dropPosition, Vector3f.ZERO)`
+- **ctor** `generateItemDrops(entityStore, toolDrops, dropPosition, Vector3f.ZERO)`
+- **ctor** `generateItemDrops(entityStore, itemStacks, dropPosition, Vector3f.ZERO)`
+- **ctor** `get(toolId)`
+- **ctor** `get(x, y, z)`
+- **ctor** `get()`
+- **ctor** `getActiveHotbarSlot()`
+- **ctor** `getAsset(gatherType)`
+- **ctor** `getAsset(environmentId)`
+- **ctor** `getAsset(targetBlockTypeIndex)`
+- **ctor** `getAsset(blockTypeIndex)`
+- **ctor** `getBlock(targetBlockX, targetBlockY, targetBlockZ)`
+- **ctor** `getBlockCenter(targetRotationIndex, targetBlockCenterPos)`
+- **ctor** `getBlockCenter(targetRotationIndex, targetBlockCenterPos)`
+- **ctor** `getBlockCenter(rotationIndex, centerPosition)`
+- **ctor** `getBlockCenter(rotationIndex, centerPosition)`
+- **ctor** `getBlockHealth(originBlock)`
+- **ctor** `getBlockHealthChunkComponentType()`
+- **ctor** `getBlockSetIndexes()`
+- **ctor** `getBlockType(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `getBlockType()`
+- **ctor** `getBlockType(affectedBlock)`
+- **ctor** `getBlockTypeIndexes()`
+- **ctor** `getBreaking()`
+- **ctor** `getBreaking()`
+- **ctor** `getBreaking()`
+- **ctor** `getBrokenPenalties()`
+- **ctor** `getChunkReference(chunkIndex)`
+- **ctor** `getComponent(chunkReference, blockHealthComponentType)`
+- **ctor** `getDamage()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDropListId()`
+- **ctor** `getDrops(blockType, quantity, itemId, dropListId)`
+- **method** `List<ItemStack> getDrops(@Nonnull BlockType blockType, int quantity, @Nullable String itemId, @Nullable String dropListId)`  
+  _static_
+- **ctor** `getDurabilityLossBlockTypes()`
+- **ctor** `getDurabilityLossOnHit()`
+- **ctor** `getDurabilityLossOnHit()`
+- **ctor** `getDurabilityLossOnHit()`
+- **ctor** `getDurabilityLossOnHit()`
+- **ctor** `getEnvironment(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `getFiller(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `getFiller(targetBlockX, targetBlockY, targetBlockZ)`
+- **ctor** `getFiller(x, y, z)`
+- **ctor** `getGameplayConfig()`
+- **ctor** `getGathering()`
+- **ctor** `getGathering()`
+- **ctor** `getGathering()`
+- **ctor** `getGathering()`
+- **ctor** `getGatherType()`
+- **ctor** `getHarvest()`
+- **ctor** `getHarvest()`
+- **ctor** `getHitSoundLayerIndex()`
+- **ctor** `getHitSoundLayerIndex()`
+- **ctor** `getHotbar()`
+- **ctor** `getId()`
+- **ctor** `getId()`
+- **ctor** `getId()`
+- **ctor** `getId()`
+- **ctor** `getIncorrectMaterialSoundLayerIndex()`
+- **ctor** `getIncorrectToolConfig()`
+- **ctor** `getIndex(hitBlockTypeId)`
+- **ctor** `getInstance()`
+- **ctor** `getItem()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getItemId()`
+- **ctor** `getOrDefault(BlockSoundEvent.Break, 0)`
+- **ctor** `getOrDefault(BlockSoundEvent.Hit, 0)`
+- **ctor** `getOrDefault(BlockSoundEvent.Break, 0)`
+- **ctor** `getOrDefault(BlockSoundEvent.Harvest, 0)`
+- **ctor** `getParticleSystemId()`
+- **ctor** `getParticleSystemId()`
+- **ctor** `getPhysics()`
+- **ctor** `getQuantity()`
+- **ctor** `getQuantity()`
+- **ctor** `getRandomItemDrops(dropListId)`
+- **ctor** `getRotationIndex(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `getRotationIndex(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `getRotationIndex(blockPosition.x, blockPosition.y, blockPosition.z)`
+- **ctor** `getSectionAtBlockY(targetBlockPos.y)`
+- **ctor** `getSectionAtBlockY(targetBlockPos.y)`
+- **ctor** `getSectionAtBlockY(targetBlockY)`
+- **ctor** `getSectionAtBlockY(y)`
+- **ctor** `getSectionAtBlockY(blockPosition.y)`
+- **ctor** `getSoft()`
+- **ctor** `getSoft()`
+- **ctor** `getSoundEventIndex()`
+- **ctor** `getSoundEventIndex()`
+- **method** `ItemToolSpec getSpecPowerDamageBlock(@Nullable Item item, @Nullable BlockType blockType, @Nullable ItemTool tool)`  
+  _static_
+- **ctor** `getSpecPowerDamageBlock(heldItem, targetBlockType, tool)`
+- **ctor** `getStateId()`
+- **ctor** `getStore()`
+- **ctor** `getTargetBlock()`
+- **ctor** `getTargetBlock()`
+- **ctor** `getThreadLocalReferenceList()`
+- **ctor** `getThreadLocalReferenceList()`
+- **ctor** `getTool()`
+- **ctor** `getTool()`
+- **ctor** `getTool(0.0D)`
+- **ctor** `getUnbreakableBlockConfig()`
+- **ctor** `getWorld()`
+- **ctor** `getWorld()`
+- **ctor** `getWorld()`
+- **ctor** `getX()`
+- **ctor** `getX()`
+- **ctor** `getY()`
+- **ctor** `getY()`
+- **ctor** `getZ()`
+- **ctor** `getZ()`
+- **ctor** `if(tool != null)`
+- **ctor** `if(blockTypeIndexes != null)`
+- **ctor** `if(blockTypeIndex == hitBlockTypeIndex)`
+- **ctor** `if(blockSetIndexes != null)`
+- **ctor** `if(fillerX != 0 || fillerY != 0 || fillerZ != 0)`
+- **ctor** `if(tool == null && heldItem != null)`
+- **ctor** `if(specPower != 0.0F)`
+- **ctor** `if(ref != null && entity != null)`
+- **ctor** `if(particleSystemId != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(hitSoundEventLayerIndex != 0)`
+- **ctor** `if(isDeco)`
+- **ctor** `if(ref != null)`
+- **ctor** `if(!toolsMatch)`
+- **ctor** `if(shouldChangeState)`
+- **ctor** `if(soundSet != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(soundSet != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(ref != null && entity != null)`
+- **ctor** `if(itemToolSpec != null)`
+- **ctor** `if(hitSoundEventLayerIndex != 0)`
+- **ctor** `if(incorrectToolConfig != null)`
+- **ctor** `if(particleSystemId != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(activeHotbarSlot != -1)`
+- **ctor** `if(fillerX != 0 || fillerY != 0 || fillerZ != 0)`
+- **ctor** `if(ref != null)`
+- **ctor** `if(!isNaturalBlockBreak)`
+- **ctor** `if(blockGathering != null)`
+- **ctor** `if(physics != null)`
+- **method** `else if(breaking != null)`
+- **method** `else if(soft != null)`
+- **method** `else if(harvest != null)`
+- **ctor** `if(fillerX != 0 || fillerY != 0 || fillerZ != 0)`
+- **ctor** `if(blockType == null)`
+- **ctor** `if(soundSet != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(fillerX != 0 || fillerY != 0 || fillerZ != 0)`
+- **ctor** `if(soundSet != null)`
+- **ctor** `if(soundEventIndex != 0)`
+- **ctor** `if(hitBoxType != null)`
+- **ctor** `if(dropListId == null && itemId == null)`
+- **ctor** `if(dropListId != null)`
+- **ctor** `if(itemId != null)`
+- **method** `new IllegalArgumentException("Unknown key! " + hitBlockTypeId)`
+- **ctor** `indexChunkFromBlock(targetBlockPosition.x, targetBlockPosition.z)`
+- **ctor** `interactivelyPickupItem(ref, itemStack, centerPosition, entityStore)`
+- **ctor** `invalidateBlock(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `invalidateBlock(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+- **ctor** `isNaturalAction(ref, entityStore)`
+- **ctor** `naturallyRemoveBlock(blockPosition, blockType, filler, quantity, itemId, dropListId, setBlockSettings, chunkReference, entityStore, chunkStore)`
+- **method** `void naturallyRemoveBlock(@Nonnull Vector3i blockPosition, @Nullable BlockType blockType, int filler, int quantity, String itemId, String dropListId, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **method** `void naturallyRemoveBlockByPhysics(@Nonnull Vector3i blockPosition, @Nonnull BlockType blockType, int filler, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **method** `new ObjectArrayList()`
+- **ctor** `performBlockBreak(world, targetBlockPos, targetBlockType, itemStack, dropQuantity, itemId, dropListId, setBlockSettings, ref, chunkReference, entityStore, chunkStore)`
+- **ctor** `performBlockBreak(world, targetBlockPos, targetBlockType, itemStack, dropQuantity, itemId, dropListId, setBlockSettings | 0x800, ref, chunkReference, entityStore, chunkStore)`
+- **method** `void performBlockBreak(@Nullable Ref<EntityStore> ref, @Nullable ItemStack heldItemStack, @Nonnull Vector3i targetBlock, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **ctor** `performBlockBreak(ref, heldItemStack, targetBlock, 0, chunkReference, entityStore, chunkStore)`
+- **method** `void performBlockBreak(@Nullable Ref<EntityStore> ref, @Nullable ItemStack heldItemStack, @Nonnull Vector3i targetBlock, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **ctor** `performBlockBreak(world, affectedBlock, targetBlockTypeAsset, heldItemStack, 0, null, null, setBlockSettings, ref, chunkReference, entityStore, chunkStore)`
+- **method** `void performBlockBreak(@Nonnull World world, @Nonnull Vector3i blockPosition, @Nonnull BlockType targetBlockTypeKey, @Nullable ItemStack heldItemStack, int dropQuantity, @Nullable String dropItemId, @Nullable String dropListId, int setBlockSettings, @Nullable Ref<EntityStore> ref, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **method** `boolean performBlockDamage(@Nonnull Vector3i targetBlock, @Nullable ItemStack itemStack, @Nullable ItemTool tool, float damageScale, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull CommandBuffer<EntityStore> commandBuffer, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **method** `boolean performBlockDamage(@Nullable LivingEntity entity, @Nullable Ref<EntityStore> ref, @Nonnull Vector3i targetBlockPos, @Nullable ItemStack itemStack, @Nullable ItemTool tool, @Nullable String toolId, boolean matchTool, float damageScale, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **method** `void performPickupByInteraction(@Nonnull Ref<EntityStore> ref, @Nonnull Vector3i targetBlock, @Nonnull BlockType blockType, int filler, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<EntityStore> entityStore, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **ctor** `playSoundEvent3d(ref, soundEventIndex, targetBlockCenterPos, entityStore)`
+- **ctor** `playSoundEvent3d(ref, hitSoundEventLayerIndex, targetBlockCenterPos, entityStore)`
+- **ctor** `playSoundEvent3d(soundEventIndex, SoundCategory.SFX, targetBlockCenterPos, entityStore)`
+- **ctor** `playSoundEvent3d(soundEventIndex, SoundCategory.SFX, targetBlockCenterPos, entityStore)`
+- **ctor** `playSoundEvent3d(ref, soundEventIndex, targetBlockCenterPos, entityStore)`
+- **ctor** `playSoundEvent3d(soundEventIndex, SoundCategory.SFX, centerPosition, entityStore)`
+- **ctor** `playSoundEvent3d(soundEventIndex, SoundCategory.SFX, centerPosition, entityStore)`
+- **ctor** `removeBlock(affectedBlock, blockType, setBlockSettings, chunkReference, chunkStore)`
+- **ctor** `removeBlock(affectedBlock, blockType, setBlockSettings, chunkReference, chunkStore)`
+- **method** `void removeBlock(@Nonnull Vector3i blockPosition, @Nonnull BlockType blockType, int setBlockSettings, @Nonnull Ref<ChunkStore> chunkReference, @Nonnull ComponentAccessor<ChunkStore> chunkStore)`  
+  _static_
+- **ctor** `removeBlock(world, blockPosition)`
+- **ctor** `setBlock(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z, newBlockType)`
+- **ctor** `setHealth(1.0F)`
+- **method** `boolean shouldPickupByInteraction(@Nullable BlockType blockType)`  
+  _static_
+- **ctor** `subtract(fillerX, fillerY, fillerZ)`
+- **ctor** `subtract(fillerX, fillerY, fillerZ)`
+- **ctor** `subtract(fillerX, fillerY, fillerZ)`
+- **ctor** `subtract(fillerX, fillerY, fillerZ)`
+- **ctor** `unpackX(filler)`
+- **ctor** `unpackX(filler)`
+- **ctor** `unpackX(filler)`
+- **ctor** `unpackX(filler)`
+- **ctor** `unpackY(filler)`
+- **ctor** `unpackY(filler)`
+- **ctor** `unpackY(filler)`
+- **ctor** `unpackY(filler)`
+- **ctor** `unpackZ(filler)`
+- **ctor** `unpackZ(filler)`
+- **ctor** `unpackZ(filler)`
+- **ctor** `unpackZ(filler)`
+- **ctor** `updateItemStackDurability(ref, itemStack, hotbar, activeHotbarSlot, -durability, entityStore)`
+- **method** `new Vector3d()`
+- **method** `new Vector3d(targetBlockPos.x + 0.5D, targetBlockPos.y, targetBlockPos.z + 0.5D)`
+- **method** `new Vector3d(targetBlockPos.x + 0.5D, targetBlockPos.y, targetBlockPos.z + 0.5D)`
+- **method** `new Vector3d()`
+- **method** `new Vector3d()`
+- **method** `new Vector3i(targetBlockPos.x, targetBlockPos.y, targetBlockPos.z)`
+

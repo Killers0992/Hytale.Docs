@@ -1,0 +1,1334 @@
+﻿# component/Store.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/component/Store.java`
+
+## Types
+
+### class `Store`
+
+```java
+public class Store implements ComponentAccessor<ECS_TYPE>
+```
+
+#### Fields
+
+- `Archetype<ECS_TYPE> archetype`
+- `Archetype<ECS_TYPE> archetype`
+- `Archetype<ECS_TYPE> archetype`
+- `Archetype<ECS_TYPE> archetype`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> archetypeChunk`
+- `BitSet archetypeChunkIndexes`
+- `BitSet[] archetypeChunkIndexesToSystemIndex`  
+  _private_
+- `BitSet archetypeChunkReuse`  
+  _final_
+- `ArchetypeChunk<ECS_TYPE>[] archetypeChunks`  
+  _private_
+- `int archetypeChunkSize`
+- `int archetypeChunkSize`
+- `ArchetypeChunkSystem<ECS_TYPE> archetypeChunkSystem`
+- `ArchetypeChunkSystem<ECS_TYPE> archetypeChunkSystem`
+- `ArchetypeChunkSystem<ECS_TYPE> archetypeChunkSystem`
+- `BitSet archetypeChunkToSystemIndex`
+- `ArchetypeDataSystem archetypeDataSystem`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `int archetypeIndex`
+- `return archetypeIndex`
+- `return archetypeIndex`
+- `int archetypeSize`  
+  _private_
+- `Object2IntMap<Archetype<ECS_TYPE>> archetypeToIndexMap`  
+  _final_
+- `CompletableFuture[] arrayOfCompletableFuture`
+- `Component[] arrayOfComponent`
+- `Holder[] arrayOfHolder`
+- `Ref[] arrayOfRef`
+- `BitSet bitSet1`
+- `BitSet bitSet1`
+- `CommandBuffer<ECS_TYPE> buffer`
+- `return buffer`
+- `ArchetypeChunk<ECS_TYPE> chunk`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `int chunkEntityRef`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `CommandBuffer<ECS_TYPE> commandBuffer`
+- `Deque<CommandBuffer<ECS_TYPE>> commandBuffers`  
+  _final_
+- `T component`
+- `T component`
+- `return component`
+- `T component`
+- `return component`
+- `T component`
+- `T component`
+- `Component<ECS_TYPE> component`
+- `Component<ECS_TYPE> component`
+- `Component<ECS_TYPE>> componentChange`
+- `Codec<Component<ECS_TYPE>> componentCodec`
+- `String componentId`
+- `Component<ECS_TYPE>> componentType`
+- `Component<ECS_TYPE>> componentType`
+- `Component<ECS_TYPE>> componentType`
+- `String[] componentTypeNames`
+- `int count`
+- `return count`
+- `int count`
+- `return count`
+- `int count`  
+  _private_
+- `Thread currentThread`
+- `ComponentRegistry.Data<?> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `ComponentRegistry.Data<ECS_TYPE> data`
+- `DataChange dataChange`
+- `boolean disableProcessingAssert`  
+  _private_
+- `instanceof DisableProcessingAssert`
+- `instanceof DisableProcessingAssert`
+- `instanceof DisableProcessingAssert`
+- `Store[] EMPTY_ARRAY`  
+  _final_
+- `long end`
+- `int entitiesSize`  
+  _private_
+- `int[] entityChunkIndex`  
+  _private_
+- `EntityDataSystem entityDataSystem`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `int entityIndex`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `BitSet entityProcessedBySystemIndexes`
+- `QuerySystem<ECS_TYPE>> entityQuerySystemType`
+- `QuerySystem<ECS_TYPE>> entityQuerySystemType`
+- `int[] entityToArchetypeChunk`  
+  _private_
+- `?> eventType`
+- `?> eventType`
+- `?> eventType`
+- `?> eventType`
+- `ExactArchetypeQuery<ECS_TYPE> exactQuery`
+- `ExactArchetypeQuery<ECS_TYPE> exactQuery`
+- `ExactArchetypeQuery<ECS_TYPE> exactQuery`
+- `ExactArchetypeQuery<ECS_TYPE> exactQuery`
+- `ECS_TYPE externalData`  
+  _final_
+- `?>> fetchTask`
+- `int firstIndex`
+- `ParallelTask<ForEachTaskData<ECS_TYPE>> forEachTask`  
+  _final_
+- `ArchetypeChunk<ECS_TYPE> fromArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> fromArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> fromArchetypeChunk`
+- `int fromArchetypeIndex`
+- `int fromArchetypeIndex`
+- `int highestUsedIndex`
+- `Holder<ECS_TYPE> holder`
+- `return holder`
+- `Holder<ECS_TYPE> holder`
+- `Holder<ECS_TYPE> holder`
+- `Holder<ECS_TYPE> holder`
+- `Holder<ECS_TYPE> holder`
+- `Holder<ECS_TYPE> holder`
+- `int holderEnd`
+- `< holderEnd`
+- `int holderEnd`
+- `< holderEnd`
+- `return holders`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `< i`
+- `int i`
+- `int i`
+- `int idx`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `int index`
+- `BitSet indexes`
+- `BitSet indexes`
+- `BitSet indexes`
+- `BitSet indexes`
+- `BitSet indexes`
+- `int j`
+- `int j`
+- `int j`
+- `int j`
+- `int j`
+- `int j`
+- `int k`
+- `int k`
+- `int lastEntityChunkIndex`
+- `int lastEntityChunkIndex`
+- `Ref<ECS_TYPE> lastEntityRef`
+- `Ref<ECS_TYPE> lastEntityRef`
+- `int lastIndex`
+- `int lastIndex`
+- `int lastSelfEntityRef`
+- `int lastSelfEntityRef`
+- `< length`
+- `< length`
+- `< length`
+- `< length`
+- `int m`
+- `int m`
+- `MetricResults metrics`
+- `MetricsRegistry<Store<?>> METRICS_REGISTRY`  
+  _final_
+- `MetricSystem metricSystem`
+- `int nameIndex`
+- `Archetype<ECS_TYPE> newArchetype`
+- `Archetype<ECS_TYPE> newArchetype`
+- `int newLength`
+- `int newLength`
+- `int newLength`
+- `< newLength`
+- `< oldArchetypeSize`
+- `int oldChunkEntityRef`
+- `T oldComponent`
+- `T oldComponent`
+- `boolean oldDisableProcessingAssert`
+- `boolean oldDisableProcessingAssert`
+- `boolean oldDisableProcessingAssert`
+- `int oldLength`
+- `int oldLength`
+- `int oldLength`
+- `< oldLength`
+- `int oldLength`
+- `int oldSystemIndex`
+- `HistoricMetric[] oldSystemMetrics`
+- `ParallelTask<EntityTickingSystem.SystemTaskData<ECS_TYPE>> parallelTask`  
+  _final_
+- `ProcessingCounter processing`  
+  _final_
+- `Ref<ECS_TYPE> ref`
+- `Ref<ECS_TYPE> ref`
+- `Ref<ECS_TYPE> ref`
+- `Ref<ECS_TYPE> ref`
+- `int refEnd`
+- `< refEnd`
+- `< refEnd`
+- `< refEnd`
+- `int refEnd`
+- `< refEnd`
+- `< refEnd`
+- `< refEnd`
+- `int refIndex`
+- `int refIndex`
+- `int refIndex`
+- `Ref<ECS_TYPE>[] refs`  
+  _private_
+- `ComponentRegistry<ECS_TYPE> registry`  
+  _final_
+- `int remaining`
+- `Resource<ECS_TYPE>[] resources`  
+  _private_
+- `int resourceSize`
+- `< resourceSize`
+- `int resourceSize`
+- `< resourceSize`
+- `int resourceSize`
+- `IResourceStorage resourceStorage`  
+  _final_
+- `Resource<ECS_TYPE>> resourceType`
+- `Resource<ECS_TYPE>> resourceType`
+- `Resource<ECS_TYPE>> resourceType`
+- `ObjectArrayList<ArchetypeChunkData> result`
+- `boolean result`
+- `return result`
+- `boolean result`
+- `return result`
+- `boolean result`
+- `return result`
+- `boolean result`
+- `return result`
+- `boolean shutdown`  
+  _private_
+- `int size`
+- `long start`
+- `int storeIndex`
+- `ISystem<?> system`
+- `HolderSystem<ECS_TYPE> system`
+- `RefSystem<ECS_TYPE> system`
+- `HolderSystem<ECS_TYPE> system`
+- `RefSystem<ECS_TYPE> system`
+- `HolderSystem<ECS_TYPE> system`
+- `HolderSystem<ECS_TYPE> system`
+- `T> system`
+- `T> system`
+- `T> system`
+- `T> system`
+- `Event> system`
+- `Event> system`
+- `Event> system`
+- `Event> system`
+- `ISystem<ECS_TYPE> system`
+- `ISystem<ECS_TYPE> system`
+- `ISystem<ECS_TYPE> system`
+- `QuerySystem<ECS_TYPE> system`
+- `T> system`
+- `QuerySystem<ECS_TYPE> system`
+- `ISystem<ECS_TYPE> system`
+- `SystemChange<ECS_TYPE> systemChange`
+- `SystemChange<ECS_TYPE> systemChange`
+- `instanceof SystemChange`
+- `boolean systemChanged`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `int systemIndex`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet systemIndexes`
+- `BitSet[] systemIndexToArchetypeChunkIndexes`  
+  _private_
+- `SystemMetricData[] systemMetricData`
+- `HistoricMetric[] systemMetrics`
+- `HistoricMetric[] systemMetrics`  
+  _private_
+- `< systemSize`
+- `int systemSize`
+- `< systemSize`
+- `int systemSize`
+- `ParallelRangeTask<ForEachTaskData<ECS_TYPE>> systemTask`
+- `ParallelRangeTask<ForEachTaskData<ECS_TYPE>> systemTask`
+- `ParallelRangeTask<ForEachTaskData<ECS_TYPE>> systemTask`
+- `< systemTaskSize`
+- `< systemTaskSize`
+- `HolderSystem<ECS_TYPE>> systemType`
+- `HolderSystem<ECS_TYPE>> systemType`
+- `RefSystem<ECS_TYPE>> systemType`
+- `HolderSystem<ECS_TYPE>> systemType`
+- `RefSystem<ECS_TYPE>> systemType`
+- `HolderSystem<ECS_TYPE>> systemType`
+- `RefSystem<ECS_TYPE>> systemType1`
+- `RefSystem<ECS_TYPE>> systemType1`
+- `Holder<ECS_TYPE> tempInternalEntityHolder`
+- `Thread thread`  
+  _final_
+- `TickableSystem tickableSystem`
+- `TickableSystem<ECS_TYPE>> tickingSystemType`
+- `TickableSystem<ECS_TYPE>> tickingSystemType`
+- `ArchetypeChunk<ECS_TYPE> toArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> toArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> toArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> toArchetypeChunk`
+- `ArchetypeChunk<ECS_TYPE> toArchetypeChunk`
+- `int toArchetypeIndex`
+- `int toArchetypeIndex`
+- `int toArchetypeIndex`
+- `int toArchetypeIndex`
+- `int toArchetypeIndex`
+- `UnknownComponents<ECS_TYPE> unknownComponents`
+- `UnknownComponents<ECS_TYPE> unknownComponents`
+- `UnknownComponents<ECS_TYPE> unknownComponents`
+- `UnknownComponents<ECS_TYPE>> unknownComponentType`
+
+#### Methods / Constructors
+
+- **method** `Archetype<ECS_TYPE> __internal_getArchetype(@Nonnull Ref<ECS_TYPE> ref)`  
+  _protected_
+- **method** `return __internal_getComponent(ref, componentType)`
+- **method** `T __internal_getComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **method** `T __internal_getResource(@Nonnull ResourceType<ECS_TYPE, T> resourceType)`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_getData()`
+- **ctor** `_internal_newEntityHolder()`
+- **ctor** `_internal_newEntityHolder()`
+- **ctor** `_internal_newEntityHolder()`
+- **ctor** `_internal_newEntityHolder()`
+- **ctor** `_internal_newEntityHolder()`
+- **ctor** `accept(archetypeChunk, commandBuffer)`
+- **ctor** `accept(this.archetypeChunks[archetypeIndex], commandBuffer)`
+- **ctor** `accept(this.archetypeChunks[archetypeIndex], commandBuffer)`
+- **ctor** `accept(this.archetypeChunks[index], commandBuffer)`
+- **ctor** `add(commandBuffer)`
+- **ctor** `add(end, end - start)`
+- **ctor** `add(archetype, componentType)`
+- **ctor** `add(newArchetype, unknownComponentType)`
+- **method** `T addComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **ctor** `addComponent(ref, componentType, component)`
+- **method** `void addComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType, @Nonnull T component)`
+- **ctor** `addComponent(componentType, component)`
+- **ctor** `addComponent(unknownComponentType, unknownComponents)`
+- **ctor** `addComponent(componentId, component, componentCodec)`
+- **ctor** `addComponent(componentType, component)`
+- **method** `Ref<ECS_TYPE>[] addEntities(@Nonnull Holder<ECS_TYPE>[] holders, @Nonnull AddReason reason)`  
+  _public_
+- **method** `return addEntities(holders, 0, holders.length, reason)`
+- **method** `Ref<ECS_TYPE>[] addEntities(@Nonnull Holder<ECS_TYPE>[] holders, int start, int length, @Nonnull AddReason reason)`  
+  _public_
+- **method** `void addEntities(@Nonnull Holder<ECS_TYPE>[] holders, @Nonnull Ref<ECS_TYPE>[] refs, @Nonnull AddReason reason)`  
+  _public_
+- **ctor** `addEntities(holders, 0, refs, 0, holders.length, reason)`
+- **method** `void addEntities(@Nonnull Holder<ECS_TYPE>[] holders, int holderStart, @Nonnull Ref<ECS_TYPE>[] refs, int refStart, int length, @Nonnull AddReason reason)`  
+  _public_
+- **method** `Ref<ECS_TYPE> addEntity(@Nonnull Archetype<ECS_TYPE> archetype, @Nonnull AddReason reason)`  
+  _public_
+- **method** `Ref<ECS_TYPE> addEntity(@Nonnull Holder<ECS_TYPE> holder, @Nonnull AddReason reason)`  
+  _public_
+- **method** `Ref<ECS_TYPE> addEntity(@Nonnull Holder<ECS_TYPE> holder, @Nonnull Ref<ECS_TYPE> ref, @Nonnull AddReason reason)`  
+  _public_
+- **ctor** `addEntity(ref, holder)`
+- **ctor** `addEntity(ref, holder)`
+- **ctor** `addEntity(ref, holder)`
+- **ctor** `addEntity(ref, holder)`
+- **ctor** `addEntity(ref, holder)`
+- **ctor** `appendTask()`
+- **ctor** `appendTask()`
+- **ctor** `appendTask()`
+- **ctor** `arraycopy(refs, refStart, this.refs, firstIndex, length)`
+- **ctor** `arraycopy(refs, m + 1, refs, m, remaining - 1)`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **ctor** `assertThread()`
+- **method** `void assertThread()`  
+  _public_
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **ctor** `assertWriteProcessing()`
+- **method** `void assertWriteProcessing()`  
+  _public_
+- **method** `new BitSet()`
+- **method** `new BitSet(this.archetypeSize)`
+- **method** `new BitSet(systemSize)`
+- **ctor** `build()`
+- **ctor** `build()`
+- **ctor** `cardinality()`
+- **ctor** `clear(j)`
+- **ctor** `clear()`
+- **ctor** `clear(toArchetypeIndex)`
+- **ctor** `clear()`
+- **ctor** `clear(archetypeIndex)`
+- **ctor** `clear()`
+- **ctor** `clear(this.archetypeSize, oldArchetypeSize)`
+- **ctor** `clear()`
+- **ctor** `clear()`
+- **ctor** `clear(archetypeIndex)`
+- **ctor** `clear()`
+- **ctor** `clear(archetypeIndex)`
+- **ctor** `clear(this.archetypeSize, archetypeIndex)`
+- **method** `ArchetypeChunkData[] collectArchetypeChunkData()`  
+  _public_
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `consume()`
+- **ctor** `contains(componentId)`
+- **method** `Holder<ECS_TYPE> copyEntity(@Nonnull Ref<ECS_TYPE> ref)`  
+  _public_
+- **method** `Holder<ECS_TYPE> copyEntity(@Nonnull Ref<ECS_TYPE> ref, @Nonnull Holder<ECS_TYPE> holder)`  
+  _public_
+- **ctor** `copyEntity(this.entityChunkIndex[refIndex], holder)`
+- **ctor** `copyOf(this.resources, resourceSize)`
+- **ctor** `copyOf(this.refs, newLength)`
+- **ctor** `copyOf(this.entityToArchetypeChunk, newLength)`
+- **ctor** `copyOf(this.entityChunkIndex, newLength)`
+- **ctor** `copyOf(this.refs, newLength)`
+- **ctor** `copyOf(this.entityToArchetypeChunk, newLength)`
+- **ctor** `copyOf(this.entityChunkIndex, newLength)`
+- **ctor** `copyOf(this.resources, resourceSize)`
+- **ctor** `copyOf(this.systemIndexToArchetypeChunkIndexes, systemSize)`
+- **ctor** `copyOf(this.archetypeChunks, newLength)`
+- **ctor** `copyOf(this.archetypeChunkIndexesToSystemIndex, newLength)`
+- **method** `Holder<ECS_TYPE> copySerializableEntity(@Nonnull Ref<ECS_TYPE> ref)`  
+  _public_
+- **method** `Holder<ECS_TYPE> copySerializableEntity(@Nonnull Ref<ECS_TYPE> ref, @Nonnull Holder<ECS_TYPE> holder)`  
+  _public_
+- **ctor** `createComponent(componentType)`
+- **ctor** `createComponent(componentType)`
+- **ctor** `createComponent(componentType)`
+- **ctor** `currentThread()`
+- **ctor** `currentThread()`
+- **ctor** `datachunk_addComponent(ref, archetypeIndex, componentType, component, commandBuffer)`
+- **ctor** `datachunk_addComponent(ref, archetypeIndex, componentType, component, commandBuffer)`
+- **ctor** `datachunk_addComponent(ref, archetypeIndex, componentType, component, commandBuffer)`
+- **ctor** `datachunk_addComponent(ref, archetypeIndex, componentType, component, commandBuffer)`
+- **method** `void datachunk_addComponent(@Nonnull Ref<ECS_TYPE> ref, int fromArchetypeIndex, @Nonnull ComponentType<ECS_TYPE, T> componentType, @Nonnull T component, @Nonnull CommandBuffer<ECS_TYPE> commandBuffer)`
+- **ctor** `defaultReturnValue(-2147483648)`
+- **ctor** `doDataUpdate()`
+- **ctor** `emptyArray()`
+- **method** `T ensureAndGetComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **method** `void ensureComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **ctor** `equals(this.thread)`
+- **method** `void fetch(@Nonnull SystemType<ECS_TYPE, T> systemType, Q query, @Nonnull List<R> results)`
+- **ctor** `fetch(this.archetypeChunks[index], this, commandBuffer, query, results)`
+- **method** `void fetch(@Nonnull Collection<Ref<ECS_TYPE>> refs, @Nonnull SystemType<ECS_TYPE, T> systemType, Q query, @Nonnull List<R> results)`
+- **ctor** `fetch(index, archetypeChunk, this, commandBuffer, query, results)`
+- **ctor** `fill(this.entityToArchetypeChunk, -2147483648)`
+- **ctor** `fill(this.entityChunkIndex, -2147483648)`
+- **ctor** `fill(this.entityToArchetypeChunk, oldLength, newLength, -2147483648)`
+- **ctor** `fill(this.entityChunkIndex, oldLength, newLength, -2147483648)`
+- **ctor** `fill(this.entityToArchetypeChunk, oldLength, newLength, -2147483648)`
+- **ctor** `fill(this.entityChunkIndex, oldLength, newLength, -2147483648)`
+- **ctor** `findOrCreateArchetypeChunk(newArchetype)`
+- **ctor** `findOrCreateArchetypeChunk(newArchetype)`
+- **method** `int findOrCreateArchetypeChunk(@Nonnull Archetype<ECS_TYPE> archetype)`  
+  _private_
+- **ctor** `for(int systemIndex = 0; systemIndex < data.getSystemSize()`
+- **ctor** `for(int index = 0; index < resourceSize; index++)`
+- **ctor** `for(int systemIndex = 0; systemIndex < data.getSystemSize()`
+- **ctor** `for(int i = 0; i < this.entitiesSize; i++)`
+- **ctor** `for(int index = 0; index < resourceSize; index++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int i = 0; i < this.archetypeSize; i++)`
+- **ctor** `for(int j = archetype.getMinIndex()`
+- **ctor** `for(int i = archetype.getMinIndex()`
+- **ctor** `for(int i = 0; i < length; i++)`
+- **ctor** `for(int i = refStart; i < refEnd; i++)`
+- **ctor** `for(int m = holderStart; m < holderEnd; m++)`
+- **ctor** `for(j = refStart, entityIndex = firstIndex; j < refEnd; j++, entityIndex++)`
+- **ctor** `for(j = 0, entityIndex = firstIndex; j < length; j++, entityIndex++)`
+- **ctor** `for(int m = refStart; m < refEnd; m++)`
+- **ctor** `for(int i = 0; i < length; i++)`
+- **ctor** `for(int i = refStart; i < refEnd; i++)`
+- **ctor** `for(int k = refStart; k < refEnd; k++)`
+- **ctor** `for(j = 0; j < length; j++)`
+- **ctor** `for(j = refStart; j < refEnd; j++)`
+- **ctor** `for(int j = holderStart; j < holderEnd; j++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int i = 0, systemTaskSize = systemTask.size()`
+- **ctor** `for(int i = 0, systemSize = systemTask.size()`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int i = 0, systemTaskSize = systemTask.size()`
+- **ctor** `for(Ref<ECS_TYPE> ref : refs)`
+- **ctor** `for(int index = 0; index < this.resources.length; index++)`
+- **ctor** `for(int i = 0; i < data.getDataChangeCount()`
+- **ctor** `for(int j = 0; j < i; j++)`
+- **ctor** `for(int systemIndex = 0; systemIndex < oldData.getSystemSize()`
+- **ctor** `for(int systemIndex = 0; systemIndex < oldData.getSystemSize()`
+- **ctor** `for(archetypeIndex = 0; archetypeIndex < oldArchetypeSize; archetypeIndex++)`
+- **ctor** `for(int systemIndex = 0; systemIndex < oldData.getSystemSize()`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int j = oldLength; j < systemSize; j++)`
+- **ctor** `for(int systemIndex = 0; systemIndex < oldLength; systemIndex++)`
+- **ctor** `for(int archetypeIndex = 0; archetypeIndex < this.archetypeSize; archetypeIndex++)`
+- **ctor** `for(int j = 0; j < this.archetypeSize; j++)`
+- **ctor** `for(int i = oldLength; i < newLength; i++)`
+- **method** `void forEachChunk(@Nonnull BiConsumer<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> consumer)`  
+  _public_
+- **method** `boolean forEachChunk(@Nonnull BiPredicate<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> predicate)`  
+  _public_
+- **method** `void forEachChunk(Query<ECS_TYPE> query, @Nonnull BiConsumer<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> consumer)`  
+  _public_
+- **method** `boolean forEachChunk(Query<ECS_TYPE> query, @Nonnull BiPredicate<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> predicate)`  
+  _public_
+- **method** `void forEachChunk(int systemIndex, @Nonnull BiConsumer<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> consumer)`  
+  _public_
+- **method** `boolean forEachChunk(int systemIndex, @Nonnull BiPredicate<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> predicate)`  
+  _public_
+- **method** `void forEachEntityParallel(IntBiObjectConsumer<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> consumer)`  
+  _public_
+- **method** `void forEachEntityParallel(Query<ECS_TYPE> query, IntBiObjectConsumer<ArchetypeChunk<ECS_TYPE>, CommandBuffer<ECS_TYPE>> consumer)`  
+  _public_
+- **ctor** `fork()`
+- **ctor** `get(j)`
+- **ctor** `get(i)`
+- **ctor** `getArchetype()`
+- **method** `Archetype<ECS_TYPE> getArchetype(@Nonnull Ref<ECS_TYPE> ref)`  
+  _public_
+- **ctor** `getArchetype()`
+- **ctor** `getArchetype()`
+- **ctor** `getArchetype()`
+- **ctor** `getArchetype()`
+- **ctor** `getArchetype()`
+- **method** `int getArchetypeChunkCount()`  
+  _public_
+- **method** `int getArchetypeChunkCountFor(int systemIndex)`  
+  _public_
+- **ctor** `getComponent(this.entityChunkIndex[refIndex], componentType)`
+- **ctor** `getComponent(chunkEntityRef, componentType)`
+- **ctor** `getComponent(chunkEntityRef, componentType)`
+- **method** `T getComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **ctor** `getComponent(componentType)`
+- **ctor** `getComponent(componentType)`
+- **ctor** `getComponent(index, unknownComponentType)`
+- **ctor** `getComponent(unknownComponentType)`
+- **ctor** `getComponent(unknownComponentType)`
+- **ctor** `getComponent(componentType)`
+- **ctor** `getComponentId(componentType)`
+- **ctor** `getComponentId(componentType)`
+- **ctor** `getComponentType()`
+- **ctor** `getData()`
+- **ctor** `getDataChange(i)`
+- **method** `int getEntityCount()`  
+  _public_
+- **method** `int getEntityCountFor(@Nonnull Query<ECS_TYPE> query)`  
+  _public_
+- **method** `int getEntityCountFor(int systemIndex)`  
+  _public_
+- **method** `ECS_TYPE getExternalData()`  
+  _public_
+- **method** `?>> getFetchTask()`
+- **ctor** `getHolderSystemType()`
+- **ctor** `getHolderSystemType()`
+- **ctor** `getHolderSystemType()`
+- **ctor** `getHolderSystemType()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getIndex()`
+- **ctor** `getInt(archetype)`
+- **ctor** `getName()`
+- **method** `ParallelTask<EntityTickingSystem.SystemTaskData<ECS_TYPE>> getParallelTask()`  
+  _public_
+- **ctor** `getQuerySystemType()`
+- **ctor** `getQuerySystemType()`
+- **ctor** `getRefSystemType()`
+- **ctor** `getRefSystemType()`
+- **ctor** `getRefSystemType()`
+- **ctor** `getRefSystemType()`
+- **method** `ComponentRegistry<ECS_TYPE> getRegistry()`  
+  _public_
+- **method** `T getResource(@Nonnull ResourceType<ECS_TYPE, T> resourceType)`
+- **ctor** `getResourceSize()`
+- **ctor** `getResourceSize()`
+- **ctor** `getResourceSize()`
+- **method** `IResourceStorage getResourceStorage()`  
+  _public_
+- **ctor** `getResourceType(index)`
+- **ctor** `getResourceType(index)`
+- **ctor** `getResourceType(index)`
+- **method** `int getStoreIndex()`  
+  _public_
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(i, systemType1)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(k, systemType1)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(systemIndex, systemType)`
+- **ctor** `getSystem(systemIndex, tickingSystemType)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem()`
+- **ctor** `getSystem()`
+- **ctor** `getSystem(i, entityQuerySystemType)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystem(systemIndex, entityQuerySystemType)`
+- **ctor** `getSystem(systemIndex)`
+- **ctor** `getSystemIndexesForType(tickingSystemType)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(systemType1)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(systemType1)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(systemType)`
+- **ctor** `getSystemIndexesForType(tickingSystemType)`
+- **ctor** `getSystemIndexesForType(tickingSystemType)`
+- **ctor** `getSystemIndexesForType(entityQuerySystemType)`
+- **ctor** `getSystemIndexesForType(entityQuerySystemType)`
+- **ctor** `getSystemMetrics()`
+- **method** `HistoricMetric[] getSystemMetrics()`  
+  _public_
+- **ctor** `getSystemSize()`
+- **ctor** `getSystemSize()`
+- **ctor** `getTickableSystemType()`
+- **ctor** `getTickableSystemType()`
+- **ctor** `getUnknownComponentType()`
+- **ctor** `grow(entityIndex)`
+- **ctor** `grow(this.entitiesSize)`
+- **ctor** `grow(archetypeIndex)`
+- **ctor** `if(system instanceof MetricSystem)`
+- **ctor** `if(resourceType != null)`
+- **ctor** `if(query instanceof ExactArchetypeQuery)`
+- **ctor** `if(i != Integer.MIN_VALUE)`
+- **ctor** `if(chunk != null)`
+- **ctor** `if(componentType != null)`
+- **ctor** `if(oldLength <= entityIndex)`
+- **ctor** `if(oldLength <= this.entitiesSize)`
+- **ctor** `if(remaining > 1)`
+- **ctor** `if(entityIndex != lastIndex)`
+- **ctor** `if(entityIndex != lastIndex)`
+- **ctor** `if(component == null)`
+- **ctor** `if(query instanceof ExactArchetypeQuery)`
+- **ctor** `if(archetypeIndex != Integer.MIN_VALUE)`
+- **ctor** `if(query instanceof ExactArchetypeQuery)`
+- **ctor** `if(archetypeIndex != Integer.MIN_VALUE)`
+- **ctor** `if(archetypeChunk != null)`
+- **ctor** `if(size != 0)`
+- **ctor** `if(query instanceof ExactArchetypeQuery)`
+- **ctor** `if(archetypeIndex != Integer.MIN_VALUE)`
+- **ctor** `if(archetypeChunkSize != 0)`
+- **ctor** `if(archetypeChunkSize != 0)`
+- **ctor** `if(this.resources[index] == null && resourceType != null)`
+- **method** `else if(this.resources[index] != null && resourceType == null)`
+- **ctor** `if(oldSystemIndex >= 0)`
+- **ctor** `if(dataChange instanceof SystemChange)`
+- **ctor** `if(system instanceof StoreSystem)`
+- **ctor** `if(system instanceof StoreSystem)`
+- **ctor** `if(dataChange instanceof ComponentChange)`
+- **ctor** `if(componentCodec != null)`
+- **ctor** `if(archetypeChunk != null)`
+- **ctor** `if(archetypeChunk != null)`
+- **method** `else if(dataChange instanceof SystemChange)`
+- **ctor** `if(system instanceof ArchetypeChunkSystem)`
+- **ctor** `if(system instanceof ArchetypeChunkSystem)`
+- **ctor** `if(oldLength < systemSize)`
+- **ctor** `if(oldLength <= archetypeIndex)`
+- **ctor** `if(system instanceof ArchetypeChunkSystem)`
+- **ctor** `if(system instanceof ArchetypeChunkSystem)`
+- **ctor** `if(archetypeIndex == this.archetypeSize - 1)`
+- **method** `new IllegalArgumentException("Unable to shutdown store while thread is still running!")`
+- **method** `new IllegalArgumentException("EntityReference is already in use!")`
+- **method** `new IllegalArgumentException("EntityReference is not for this store!")`
+- **method** `new IllegalArgumentException("EntityHolder and EntityReference array length doesn't match!")`
+- **method** `new IllegalArgumentException("EntityHolder start and length exceed array length!")`
+- **method** `new IllegalArgumentException("EntityReference start and length exceed array length!")`
+- **method** `new IllegalArgumentException("EntityReference is already in use!")`
+- **method** `new IllegalArgumentException("EntityReference is not for this store!")`
+- **method** `new IllegalArgumentException("EntityHolder and EntityReference array length doesn't match!")`
+- **method** `new IllegalArgumentException("EntityReference start and length exceed array length!")`
+- **method** `new IllegalArgumentException("EntityHolder start and length exceed array length!")`
+- **method** `new IllegalStateException("Store is already shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is shutdown!")`
+- **method** `new IllegalStateException("Store is currently processing! Ensure you aren't calling a store method from a system.")`
+- **ctor** `indexOf(system)`
+- **ctor** `init()`
+- **ctor** `init(0, size)`
+- **ctor** `init()`
+- **ctor** `init(0, archetypeChunkSize)`
+- **ctor** `init(0, archetypeChunkSize)`
+- **ctor** `init()`
+- **ctor** `init()`
+- **ctor** `init()`
+- **method** `void internal_invoke(CommandBuffer<ECS_TYPE> sourceCommandBuffer, Ref<ECS_TYPE> ref, Event param)`
+- **ctor** `internal_invoke(sourceCommandBuffer, eventType, ref, param)`
+- **method** `void internal_invoke(CommandBuffer<ECS_TYPE> sourceCommandBuffer, @Nonnull EntityEventType<ECS_TYPE, Event> systemType, Ref<ECS_TYPE> ref, Event param)`
+- **method** `void internal_invoke(CommandBuffer<ECS_TYPE> sourceCommandBuffer, Event param)`
+- **ctor** `internal_invoke(sourceCommandBuffer, eventType, param)`
+- **method** `void internal_invoke(CommandBuffer<ECS_TYPE> sourceCommandBuffer, @Nonnull WorldEventType<ECS_TYPE, Event> systemType, Event param)`
+- **ctor** `invalidate()`
+- **ctor** `invalidate(proxyReason)`
+- **ctor** `invalidate()`
+- **method** `void invoke(@Nonnull Ref<ECS_TYPE> ref, @Nonnull Event param)`
+- **ctor** `invoke(eventType, ref, param)`
+- **method** `void invoke(@Nonnull EntityEventType<ECS_TYPE, Event> systemType, @Nonnull Ref<ECS_TYPE> ref, @Nonnull Event param)`
+- **method** `void invoke(@Nonnull Event param)`
+- **ctor** `invoke(eventType, param)`
+- **method** `void invoke(@Nonnull WorldEventType<ECS_TYPE, Event> systemType, @Nonnull Event param)`
+- **ctor** `invokeParallelTask(this.forEachTask, commandBuffer)`
+- **ctor** `invokeParallelTask(this.forEachTask, commandBuffer)`
+- **ctor** `invokeParallelTask(this.fetchTask, commandBuffer, results)`
+- **ctor** `invokeParallelTask(this.fetchTask, commandBuffer, results)`
+- **ctor** `invokeParallelTask(this.parallelTask, commandBuffer)`
+- **method** `boolean isAliveInDifferentThread()`  
+  _public_
+- **ctor** `isHeld()`
+- **method** `boolean isHeld()`  
+  _public_
+- **method** `boolean isInThread()`  
+  _public_
+- **method** `boolean isProcessing()`  
+  _public_
+- **method** `boolean isShutdown()`  
+  _public_
+- **ctor** `join()`
+- **ctor** `join()`
+- **ctor** `join()`
+- **ctor** `length()`
+- **ctor** `length()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **ctor** `lock()`
+- **method** `void lock()`  
+  _public_
+- **method** `void lockInterruptibly()`  
+  _public_
+- **ctor** `mergeParallel(sourceCommandBuffer)`
+- **ctor** `nanoTime()`
+- **ctor** `nanoTime()`
+- **method** `Condition newCondition()`  
+  _public_
+- **ctor** `newHolder()`
+- **ctor** `nextSetBit(systemIndex)`
+- **ctor** `nextSetBit(systemIndex)`
+- **ctor** `nextSetBit(0)`
+- **method** `new Object2IntOpenHashMap()`
+- **method** `new ObjectArrayList(this.archetypeSize)`
+- **method** `void onAdd(@Nonnull ComponentRegistry.Data<ECS_TYPE> data)`
+- **ctor** `onEntityAdd(holder, reason, this)`
+- **ctor** `onEntityAdd(holders[m], reason, this)`
+- **ctor** `onEntityAdded(ref, reason, this, commandBuffer)`
+- **ctor** `onEntityAdded(ref, reason, this, commandBuffer)`
+- **ctor** `onEntityRemove(ref, reason, this, commandBuffer)`
+- **ctor** `onEntityRemove(refArr[k], reason, this, commandBuffer)`
+- **ctor** `onEntityRemoved(holder, reason, this)`
+- **ctor** `onEntityRemoved(holders[j], reason, this)`
+- **ctor** `onSystemAddedToArchetypeChunk(archetypeChunk)`
+- **ctor** `onSystemAddedToArchetypeChunk(archetypeChunk)`
+- **ctor** `onSystemAddedToStore(this)`
+- **ctor** `onSystemRemovedFromArchetypeChunk(archetypeChunk)`
+- **ctor** `onSystemRemovedFromArchetypeChunk(archetypeChunk)`
+- **ctor** `onSystemRemovedFromStore(this)`
+- **method** `new ParallelTask(com.hypixel.hytale.component.system.tick.EntityTickingSystem.SystemTaskData::new)`
+- **method** `new ParallelTask(ForEachTaskData::new)`
+- **method** `new ParallelTask(com.hypixel.hytale.component.system.data.EntityDataSystem.SystemTaskData::new)`
+- **method** `void pausedTick(float dt)`  
+  _public_
+- **ctor** `pop()`
+- **ctor** `previousClearBit(oldArchetypeSize - 1)`
+- **ctor** `previousClearBit(archetypeIndex - 1)`
+- **method** `new ProcessingCounter()`
+- **ctor** `put(archetype, archetypeIndex)`
+- **method** `void putComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType, @Nonnull T component)`
+- **ctor** `remove(archetype, componentType)`
+- **ctor** `removeArchetypeChunk(archetypeIndex)`
+- **ctor** `removeArchetypeChunk(archetypeIndex)`
+- **ctor** `removeArchetypeChunk(fromArchetypeIndex)`
+- **ctor** `removeArchetypeChunk(fromArchetypeIndex)`
+- **ctor** `removeArchetypeChunk(fromArchetypeIndex)`
+- **method** `void removeArchetypeChunk(int archetypeIndex)`  
+  _private_
+- **method** `void removeComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **ctor** `removeComponent(componentType)`
+- **ctor** `removeComponent(componentType)`
+- **ctor** `removeComponent(componentId, componentCodec)`
+- **ctor** `removeComponent(componentType)`
+- **ctor** `removeComponentIfExists(ref, componentType)`
+- **method** `boolean removeComponentIfExists(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **method** `Holder<ECS_TYPE>[] removeEntities(@Nonnull Ref<ECS_TYPE>[] refs, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `return removeEntities(refs, 0, refs.length, reason)`
+- **method** `Holder<ECS_TYPE>[] removeEntities(@Nonnull Ref<ECS_TYPE>[] refs, int start, int length, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `Holder<ECS_TYPE>[] removeEntities(@Nonnull Ref<ECS_TYPE>[] refs, @Nonnull Holder<ECS_TYPE>[] holders, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `return removeEntities(refs, 0, holders, 0, refs.length, reason)`
+- **method** `Holder<ECS_TYPE>[] removeEntities(@Nonnull Ref<ECS_TYPE>[] refArr, int refStart, @Nonnull Holder<ECS_TYPE>[] holders, int holderStart, int length, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `Holder<ECS_TYPE> removeEntity(@Nonnull Ref<ECS_TYPE> ref, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `Holder<ECS_TYPE> removeEntity(@Nonnull Ref<ECS_TYPE> ref, @Nonnull Holder<ECS_TYPE> holder, @Nonnull RemoveReason reason)`  
+  _public_
+- **method** `return removeEntity(ref, holder, reason, null)`
+- **method** `Holder<ECS_TYPE> removeEntity(@Nonnull Ref<ECS_TYPE> ref, @Nonnull Holder<ECS_TYPE> holder, @Nonnull RemoveReason reason, @Nullable Throwable proxyReason)`
+- **ctor** `removeEntity(chunkEntityRef, holder)`
+- **ctor** `removeEntity(chunkEntityRef, holder)`
+- **ctor** `removeEntity(this.entityChunkIndex[entityIndex], holder)`
+- **ctor** `removeEntity(this.entityChunkIndex[entityIndex], holder)`
+- **ctor** `removeEntity(oldChunkEntityRef, holder)`
+- **ctor** `removeInt(archetype)`
+- **ctor** `removeStore(this)`
+- **method** `void replaceComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType, @Nonnull T component)`
+- **method** `void replaceResource(@Nonnull ResourceType<ECS_TYPE, T> resourceType, @Nonnull T resource)`
+- **ctor** `requireNonNull(component)`
+- **ctor** `requireNonNull(component)`
+- **ctor** `requireNonNull(component)`
+- **ctor** `requireNonNull(resource)`
+- **ctor** `return(this.count > 0)`
+- **ctor** `save(this, data, resourceType, this.resources[index])`
+- **method** `CompletableFuture<Void> saveAllResources()`  
+  _public_
+- **method** `CompletableFuture<Void> saveAllResources0(@Nonnull ComponentRegistry.Data<ECS_TYPE> data)`  
+  _private_
+- **ctor** `set(j)`
+- **ctor** `set(toArchetypeIndex)`
+- **ctor** `set(archetypeIndex)`
+- **ctor** `set(j)`
+- **ctor** `set(i)`
+- **ctor** `set(archetypeIndex)`
+- **ctor** `set(systemIndex)`
+- **ctor** `set(archetypeIndex)`
+- **ctor** `setComponent(chunkEntityRef, componentType, component)`
+- **ctor** `setComponent(chunkEntityRef, componentType, component)`
+- **method** `void setEntityChunkIndex(@Nonnull Ref<ECS_TYPE> ref, int newEntityChunkIndex)`  
+  _protected_
+- **ctor** `setIndex(entityIndex)`
+- **ctor** `setIndex(entityIndex)`
+- **ctor** `setIndex(entityIndex)`
+- **ctor** `setIndex(entityIndex)`
+- **ctor** `setThread()`
+- **method** `void shutdown()`  
+  _public_
+- **method** `void shutdown0(@Nonnull ComponentRegistry.Data<ECS_TYPE> data)`
+- **ctor** `size()`
+- **ctor** `size()`
+- **ctor** `size()`
+- **ctor** `size()`
+- **ctor** `size()`
+- **ctor** `size()`
+- **ctor** `Store(@Nonnull ComponentRegistry<ECS_TYPE> registry, int storeIndex, @Nonnull ECS_TYPE externalData, @Nonnull IResourceStorage resourceStorage)`
+- **method** `void storeCommandBuffer(@Nonnull CommandBuffer<ECS_TYPE> commandBuffer)`
+- **method** `CommandBuffer<ECS_TYPE> takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `takeCommandBuffer()`
+- **ctor** `test(this.archetypeChunks[archetypeIndex], commandBuffer)`
+- **method** `void tick(float dt)`  
+  _public_
+- **ctor** `tick(dt, systemIndex, this)`
+- **method** `void tick(ArchetypeTickingSystem<ECS_TYPE> system, float dt, int systemIndex)`  
+  _public_
+- **ctor** `tick(dt, this.archetypeChunks[index], this, commandBuffer)`
+- **method** `void tickInternal(float dt, SystemType<ECS_TYPE, Tickable> tickingSystemType)`
+- **ctor** `toArray(x$0 -> new ArchetypeChunkData[x$0])`
+- **ctor** `toMetricResults(componentStore)`
+- **method** `String toString()`  
+  _public_
+- **ctor** `track(ref)`
+- **ctor** `track(ref)`
+- **ctor** `track(ref)`
+- **ctor** `track(ref)`
+- **ctor** `transferTo(tempInternalEntityHolder, toArchetypeChunk, entity -> { /* */ if (componentCodec != null)`
+- **method** `boolean tryLock()`  
+  _public_
+- **method** `boolean tryLock(long time, @Nonnull TimeUnit unit)`  
+  _public_
+- **method** `void tryRemoveComponent(@Nonnull Ref<ECS_TYPE> ref, @Nonnull ComponentType<ECS_TYPE, T> componentType)`
+- **method** `new UnknownComponents()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **ctor** `unlock()`
+- **method** `void unlock()`  
+  _public_
+- **method** `new UnsupportedOperationException("Conditions are not supported")`
+- **ctor** `updateArchetypeIndexes(data)`
+- **ctor** `updateArchetypeIndexes(data)`
+- **method** `void updateArchetypeIndexes(@Nonnull ComponentRegistry.Data<ECS_TYPE> data)`  
+  _private_
+- **method** `void updateData(@Nonnull ComponentRegistry.Data<ECS_TYPE> oldData, @Nonnull ComponentRegistry.Data<ECS_TYPE> data)`
+- **ctor** `updateData(oldData, data, dataChange)`
+- **method** `void updateData(@Nonnull ComponentRegistry.Data<ECS_TYPE> oldData, @Nonnull ComponentRegistry.Data<ECS_TYPE> newData, DataChange dataChange)`  
+  _private_
+- **ctor** `updateData0(oldData, newData, dataChange)`
+- **method** `void updateData0(@Nonnull ComponentRegistry.Data<ECS_TYPE> oldData, @Nonnull ComponentRegistry.Data<ECS_TYPE> newData, DataChange dataChange)`  
+  _private_
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validate()`
+- **ctor** `validateEmpty()`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+- **ctor** `validateRegistry(this.registry)`
+
+### class `ProcessingCounter`
+
+```java
+static class ProcessingCounter implements Lock /* */
+```
+
+#### Fields
+
+- `int count`  
+  _private_
+
+#### Methods / Constructors
+
+- **method** `boolean isHeld()`  
+  _public_
+- **method** `void lock()`  
+  _public_
+- **method** `void lockInterruptibly()`  
+  _public_
+- **method** `Condition newCondition()`  
+  _public_
+- **ctor** `return(this.count > 0)`
+- **method** `boolean tryLock()`  
+  _public_
+- **method** `boolean tryLock(long time, @Nonnull TimeUnit unit)`  
+  _public_
+- **method** `void unlock()`  
+  _public_
+- **method** `new UnsupportedOperationException("Conditions are not supported")`
+

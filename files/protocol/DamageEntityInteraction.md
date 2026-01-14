@@ -1,0 +1,474 @@
+﻿# protocol/DamageEntityInteraction.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/DamageEntityInteraction.java`
+
+## Types
+
+### class `DamageEntityInteraction`
+
+```java
+public class DamageEntityInteraction extends Interaction
+```
+
+#### Fields
+
+- `AngledDamage[] angledDamage`  
+  _public_
+- `int angledDamageCount`
+- `< angledDamageCount`
+- `int angledDamageCount`
+- `< angledDamageCount`
+- `int angledDamageOffset`
+- `int angledDamageOffsetSlot`
+- `int angledDamageSize`
+- `int arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int blocked`  
+  _public_
+- `int cameraOffset`
+- `int cameraOffsetSlot`
+- `ValidationResult cameraResult`
+- `DamageEntityInteraction copy`
+- `return copy`
+- `DamageEffects damageEffects`  
+  _public_
+- `int damageEffectsOffset`
+- `int damageEffectsOffsetSlot`
+- `ValidationResult damageEffectsResult`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int effectsOffset`
+- `int effectsOffsetSlot`
+- `ValidationResult effectsResult`
+- `int elemPos`
+- `int elemPos`
+- `EntityStatOnHit[] entityStatsOnHit`  
+  _public_
+- `int entityStatsOnHitCount`
+- `< entityStatsOnHitCount`
+- `int entityStatsOnHitCount`
+- `< entityStatsOnHitCount`
+- `int entityStatsOnHitOffset`
+- `int entityStatsOnHitOffsetSlot`
+- `int entityStatsOnHitSize`
+- `int failed`  
+  _public_
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `GameMode key`
+- `String key`
+- `int keyLen`
+- `int keyLen`
+- `int keyVarLen`
+- `InteractionSettings> m`
+- `TargetedDamage> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `int next`  
+  _public_
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `DamageEntityInteraction obj`
+- `return obj`
+- `DamageEntityInteraction other`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int result`
+- `return result`
+- `int rulesOffset`
+- `int rulesOffsetSlot`
+- `ValidationResult rulesResult`
+- `int settingsCount`
+- `< settingsCount`
+- `int settingsCount`
+- `< settingsCount`
+- `int settingsOffset`
+- `int settingsOffsetSlot`
+- `int size`
+- `return size`
+- `int sl`
+- `int startPos`
+- `ValidationResult structResult`
+- `ValidationResult structResult`
+- `int tagsCount`
+- `< tagsCount`
+- `int tagsCount`
+- `int tagsOffset`
+- `int tagsOffsetSlot`
+- `TargetedDamage> targetedDamage`
+- `int targetedDamageCount`
+- `< targetedDamageCount`
+- `int targetedDamageCount`
+- `< targetedDamageCount`
+- `int targetedDamageOffset`
+- `int targetedDamageOffsetSlot`
+- `int targetedDamageSize`
+- `return true`
+- `InteractionSettings val`
+- `TargetedDamage val`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("Tags", tagsCount, 4096000)`
+- **ctor** `arrayTooLong("AngledDamage", angledDamageCount, 4096000)`
+- **ctor** `arrayTooLong("EntityStatsOnHit", entityStatsOnHitCount, 4096000)`
+- **ctor** `arrayTooLong("Tags", this.tags.length, 4096000)`
+- **ctor** `arrayTooLong("AngledDamage", this.angledDamage.length, 4096000)`
+- **ctor** `arrayTooLong("EntityStatsOnHit", this.entityStatsOnHit.length, 4096000)`
+- **method** `DamageEntityInteraction clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos0)`
+- **ctor** `computeBytesConsumed(buf, pos1)`
+- **ctor** `computeBytesConsumed(buf, pos2)`
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buf, pos5)`
+- **ctor** `computeBytesConsumed(buf, pos6)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buf, pos8)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `public DamageEntityInteraction(@Nonnull WaitForDataFrom waitForDataFrom, @Nullable InteractionEffects effects, float horizontalSpeedMultiplier, float runTime, boolean cancelOnItemChange, @Nullable Map<GameMode, InteractionSettings> settings, @Nullable InteractionRules rules, @Nullable int[] tags, @Nullable InteractionCameraSettings camera, int next, int failed, int blocked, @Nullable DamageEffects damageEffects, @Nullable AngledDamage[] angledDamage, @Nullable Map<String, TargetedDamage> targetedDamage, @Nullable EntityStatOnHit[] entityStatsOnHit)`
+- **method** `public DamageEntityInteraction(@Nonnull DamageEntityInteraction other)`
+- **method** `new DamageEntityInteraction()`
+- **method** `new DamageEntityInteraction()`
+- **method** `public DamageEntityInteraction()`
+- **method** `DamageEntityInteraction deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, varPos0)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, varPos2)`
+- **ctor** `deserialize(buf, varPos4)`
+- **ctor** `deserialize(buf, varPos5)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `dictionaryTooLarge("Settings", settingsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("TargetedDamage", targetedDamageCount, 4096000)`
+- **ctor** `duplicateKey("settings", key)`
+- **ctor** `duplicateKey("targetedDamage", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 60 bytes")`
+- **ctor** `error("Invalid offset for Effects")`
+- **ctor** `error("Offset out of bounds for Effects")`
+- **ctor** `error("Invalid offset for Settings")`
+- **ctor** `error("Offset out of bounds for Settings")`
+- **ctor** `error("Invalid dictionary count for Settings")`
+- **ctor** `error("Settings exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Rules")`
+- **ctor** `error("Offset out of bounds for Rules")`
+- **ctor** `error("Invalid offset for Tags")`
+- **ctor** `error("Offset out of bounds for Tags")`
+- **ctor** `error("Invalid array count for Tags")`
+- **ctor** `error("Tags exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Tags")`
+- **ctor** `error("Invalid offset for Camera")`
+- **ctor** `error("Offset out of bounds for Camera")`
+- **ctor** `error("Invalid offset for DamageEffects")`
+- **ctor** `error("Offset out of bounds for DamageEffects")`
+- **ctor** `error("Invalid offset for AngledDamage")`
+- **ctor** `error("Offset out of bounds for AngledDamage")`
+- **ctor** `error("Invalid array count for AngledDamage")`
+- **ctor** `error("AngledDamage exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for TargetedDamage")`
+- **ctor** `error("Offset out of bounds for TargetedDamage")`
+- **ctor** `error("Invalid dictionary count for TargetedDamage")`
+- **ctor** `error("TargetedDamage exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for EntityStatsOnHit")`
+- **ctor** `error("Offset out of bounds for EntityStatsOnHit")`
+- **ctor** `error("Invalid array count for EntityStatsOnHit")`
+- **ctor** `error("EntityStatsOnHit exceeds max length 4096000")`
+- **ctor** `for(int i = 0; i < settingsCount; i++)`
+- **ctor** `for(int i = 0; i < tagsCount; i++)`
+- **ctor** `for(int i = 0; i < angledDamageCount; i++)`
+- **ctor** `for(int i = 0; i < targetedDamageCount; i++)`
+- **ctor** `for(int i = 0; i < entityStatsOnHitCount; i++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < settingsCount; i++)`
+- **ctor** `for(int i = 0; i < angledDamageCount; i++)`
+- **ctor** `for(int i = 0; i < targetedDamageCount; i++)`
+- **ctor** `for(int i = 0; i < entityStatsOnHitCount; i++)`
+- **ctor** `getFloatLE(offset + 3)`
+- **ctor** `getFloatLE(offset + 7)`
+- **ctor** `getIntLE(offset + 12)`
+- **ctor** `getIntLE(offset + 16)`
+- **ctor** `getIntLE(offset + 20)`
+- **ctor** `getIntLE(offset + 24)`
+- **ctor** `getIntLE(offset + 28)`
+- **ctor** `getIntLE(offset + 32)`
+- **ctor** `getIntLE(offset + 36)`
+- **ctor** `getIntLE(varPos3 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 40)`
+- **ctor** `getIntLE(offset + 44)`
+- **ctor** `getIntLE(offset + 48)`
+- **ctor** `getIntLE(offset + 52)`
+- **ctor** `getIntLE(offset + 56)`
+- **ctor** `getIntLE(offset + 24)`
+- **ctor** `getIntLE(offset + 28)`
+- **ctor** `getIntLE(offset + 32)`
+- **ctor** `getIntLE(offset + 36)`
+- **ctor** `getIntLE(offset + 40)`
+- **ctor** `getIntLE(offset + 44)`
+- **ctor** `getIntLE(offset + 48)`
+- **ctor** `getIntLE(offset + 52)`
+- **ctor** `getIntLE(offset + 56)`
+- **ctor** `getIntLE(offset + 24)`
+- **ctor** `getIntLE(offset + 28)`
+- **ctor** `getIntLE(offset + 32)`
+- **ctor** `getIntLE(offset + 36)`
+- **ctor** `getIntLE(offset + 40)`
+- **ctor** `getIntLE(offset + 44)`
+- **ctor** `getIntLE(offset + 48)`
+- **ctor** `getIntLE(offset + 52)`
+- **ctor** `getIntLE(offset + 56)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.waitForDataFrom)`
+- **ctor** `hashCode(this.effects)`
+- **ctor** `hashCode(this.horizontalSpeedMultiplier)`
+- **ctor** `hashCode(this.runTime)`
+- **ctor** `hashCode(this.cancelOnItemChange)`
+- **ctor** `hashCode(this.settings)`
+- **ctor** `hashCode(this.rules)`
+- **ctor** `hashCode(this.tags)`
+- **ctor** `hashCode(this.camera)`
+- **ctor** `hashCode(this.next)`
+- **ctor** `hashCode(this.failed)`
+- **ctor** `hashCode(this.blocked)`
+- **ctor** `hashCode(this.damageEffects)`
+- **ctor** `hashCode(this.targetedDamage)`
+- **ctor** `if(this.effects != null)`
+- **ctor** `if(this.rules != null)`
+- **ctor** `if(this.tags != null)`
+- **ctor** `if(this.camera != null)`
+- **ctor** `if(this.damageEffects != null)`
+- **ctor** `if(this.angledDamage != null)`
+- **ctor** `if(this.entityStatsOnHit != null)`
+- **ctor** `if(this.angledDamage != null)`
+- **ctor** `if(this.targetedDamage != null)`
+- **ctor** `if(this.entityStatsOnHit != null)`
+- **ctor** `if(effectsOffset < 0)`
+- **ctor** `if(settingsOffset < 0)`
+- **ctor** `if(settingsCount < 0)`
+- **ctor** `if(settingsCount > 4096000)`
+- **ctor** `if(rulesOffset < 0)`
+- **ctor** `if(tagsOffset < 0)`
+- **ctor** `if(tagsCount < 0)`
+- **ctor** `if(tagsCount > 4096000)`
+- **ctor** `if(cameraOffset < 0)`
+- **ctor** `if(damageEffectsOffset < 0)`
+- **ctor** `if(angledDamageOffset < 0)`
+- **ctor** `if(angledDamageCount < 0)`
+- **ctor** `if(angledDamageCount > 4096000)`
+- **ctor** `if(targetedDamageOffset < 0)`
+- **ctor** `if(targetedDamageCount < 0)`
+- **ctor** `if(targetedDamageCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(entityStatsOnHitOffset < 0)`
+- **ctor** `if(entityStatsOnHitCount < 0)`
+- **ctor** `if(entityStatsOnHitCount > 4096000)`
+- **ctor** `if(this.settings != null)`
+- **ctor** `if(this.targetedDamage != null)`
+- **ctor** `if(obj instanceof DamageEntityInteraction)`
+- **ctor** `length(buf, varPos1)`
+- **ctor** `length(buf, varPos3)`
+- **ctor** `length(buf, varPos6)`
+- **ctor** `length(buf, varPos7)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos8)`
+- **ctor** `length(buf, pos1)`
+- **ctor** `length(buf, pos6)`
+- **ctor** `length(buf, pos7)`
+- **ctor** `length(buf, pos8)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("Settings", settingsCount)`
+- **ctor** `negativeLength("Tags", tagsCount)`
+- **ctor** `negativeLength("AngledDamage", angledDamageCount)`
+- **ctor** `negativeLength("TargetedDamage", targetedDamageCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("EntityStatsOnHit", entityStatsOnHitCount)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buf, offset, 2)`
+- **ctor** `readBytes(buffer, offset, 2)`
+- **ctor** `readVarString(buf, dictPos)`
+- **method** `int serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(effectsOffsetSlot, -1)`
+- **ctor** `setIntLE(settingsOffsetSlot, -1)`
+- **ctor** `setIntLE(rulesOffsetSlot, -1)`
+- **ctor** `setIntLE(tagsOffsetSlot, -1)`
+- **ctor** `setIntLE(cameraOffsetSlot, -1)`
+- **ctor** `setIntLE(damageEffectsOffsetSlot, -1)`
+- **ctor** `setIntLE(angledDamageOffsetSlot, -1)`
+- **ctor** `setIntLE(targetedDamageOffsetSlot, -1)`
+- **ctor** `setIntLE(entityStatsOnHitOffsetSlot, -1)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `write(buf, this.tags.length)`
+- **ctor** `write(buf, this.angledDamage.length)`
+- **ctor** `write(buf, this.entityStatsOnHit.length)`
+- **ctor** `writeByte(this.cancelOnItemChange ? 1 : 0)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeFloatLE(this.horizontalSpeedMultiplier)`
+- **ctor** `writeFloatLE(this.runTime)`
+- **ctor** `writeIntLE(this.next)`
+- **ctor** `writeIntLE(this.failed)`
+- **ctor** `writeIntLE(this.blocked)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+

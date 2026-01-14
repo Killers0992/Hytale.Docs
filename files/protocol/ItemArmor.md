@@ -1,0 +1,463 @@
+﻿# protocol/ItemArmor.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/ItemArmor.java`
+
+## Types
+
+### class `ItemArmor`
+
+```java
+public class ItemArmor
+```
+
+#### Fields
+
+- `int al`
+- `< al`
+- `< al`
+- `< al`
+- `< al`
+- `ItemArmorSlot armorSlot`  
+  _public_
+- `int arrLen`
+- `double baseDamageResistance`  
+  _public_
+- `ItemArmor copy`
+- `return copy`
+- `Cosmetic[] cosmeticsToHide`  
+  _public_
+- `int cosmeticsToHideCount`
+- `< cosmeticsToHideCount`
+- `int cosmeticsToHideCount`
+- `int cosmeticsToHideOffset`
+- `int cosmeticsToHideOffsetSlot`
+- `Modifier[]> damageClassEnhancement`
+- `int damageClassEnhancementCount`
+- `< damageClassEnhancementCount`
+- `int damageClassEnhancementCount`
+- `< damageClassEnhancementCount`
+- `int damageClassEnhancementOffset`
+- `int damageClassEnhancementOffsetSlot`
+- `int damageClassEnhancementSize`
+- `Modifier[]> damageEnhancement`
+- `int damageEnhancementCount`
+- `< damageEnhancementCount`
+- `int damageEnhancementCount`
+- `< damageEnhancementCount`
+- `int damageEnhancementOffset`
+- `int damageEnhancementOffsetSlot`
+- `int damageEnhancementSize`
+- `Modifier[]> damageResistance`
+- `int damageResistanceCount`
+- `< damageResistanceCount`
+- `int damageResistanceCount`
+- `< damageResistanceCount`
+- `int damageResistanceOffset`
+- `int damageResistanceOffsetSlot`
+- `int damageResistanceSize`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int elemPos`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int j`
+- `int key`
+- `String key`
+- `String key`
+- `String key`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyLen`
+- `int keyVarLen`
+- `int keyVarLen`
+- `int keyVarLen`
+- `Modifier[]> m`
+- `Modifier[]> m`
+- `Modifier[]> m`
+- `Modifier[]> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte nullBits`
+- `byte nullBits`
+- `byte nullBits`
+- `byte nullBits`
+- `ItemArmor obj`
+- `return obj`
+- `ItemArmor other`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int result`
+- `return result`
+- `int size`
+- `return size`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int startPos`
+- `Modifier[]> statModifiers`
+- `int statModifiersCount`
+- `< statModifiersCount`
+- `int statModifiersCount`
+- `< statModifiersCount`
+- `int statModifiersOffset`
+- `int statModifiersOffsetSlot`
+- `int statModifiersSize`
+- `return true`
+- `Modifier[] val`
+- `Modifier[] val`
+- `Modifier[] val`
+- `Modifier[] val`
+- `int valIdx`
+- `int valIdx`
+- `int valIdx`
+- `int valIdx`
+- `int valLen`
+- `< valLen`
+- `int valLen`
+- `< valLen`
+- `int valLen`
+- `< valLen`
+- `int valLen`
+- `< valLen`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrIdx`
+- `int valueArrIdx`
+- `int valueArrIdx`
+- `int valueArrIdx`
+- `int valVarLen`
+- `int valVarLen`
+- `int valVarLen`
+- `int valVarLen`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("CosmeticsToHide", cosmeticsToHideCount, 4096000)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("CosmeticsToHide", this.cosmeticsToHide.length, 4096000)`
+- **method** `ItemArmor clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos1)`
+- **ctor** `computeBytesConsumed(buf, pos2)`
+- **ctor** `computeBytesConsumed(buf, pos3)`
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **method** `int computeSize()`  
+  _public_
+- **method** `ItemArmor deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `dictionaryTooLarge("StatModifiers", statModifiersCount, 4096000)`
+- **ctor** `dictionaryTooLarge("DamageResistance", damageResistanceCount, 4096000)`
+- **ctor** `dictionaryTooLarge("DamageEnhancement", damageEnhancementCount, 4096000)`
+- **ctor** `dictionaryTooLarge("DamageClassEnhancement", damageClassEnhancementCount, 4096000)`
+- **ctor** `duplicateKey("damageResistance", key)`
+- **ctor** `duplicateKey("damageEnhancement", key)`
+- **ctor** `duplicateKey("damageClassEnhancement", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 30 bytes")`
+- **ctor** `error("Invalid offset for CosmeticsToHide")`
+- **ctor** `error("Offset out of bounds for CosmeticsToHide")`
+- **ctor** `error("Invalid array count for CosmeticsToHide")`
+- **ctor** `error("CosmeticsToHide exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading CosmeticsToHide")`
+- **ctor** `error("Invalid offset for StatModifiers")`
+- **ctor** `error("Offset out of bounds for StatModifiers")`
+- **ctor** `error("Invalid dictionary count for StatModifiers")`
+- **ctor** `error("StatModifiers exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for DamageResistance")`
+- **ctor** `error("Offset out of bounds for DamageResistance")`
+- **ctor** `error("Invalid dictionary count for DamageResistance")`
+- **ctor** `error("DamageResistance exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for DamageEnhancement")`
+- **ctor** `error("Offset out of bounds for DamageEnhancement")`
+- **ctor** `error("Invalid dictionary count for DamageEnhancement")`
+- **ctor** `error("DamageEnhancement exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for DamageClassEnhancement")`
+- **ctor** `error("Offset out of bounds for DamageClassEnhancement")`
+- **ctor** `error("Invalid dictionary count for DamageClassEnhancement")`
+- **ctor** `error("DamageClassEnhancement exceeds max length 4096000")`
+- **ctor** `error("Invalid string length for key")`
+- **ctor** `error("key exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `for(int i = 0; i < cosmeticsToHideCount; i++)`
+- **ctor** `for(int i = 0; i < statModifiersCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < damageResistanceCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < damageEnhancementCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < damageClassEnhancementCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < statModifiersCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < damageResistanceCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < damageEnhancementCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < damageClassEnhancementCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `getByte(offset)`
+- **ctor** `getByte(offset)`
+- **ctor** `getByte(offset)`
+- **ctor** `getDoubleLE(offset + 2)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **ctor** `getIntLE(offset + 10)`
+- **ctor** `getIntLE(offset + 14)`
+- **ctor** `getIntLE(offset + 18)`
+- **ctor** `getIntLE(offset + 22)`
+- **ctor** `getIntLE(offset + 26)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.armorSlot)`
+- **ctor** `hashCode(this.statModifiers)`
+- **ctor** `hashCode(this.baseDamageResistance)`
+- **ctor** `hashCode(this.damageResistance)`
+- **ctor** `hashCode(this.damageEnhancement)`
+- **ctor** `hashCode(this.damageClassEnhancement)`
+- **ctor** `if(this.cosmeticsToHide != null)`
+- **ctor** `if(this.statModifiers != null)`
+- **ctor** `if(this.damageResistance != null)`
+- **ctor** `if(this.damageEnhancement != null)`
+- **ctor** `if(this.damageClassEnhancement != null)`
+- **ctor** `if(cosmeticsToHideOffset < 0)`
+- **ctor** `if(cosmeticsToHideCount < 0)`
+- **ctor** `if(cosmeticsToHideCount > 4096000)`
+- **ctor** `if(statModifiersOffset < 0)`
+- **ctor** `if(statModifiersCount < 0)`
+- **ctor** `if(statModifiersCount > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(damageResistanceOffset < 0)`
+- **ctor** `if(damageResistanceCount < 0)`
+- **ctor** `if(damageResistanceCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(damageEnhancementOffset < 0)`
+- **ctor** `if(damageEnhancementCount < 0)`
+- **ctor** `if(damageEnhancementCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(damageClassEnhancementOffset < 0)`
+- **ctor** `if(damageClassEnhancementCount < 0)`
+- **ctor** `if(damageClassEnhancementCount > 4096000)`
+- **ctor** `if(keyLen < 0)`
+- **ctor** `if(keyLen > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(this.statModifiers != null)`
+- **ctor** `if(this.damageResistance != null)`
+- **ctor** `if(this.damageEnhancement != null)`
+- **ctor** `if(this.damageClassEnhancement != null)`
+- **ctor** `if(obj instanceof ItemArmor)`
+- **method** `public ItemArmor(@Nonnull ItemArmorSlot armorSlot, @Nullable Cosmetic[] cosmeticsToHide, @Nullable Map<Integer, Modifier[]> statModifiers, double baseDamageResistance, @Nullable Map<String, Modifier[]> damageResistance, @Nullable Map<String, Modifier[]> damageEnhancement, @Nullable Map<String, Modifier[]> damageClassEnhancement)`
+- **method** `public ItemArmor(@Nonnull ItemArmor other)`
+- **method** `new ItemArmor()`
+- **method** `new ItemArmor()`
+- **method** `public ItemArmor()`
+- **ctor** `length(buf, varPos0)`
+- **ctor** `length(buf, varPos1)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos2)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos3)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos4)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, pos1)`
+- **ctor** `length(buf, pos2)`
+- **ctor** `length(buf, pos3)`
+- **ctor** `length(buf, pos4)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("CosmeticsToHide", cosmeticsToHideCount)`
+- **ctor** `negativeLength("StatModifiers", statModifiersCount)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("DamageResistance", damageResistanceCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("DamageEnhancement", damageEnhancementCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("DamageClassEnhancement", damageClassEnhancementCount)`
+- **ctor** `negativeLength("key", keyLen)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, dictPos)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(cosmeticsToHideOffsetSlot, -1)`
+- **ctor** `setIntLE(statModifiersOffsetSlot, -1)`
+- **ctor** `setIntLE(damageResistanceOffsetSlot, -1)`
+- **ctor** `setIntLE(damageEnhancementOffsetSlot, -1)`
+- **ctor** `setIntLE(damageClassEnhancementOffsetSlot, -1)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **ctor** `stringTooLong("key", keyLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `write(buf, this.cosmeticsToHide.length)`
+- **ctor** `writeByte(nullBits)`
+- **ctor** `writeDoubleLE(this.baseDamageResistance)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+

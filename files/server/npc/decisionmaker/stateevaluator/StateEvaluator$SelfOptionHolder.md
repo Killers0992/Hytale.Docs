@@ -1,0 +1,5 @@
+﻿# server/npc/decisionmaker/stateevaluator/StateEvaluator$SelfOptionHolder.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/npc/decisionmaker/stateevaluator/StateEvaluator$SelfOptionHolder.java`
+
+_No top-level types found (parser is best-effort)._

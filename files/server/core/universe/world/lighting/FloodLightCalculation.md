@@ -1,0 +1,499 @@
+﻿# server/core/universe/world/lighting/FloodLightCalculation.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/server/core/universe/world/lighting/FloodLightCalculation.java`
+
+## Types
+
+### class `FloodLightCalculation`
+
+```java
+public class FloodLightCalculation implements LightCalculation
+```
+
+#### Fields
+
+- `int a`
+- `int a`
+- `LocalCachedChunkAccessor accessor`
+- `LocalCachedChunkAccessor accessor`
+- `AverageCollector avgChunk`  
+  _final_
+- `int b`
+- `BitSet bitSetQueue`
+- `BitSet bitSetQueue`
+- `BitSet bitSetQueue`
+- `int blockId`
+- `int blockIndex`
+- `int blockIndex`
+- `Vector3i[][] blockParts`
+- `AverageCollector blocksAvg`  
+  _final_
+- `BlockType blockType`
+- `ColorLight blockTypeLight`
+- `byte blueLight`
+- `byte blueLight`
+- `byte blueLight`
+- `byte blueLight`
+- `AverageCollector borderAvg`  
+  _final_
+- `WorldChunk chunk`
+- `WorldChunk chunk`
+- `long chunkDiff`
+- `ChunkLightingManager chunkLightingManager`  
+  _final_
+- `AtomicLong chunkLightTiming`
+- `int chunkX`
+- `int chunkX`
+- `int chunkX`
+- `int chunkY`
+- `int chunkY`
+- `int chunkZ`
+- `int chunkZ`
+- `int chunkZ`
+- `int column`
+- `int column`
+- `int column`
+- `int column`
+- `int counter`
+- `int counter`
+- `long diff`
+- `long diff`
+- `Vector3i[] directions`
+- `boolean done`
+- `AverageCollector emptyAvg`  
+  _final_
+- `long end`
+- `long end`
+- `return false`
+- `return false`
+- `boolean fineLoggable`
+- `Fluid fluid`
+- `int fluidId`
+- `ColorLight fluidLight`
+- `FluidSection fluidSection`
+- `int from`
+- `int fromBlockIndex`
+- `int fromBlockIndex`
+- `BlockType fromBlockType`
+- `BlockType fromBlockType`
+- `BlockType fromBlockType`
+- `BlockType fromBlockType`
+- `ChunkLightData fromLight`
+- `ChunkLightData fromLight`
+- `ChunkLightData fromLight`
+- `Opacity fromOpacity`
+- `Opacity fromOpacity`
+- `Opacity fromOpacity`
+- `Opacity fromOpacity`
+- `BlockSection fromSection`
+- `BlockSection fromSection`
+- `BlockSection[][] fromSections`  
+  _final_
+- `BlockSection[] fromSectionsCorners`
+- `BlockSection[] fromSectionsEdges`
+- `BlockSection[] fromSectionsSides`
+- `ChunkLightDataBuilder globalLight`
+- `CalculationResult globalLightResult`
+- `return globalLightResult`
+- `byte greenLight`
+- `byte greenLight`
+- `byte greenLight`
+- `byte greenLight`
+- `boolean handled`
+- `return handled`
+- `boolean hasSky`
+- `short height`
+- `short height`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `IntOpenHashSet intOpenHashSet`
+- `IntIterator iterator`
+- `ChunkLightDataBuilder light`
+- `return light`
+- `short lightValue`
+- `short lightValue`
+- `short lightValue`
+- `short lightValue`
+- `short lightValue`
+- `ChunkLightDataBuilder localLight`
+- `CalculationResult localLightResult`
+- `return localLightResult`
+- `int neighbourBlock`
+- `byte neighbourBlueLight`
+- `WorldChunk neighbourChunk`
+- `int neighbourColumn`
+- `byte neighbourGreenLight`
+- `byte neighbourRedLight`
+- `byte neighbourSkyLight`
+- `byte neighbourSkyLight`
+- `int newHeightChunk`
+- `short newLightValue`
+- `int nx`
+- `int nx`
+- `int nx`
+- `int ny`
+- `int ny`
+- `int nz`
+- `int nz`
+- `int nz`
+- `int oldHeightChunk`
+- `short oldLightValue`
+- `int originY`
+- `BlockSection[] partSections`
+- `int partType`
+- `byte propagatedBlueValue`
+- `byte propagatedBlueValue`
+- `byte propagatedBlueValue`
+- `byte propagatedBlueValue`
+- `byte propagatedGreenValue`
+- `byte propagatedGreenValue`
+- `byte propagatedGreenValue`
+- `byte propagatedGreenValue`
+- `byte propagatedRedValue`
+- `byte propagatedRedValue`
+- `byte propagatedRedValue`
+- `byte propagatedRedValue`
+- `byte propagatedSkyValue`
+- `byte propagatedSkyValue`
+- `byte propagatedSkyValue`
+- `byte propagatedSkyValue`
+- `byte propagatedValue`
+- `byte redLight`
+- `byte redLight`
+- `byte redLight`
+- `byte redLight`
+- `BlockSection section`
+- `BlockSection section`
+- `BlockSection section`
+- `int sectionY`
+- `int sectionY`
+- `Vector3i side`
+- `byte skyLight`
+- `byte skyLight`
+- `byte skyLight`
+- `byte skyLight`
+- `byte skyLight`
+- `byte skyLight`
+- `byte skyValue`
+- `boolean solidAir`
+- `long start`
+- `long start`
+- `int to`
+- `int toBlockIndex`
+- `int toBlockIndex`
+- `BlockType toBlockType`
+- `ChunkLightDataBuilder toLight`
+- `return toLight`
+- `Opacity toOpacity`
+- `BlockSection toSection`
+- `return true`
+- `return true`
+- `return true`
+- `World world`
+- `WorldChunk worldChunk`
+- `WorldChunk worldChunkTemp`
+- `WorldChunk worldChunkTemp`
+- `int x`
+- `int x`
+- `int x`
+- `int x`
+- `int x`
+- `int y`
+- `int y`
+- `int y`
+- `int y`
+- `int y`
+- `int y`
+- `int y`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+- `int z`
+
+#### Methods / Constructors
+
+- **ctor** `add(chunkDiff)`
+- **ctor** `add(diff)`
+- **ctor** `add(diff)`
+- **ctor** `add(diff)`
+- **ctor** `add(neighbourColumn)`
+- **ctor** `addAndGet(diff)`
+- **ctor** `addAndGet(diff)`
+- **ctor** `applyAsInt(a, b)`
+- **ctor** `applyAsInt(a, b)`
+- **ctor** `applyAsInt(a)`
+- **ctor** `applyAsInt(a)`
+- **method** `new AverageCollector()`
+- **method** `new AverageCollector()`
+- **method** `new AverageCollector()`
+- **method** `new AverageCollector()`
+- **method** `new BitSet(32768)`
+- **method** `new BitSet(1024)`
+- **method** `new BitSet(32768)`
+- **ctor** `cacheChunksInRadius()`
+- **method** `CalculationResult calculateLight(@Nonnull Vector3i chunkPosition)`  
+  _public_
+- **method** `new ChunkLightDataBuilder(changeCounter)`
+- **ctor** `clear(column)`
+- **ctor** `clear(blockIndex)`
+- **ctor** `combineLightValues(fluidLight.red, fluidLight.green, fluidLight.blue, skyValue)`
+- **ctor** `combineLightValues(blockTypeLight.red, blockTypeLight.green, blockTypeLight.blue, skyValue)`
+- **ctor** `debugAssertInTickingThread()`
+- **ctor** `floodChunkSection(worldChunk, toSection, fluidSection, chunkY)`
+- **method** `ChunkLightDataBuilder floodChunkSection(@Nonnull WorldChunk worldChunk, @Nonnull BlockSection toSection, @Nonnull FluidSection fluidSection, int chunkY)`  
+  _private_
+- **method** `ChunkLightDataBuilder floodEmptyChunkSection(@Nonnull WorldChunk worldChunk, short changeCounter, int chunkY)`  
+  _private_
+- **method** `public FloodLightCalculation(ChunkLightingManager chunkLightingManager)`
+- **ctor** `for(int y = 0; y < 10; y++)`
+- **ctor** `for(int i = 0; i < 10; i++)`
+- **ctor** `for(x = chunkX - 1; x <= chunkX + 1; x++)`
+- **ctor** `for(int z = chunkZ - 1; z <= chunkZ + 1; z++)`
+- **ctor** `for(int y = sectionIndexTo - 1; y >= sectionIndexFrom; y--)`
+- **ctor** `for(x = chunkX - 1; x <= chunkX + 1; x++)`
+- **ctor** `for(int z = chunkZ - 1; z <= chunkZ + 1; z++)`
+- **ctor** `for(int y = sectionIndexTo - 1; y >= sectionIndexFrom; y--)`
+- **ctor** `for(int x = 0; x < 32; x++)`
+- **ctor** `for(int z = 0; z < 32; z++)`
+- **ctor** `for(int y = 0; y < 32; y++)`
+- **ctor** `for(Vector2i side : Vector2i.DIRECTIONS)`
+- **ctor** `for(int y = 1; y < 32; y++)`
+- **ctor** `for(int x = 0; x < 32; x++)`
+- **ctor** `for(int z = 0; z < 32; z++)`
+- **ctor** `for(int y = 0; y < 32; y++)`
+- **ctor** `for(Vector3i side : Vector3i.BLOCK_SIDES)`
+- **ctor** `for(int partType = 0; partType < this.fromSections.length; partType++)`
+- **ctor** `for(int i = 0; i < directions.length; i++)`
+- **ctor** `for(int a = 0; a < 32; a++)`
+- **ctor** `for(int b = 0; b < 32; b++)`
+- **ctor** `for(int a = 0; a < 32; a++)`
+- **ctor** `get()`
+- **ctor** `get(blockIndex)`
+- **ctor** `getAsset(blockId)`
+- **ctor** `getAsset(fluidId)`
+- **ctor** `getChunkIfInMemory(x, z)`
+- **ctor** `getChunkIfInMemory(x, z)`
+- **ctor** `getChunkIfInMemory(x, z)`
+- **ctor** `getChunkIfInMemory(nx, nz)`
+- **ctor** `getChunkSectionReference(chunkX, chunkY, chunkZ)`
+- **ctor** `getFluidId(blockIndex)`
+- **ctor** `getHeight(column)`
+- **ctor** `getHeight(column)`
+- **ctor** `getLight(column, 3)`
+- **ctor** `getLight(neighbourColumn, 3)`
+- **ctor** `getLight(column, 3)`
+- **ctor** `getLight()`
+- **ctor** `getLight()`
+- **ctor** `getLightRaw(blockIndex)`
+- **ctor** `getLightRaw(fromBlockIndex)`
+- **ctor** `getLightRaw(fromBlockIndex)`
+- **ctor** `getLightRaw(fromBlockIndex)`
+- **ctor** `getLightRaw(toBlockIndex)`
+- **ctor** `getLightValue(lightValue, 0)`
+- **ctor** `getLightValue(lightValue, 1)`
+- **ctor** `getLightValue(lightValue, 2)`
+- **ctor** `getLightValue(lightValue, 3)`
+- **ctor** `getLightValue(lightValue, 0)`
+- **ctor** `getLightValue(lightValue, 1)`
+- **ctor** `getLightValue(lightValue, 2)`
+- **ctor** `getLightValue(lightValue, 3)`
+- **ctor** `getLightValue(lightValue, 0)`
+- **ctor** `getLightValue(lightValue, 1)`
+- **ctor** `getLightValue(lightValue, 2)`
+- **ctor** `getLightValue(lightValue, 3)`
+- **ctor** `getLightValue(lightValue, 0)`
+- **ctor** `getLightValue(lightValue, 1)`
+- **ctor** `getLightValue(lightValue, 2)`
+- **ctor** `getLightValue(lightValue, 3)`
+- **ctor** `getLightValue(oldLightValue, 0)`
+- **ctor** `getLightValue(oldLightValue, 1)`
+- **ctor** `getLightValue(oldLightValue, 2)`
+- **ctor** `getLightValue(oldLightValue, 3)`
+- **ctor** `getLocalLight()`
+- **ctor** `getLocalLight()`
+- **ctor** `getLocalLight()`
+- **ctor** `getOpacity()`
+- **ctor** `getOpacity()`
+- **ctor** `getOpacity()`
+- **ctor** `getOpacity()`
+- **ctor** `getOpacity()`
+- **ctor** `getSectionAtIndex(y)`
+- **ctor** `getSectionAtIndex(chunkY)`
+- **ctor** `getSectionAtIndex(i)`
+- **ctor** `getSectionAtIndex(y)`
+- **ctor** `getSectionAtIndex(ny)`
+- **ctor** `getSectionAtIndex(ny)`
+- **ctor** `getSkyValue(worldChunk, chunkY, x, y, z, sectionY, height)`
+- **method** `byte getSkyValue(WorldChunk worldChunk, int chunkY, int blockX, int blockY, int blockZ, int sectionY, int height)`  
+  _protected_
+- **ctor** `getWorld()`
+- **ctor** `getX()`
+- **ctor** `getX()`
+- **ctor** `getX()`
+- **ctor** `getZ()`
+- **ctor** `getZ()`
+- **ctor** `getZ()`
+- **ctor** `if(fineLoggable)`
+- **ctor** `if(done)`
+- **ctor** `if(solidAir)`
+- **ctor** `if(fineLoggable)`
+- **ctor** `if(solidAir)`
+- **ctor** `if(fineLoggable)`
+- **ctor** `if(worldChunkTemp == worldChunk)`
+- **ctor** `if(sectionY > height)`
+- **ctor** `if(column == -1)`
+- **ctor** `if(nx >= 0 && nx < 32 && /* 413 */ nz >= 0 && nz < 32)`
+- **ctor** `if(neighbourSkyLight < propagatedValue)`
+- **ctor** `if(blockTypeLight != null && fluidLight != null)`
+- **method** `else if(fluidLight != null)`
+- **method** `else if(blockTypeLight != null)`
+- **ctor** `if(lightValue != 0)`
+- **ctor** `if(blockIndex == -1)`
+- **ctor** `if(redLight < 2 && greenLight < 2 && blueLight < 2 && skyLight < 2)`
+- **ctor** `if(fromOpacity == Opacity.Semitransparent || fromOpacity == Opacity.Cutout)`
+- **ctor** `if(propagatedRedValue < 1 && propagatedGreenValue < 1 && propagatedBlueValue < 1 && propagatedSkyValue < 1)`
+- **ctor** `if(nx >= 0 && nx < 32)`
+- **ctor** `if(ny >= 0 && ny < 32)`
+- **ctor** `if(nz >= 0 && nz < 32)`
+- **ctor** `if(nx == chunkX && nz == chunkZ)`
+- **ctor** `if(fromOpacity != Opacity.Solid)`
+- **ctor** `if(redLight >= 2 || greenLight >= 2 || blueLight >= 2 || skyLight >= 2)`
+- **ctor** `if(fromOpacity == Opacity.Semitransparent || fromOpacity == Opacity.Cutout)`
+- **ctor** `if(fromOpacity != Opacity.Solid)`
+- **ctor** `if(redLight >= 3 || greenLight >= 3 || blueLight >= 3 || skyLight >= 3)`
+- **ctor** `if(fromOpacity == Opacity.Semitransparent || fromOpacity == Opacity.Cutout)`
+- **ctor** `if(redLight < 4 && greenLight < 4 && blueLight < 4 && skyLight < 4)`
+- **ctor** `if(fromOpacity == Opacity.Semitransparent || fromOpacity == Opacity.Cutout)`
+- **ctor** `if(propagatedRedValue < 1 && propagatedGreenValue < 1 && propagatedBlueValue < 1 && propagatedSkyValue < 1)`
+- **ctor** `if(toOpacity == Opacity.Cutout)`
+- **ctor** `if(propagatedRedValue < 1 && propagatedGreenValue < 1 && propagatedBlueValue < 1 && propagatedSkyValue < 1)`
+- **ctor** `indexBlock(nx, ny, nz)`
+- **ctor** `indexBlockFromColumn(column, y)`
+- **ctor** `indexColumn(x, z)`
+- **ctor** `indexColumn(nx, nz)`
+- **ctor** `indexColumn(x, z)`
+- **method** `void init(@Nonnull WorldChunk chunk)`  
+  _public_
+- **ctor** `initChunk(chunk, x, z)`
+- **method** `void initChunk(int x, int z)`  
+  _private_
+- **ctor** `initChunk(chunk, x, z)`
+- **method** `void initChunk(@Nonnull WorldChunk chunk, int x, int z)`  
+  _private_
+- **ctor** `initChunk(x - 1, z - 1)`
+- **ctor** `initChunk(x - 1, z + 1)`
+- **ctor** `initChunk(x + 1, z - 1)`
+- **ctor** `initChunk(x + 1, z + 1)`
+- **ctor** `initChunk(x - 1, z)`
+- **ctor** `initChunk(x + 1, z)`
+- **ctor** `initChunk(x, z - 1)`
+- **ctor** `initChunk(x, z + 1)`
+- **ctor** `initNeighbours(x, z)`
+- **method** `void initNeighbours(int x, int z)`  
+  _private_
+- **method** `void initNeighbours(@Nonnull LocalCachedChunkAccessor accessor, int chunkX, int chunkY, int chunkZ)`  
+  _private_
+- **ctor** `initNeighbours(accessor, chunkX, chunkY, chunkZ)`
+- **ctor** `initNeighbours(accessor, chunkX, chunkY, chunkZ)`
+- **ctor** `initNeighbourSections(accessor, chunkX - 1, chunkY, chunkZ - 1)`
+- **ctor** `initNeighbourSections(accessor, chunkX - 1, chunkY, chunkZ + 1)`
+- **ctor** `initNeighbourSections(accessor, chunkX + 1, chunkY, chunkZ - 1)`
+- **ctor** `initNeighbourSections(accessor, chunkX + 1, chunkY, chunkZ + 1)`
+- **ctor** `initNeighbourSections(accessor, chunkX - 1, chunkY, chunkZ)`
+- **ctor** `initNeighbourSections(accessor, chunkX + 1, chunkY, chunkZ)`
+- **ctor** `initNeighbourSections(accessor, chunkX, chunkY, chunkZ - 1)`
+- **ctor** `initNeighbourSections(accessor, chunkX, chunkY, chunkZ + 1)`
+- **method** `void initNeighbourSections(@Nonnull LocalCachedChunkAccessor accessor, int x, int y, int z)`  
+  _private_
+- **ctor** `initSection(chunk, x, y, z)`
+- **method** `void initSection(@Nonnull WorldChunk chunk, int x, int y, int z)`  
+  _private_
+- **ctor** `initSection(chunk, x, y + 1, z)`
+- **ctor** `initSection(chunk, x, y - 1, z)`
+- **method** `new IntOpenHashSet(1024)`
+- **ctor** `invalidateChunkSection(chunkY)`
+- **ctor** `invalidateChunkSection(y)`
+- **ctor** `invalidateGlobalLight()`
+- **method** `boolean invalidateLightAtBlock(@Nonnull WorldChunk worldChunk, int blockX, int blockY, int blockZ, @Nonnull BlockType blockType, int oldHeight, int newHeight)`  
+  _public_
+- **ctor** `invalidateLightInChunkSections(worldChunk, from, to)`
+- **method** `boolean invalidateLightInChunkSections(@Nonnull WorldChunk worldChunk, int sectionIndexFrom, int sectionIndexTo)`  
+  _public_
+- **ctor** `invalidateLocalLight()`
+- **ctor** `isEnabled()`
+- **ctor** `iterator()`
+- **ctor** `join()`
+- **ctor** `join()`
+- **ctor** `join()`
+- **ctor** `markNeedsSaving()`
+- **ctor** `markNeedsSaving()`
+- **ctor** `nanoTime()`
+- **ctor** `nanoTime()`
+- **ctor** `nanoTime()`
+- **ctor** `nanoTime()`
+- **ctor** `nextInt()`
+- **ctor** `nextSetBit(counter)`
+- **ctor** `nextSetBit(counter)`
+- **ctor** `overwrite(worldChunk)`
+- **ctor** `overwrite(worldChunk)`
+- **method** `void propagateCorner(@Nonnull BitSet bitSetQueue, @Nullable BlockSection fromSection, @Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder toLight, int fromBlockIndex, int toBlockIndex)`  
+  _private_
+- **ctor** `propagateCorners(toSection, globalLight, bitSetQueue)`
+- **method** `void propagateCorners(@Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder globalLight, @Nonnull BitSet bitSetQueue)`  
+  _public_
+- **method** `void propagateEdge(@Nonnull BitSet bitSetQueue, @Nullable BlockSection fromSection, @Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder toLight, @Nonnull Int2IntFunction fromIndex, @Nonnull Int2IntFunction toIndex)`  
+  _private_
+- **ctor** `propagateEdges(toSection, globalLight, bitSetQueue)`
+- **method** `void propagateEdges(@Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder globalLight, @Nonnull BitSet bitSetQueue)`  
+  _public_
+- **ctor** `propagateLight(bitSetQueue, toSection, globalLight)`
+- **ctor** `propagateLight(bitSetQueue, toSection, toLight)`
+- **method** `void propagateLight(@Nonnull BitSet bitSetQueue, @Nonnull BlockSection section, @Nonnull ChunkLightDataBuilder light)`  
+  _private_
+- **ctor** `propagateLight(bitSetQueue, propagatedRedValue, propagatedGreenValue, propagatedBlueValue, propagatedSkyValue, section, light, neighbourBlock)`
+- **ctor** `propagateLight(bitSetQueue, propagatedRedValue, propagatedGreenValue, propagatedBlueValue, propagatedSkyValue, toSection, toLight, toBlockIndex)`
+- **ctor** `propagateLight(bitSetQueue, propagatedRedValue, propagatedGreenValue, propagatedBlueValue, propagatedSkyValue, toSection, toLight, toBlockIndex)`
+- **ctor** `propagateLight(bitSetQueue, propagatedRedValue, propagatedGreenValue, propagatedBlueValue, propagatedSkyValue, toSection, toLight, toBlockIndex)`
+- **method** `void propagateLight(@Nonnull BitSet bitSetQueue, byte propagatedRedValue, byte propagatedGreenValue, byte propagatedBlueValue, byte propagatedSkyValue, @Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder toLight, int toBlockIndex)`  
+  _private_
+- **method** `void propagateSide(@Nonnull BitSet bitSetQueue, @Nullable BlockSection fromSection, @Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder toLight, @Nonnull IntBinaryOperator fromIndex, @Nonnull IntBinaryOperator toIndex)`  
+  _private_
+- **ctor** `propagateSides(toSection, globalLight, bitSetQueue)`
+- **method** `void propagateSides(@Nonnull BlockSection toSection, @Nonnull ChunkLightDataBuilder globalLight, @Nonnull BitSet bitSetQueue)`  
+  _public_
+- **ctor** `requireNonNull(accessor)`
+- **ctor** `requireNonNull(accessor)`
+- **ctor** `set(column)`
+- **ctor** `set(neighbourColumn)`
+- **ctor** `set(blockIndex)`
+- **ctor** `set(toBlockIndex)`
+- **ctor** `setGlobalLight(globalLight)`
+- **ctor** `setLight(neighbourColumn, 3, propagatedValue)`
+- **ctor** `setLightRaw(blockIndex, lightValue)`
+- **ctor** `setLightRaw(toBlockIndex, newLightValue)`
+- **ctor** `setLocalLight(localLight)`
+- **ctor** `switch(localLightResult)`
+- **ctor** `switch(globalLightResult)`
+- **method** `boolean testNeighboursForLocalLight(@Nonnull LocalCachedChunkAccessor accessor, @Nonnull WorldChunk worldChunk, int chunkX, int chunkY, int chunkZ)`  
+  _public_
+- **ctor** `updateGlobalLight(accessor, worldChunk, chunkX, chunkY, chunkZ, toSection, chunkLightTiming, fineLoggable)`
+- **method** `CalculationResult updateGlobalLight(@Nonnull LocalCachedChunkAccessor accessor, @Nonnull WorldChunk worldChunk, int chunkX, int chunkY, int chunkZ, @Nonnull BlockSection toSection, @Nonnull AtomicLong chunkLightTiming, boolean fineLoggable)`  
+  _public_
+- **ctor** `updateLocalLight(accessor, worldChunk, chunkX, chunkY, chunkZ, toSection, fluidSection, chunkLightTiming, fineLoggable)`
+- **method** `CalculationResult updateLocalLight(LocalCachedChunkAccessor accessor, @Nonnull WorldChunk worldChunk, int chunkX, int chunkY, int chunkZ, @Nonnull BlockSection toSection, @Nonnull FluidSection fluidSection, @Nonnull AtomicLong chunkLightTiming, boolean fineLoggable)`  
+  _public_
+- **ctor** `while(true)`
+- **ctor** `while(true)`
+- **ctor** `xFromColumn(column)`
+- **ctor** `xFromIndex(blockIndex)`
+- **ctor** `yFromIndex(blockIndex)`
+- **ctor** `zFromColumn(column)`
+- **ctor** `zFromIndex(blockIndex)`
+

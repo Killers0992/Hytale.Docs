@@ -1,0 +1,668 @@
+﻿# protocol/ComponentUpdate.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/ComponentUpdate.java`
+
+## Types
+
+### class `ComponentUpdate`
+
+```java
+public class ComponentUpdate
+```
+
+#### Fields
+
+- `String[] activeAnimations`  
+  _public_
+- `byte[] activeAnimationsBitfield`
+- `byte[] activeAnimationsBitfield`
+- `int activeAnimationsBitfieldSize`
+- `int activeAnimationsBitfieldSize`
+- `int activeAnimationsCount`
+- `< activeAnimationsCount`
+- `int activeAnimationsCount`
+- `< activeAnimationsCount`
+- `int activeAnimationsOffset`
+- `int activeAnimationsOffsetSlot`
+- `int activeAnimationsSize`
+- `int al`
+- `< al`
+- `int arrLen`
+- `int arrLen`
+- `< arrLen`
+- `int arrLen`
+- `int arrLen`
+- `< arrLen`
+- `byte[] bitfield`
+- `int bitfieldSize`
+- `int blockId`  
+  _public_
+- `CombatTextUpdate combatTextUpdate`  
+  _public_
+- `int combatTextUpdateOffset`
+- `int combatTextUpdateOffsetSlot`
+- `ValidationResult combatTextUpdateResult`
+- `ComponentUpdate copy`
+- `return copy`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `ColorLight dynamicLight`  
+  _public_
+- `int elemPos`
+- `int elemPos`
+- `EntityEffectUpdate[] entityEffectUpdates`  
+  _public_
+- `int entityEffectUpdatesCount`
+- `< entityEffectUpdatesCount`
+- `int entityEffectUpdatesCount`
+- `< entityEffectUpdatesCount`
+- `int entityEffectUpdatesOffset`
+- `int entityEffectUpdatesOffsetSlot`
+- `int entityEffectUpdatesSize`
+- `float entityScale`  
+  _public_
+- `EntityStatUpdate[]> entityStatUpdates`
+- `int entityStatUpdatesCount`
+- `< entityStatUpdatesCount`
+- `int entityStatUpdatesCount`
+- `< entityStatUpdatesCount`
+- `int entityStatUpdatesOffset`
+- `int entityStatUpdatesOffsetSlot`
+- `int entityStatUpdatesSize`
+- `int[] entityUIComponents`  
+  _public_
+- `int entityUIComponentsCount`
+- `< entityUIComponentsCount`
+- `int entityUIComponentsCount`
+- `int entityUIComponentsOffset`
+- `int entityUIComponentsOffsetSlot`
+- `Equipment equipment`  
+  _public_
+- `int equipmentOffset`
+- `int equipmentOffsetSlot`
+- `ValidationResult equipmentResult`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset10`
+- `int fieldOffset11`
+- `int fieldOffset12`
+- `int fieldOffset2`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int fieldOffset9`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `int hitboxCollisionConfigIndex`  
+  _public_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `String interactionHint`  
+  _public_
+- `int interactionHintLen`
+- `int interactionHintLen`
+- `int interactionHintOffset`
+- `int interactionHintOffsetSlot`
+- `Integer> interactions`
+- `int interactionsCount`
+- `< interactionsCount`
+- `int interactionsCount`
+- `< interactionsCount`
+- `int interactionsOffset`
+- `int interactionsOffsetSlot`
+- `ItemWithAllMetadata item`  
+  _public_
+- `int itemOffset`
+- `int itemOffsetSlot`
+- `ValidationResult itemResult`
+- `int j`
+- `int key`
+- `InteractionType key`
+- `EntityStatUpdate[]> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `Model model`  
+  _public_
+- `int modelOffset`
+- `int modelOffsetSlot`
+- `ValidationResult modelResult`
+- `MountedUpdate mounted`  
+  _public_
+- `MovementStates movementStates`  
+  _public_
+- `Nameplate nameplate`  
+  _public_
+- `int nameplateOffset`
+- `int nameplateOffsetSlot`
+- `ValidationResult nameplateResult`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `ComponentUpdate obj`
+- `return obj`
+- `ComponentUpdate other`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos10`
+- `int pos11`
+- `int pos12`
+- `int pos2`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int pos9`
+- `UUID predictionId`  
+  _public_
+- `int repulsionConfigIndex`  
+  _public_
+- `int result`
+- `return result`
+- `int size`
+- `return size`
+- `PlayerSkin skin`  
+  _public_
+- `int skinOffset`
+- `int skinOffsetSlot`
+- `ValidationResult skinResult`
+- `int sl`
+- `int sl`
+- `int[] soundEventIds`  
+  _public_
+- `int soundEventIdsCount`
+- `< soundEventIdsCount`
+- `int soundEventIdsCount`
+- `int soundEventIdsOffset`
+- `int soundEventIdsOffsetSlot`
+- `int startPos`
+- `int strLen`
+- `int strLen`
+- `ValidationResult structResult`
+- `int strVarLen`
+- `ModelTransform transform`  
+  _public_
+- `return true`
+- `ComponentUpdateType type`  
+  _public_
+- `EntityStatUpdate[] val`
+- `int val`
+- `int valIdx`
+- `int valLen`
+- `< valLen`
+- `int valueArrCount`
+- `< valueArrCount`
+- `int valueArrIdx`
+- `int valVarLen`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos10`
+- `int varPos11`
+- `int varPos12`
+- `int varPos2`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+- `int varPos9`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("EntityUIComponents", entityUIComponentsCount, 4096000)`
+- **ctor** `arrayTooLong("val", valLen, 64)`
+- **ctor** `arrayTooLong("EntityEffectUpdates", entityEffectUpdatesCount, 4096000)`
+- **ctor** `arrayTooLong("SoundEventIds", soundEventIdsCount, 4096000)`
+- **ctor** `arrayTooLong("ActiveAnimations", activeAnimationsCount, 4096000)`
+- **ctor** `arrayTooLong("EntityUIComponents", this.entityUIComponents.length, 4096000)`
+- **ctor** `arrayTooLong("EntityEffectUpdates", this.entityEffectUpdates.length, 4096000)`
+- **ctor** `arrayTooLong("SoundEventIds", this.soundEventIds.length, 4096000)`
+- **ctor** `arrayTooLong("ActiveAnimations", this.activeAnimations.length, 4096000)`
+- **method** `ComponentUpdate clone()`  
+  _public_
+- **method** `public ComponentUpdate(@Nonnull ComponentUpdateType type, @Nullable Nameplate nameplate, @Nullable int[] entityUIComponents, @Nullable CombatTextUpdate combatTextUpdate, @Nullable Model model, @Nullable PlayerSkin skin, @Nullable ItemWithAllMetadata item, int blockId, float entityScale, @Nullable Equipment equipment, @Nullable Map<Integer, EntityStatUpdate[]> entityStatUpdates, @Nullable ModelTransform transform, @Nullable MovementStates movementStates, @Nullable EntityEffectUpdate[] entityEffectUpdates, @Nullable Map<InteractionType, Integer> interactions, @Nullable ColorLight dynamicLight, int hitboxCollisionConfigIndex, int repulsionConfigIndex, @Nonnull UUID predictionId, @Nullable int[] soundEventIds, @Nullable String interactionHint, @Nullable MountedUpdate mounted, @Nullable String[] activeAnimations)`
+- **method** `public ComponentUpdate(@Nonnull ComponentUpdate other)`
+- **method** `new ComponentUpdate()`
+- **method** `new ComponentUpdate()`
+- **method** `public ComponentUpdate()`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos0)`
+- **ctor** `computeBytesConsumed(buf, pos2)`
+- **ctor** `computeBytesConsumed(buf, pos3)`
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buf, pos5)`
+- **ctor** `computeBytesConsumed(buf, pos6)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buf, pos8)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `ComponentUpdate deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, offset + 12)`
+- **ctor** `deserialize(buf, offset + 61)`
+- **ctor** `deserialize(buf, offset + 83)`
+- **ctor** `deserialize(buf, offset + 111)`
+- **ctor** `deserialize(buf, varPos0)`
+- **ctor** `deserialize(buf, varPos2)`
+- **ctor** `deserialize(buf, varPos3)`
+- **ctor** `deserialize(buf, varPos4)`
+- **ctor** `deserialize(buf, varPos5)`
+- **ctor** `deserialize(buf, varPos6)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `dictionaryTooLarge("EntityStatUpdates", entityStatUpdatesCount, 4096000)`
+- **ctor** `dictionaryTooLarge("Interactions", interactionsCount, 4096000)`
+- **ctor** `duplicateKey("interactions", key)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 211 bytes")`
+- **ctor** `error("Invalid offset for Nameplate")`
+- **ctor** `error("Offset out of bounds for Nameplate")`
+- **ctor** `error("Invalid offset for EntityUIComponents")`
+- **ctor** `error("Offset out of bounds for EntityUIComponents")`
+- **ctor** `error("Invalid array count for EntityUIComponents")`
+- **ctor** `error("EntityUIComponents exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading EntityUIComponents")`
+- **ctor** `error("Invalid offset for CombatTextUpdate")`
+- **ctor** `error("Offset out of bounds for CombatTextUpdate")`
+- **ctor** `error("Invalid offset for Model")`
+- **ctor** `error("Offset out of bounds for Model")`
+- **ctor** `error("Invalid offset for Skin")`
+- **ctor** `error("Offset out of bounds for Skin")`
+- **ctor** `error("Invalid offset for Item")`
+- **ctor** `error("Offset out of bounds for Item")`
+- **ctor** `error("Invalid offset for Equipment")`
+- **ctor** `error("Offset out of bounds for Equipment")`
+- **ctor** `error("Invalid offset for EntityStatUpdates")`
+- **ctor** `error("Offset out of bounds for EntityStatUpdates")`
+- **ctor** `error("Invalid dictionary count for EntityStatUpdates")`
+- **ctor** `error("EntityStatUpdates exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid array count for value")`
+- **ctor** `error("Invalid offset for EntityEffectUpdates")`
+- **ctor** `error("Offset out of bounds for EntityEffectUpdates")`
+- **ctor** `error("Invalid array count for EntityEffectUpdates")`
+- **ctor** `error("EntityEffectUpdates exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for Interactions")`
+- **ctor** `error("Offset out of bounds for Interactions")`
+- **ctor** `error("Invalid dictionary count for Interactions")`
+- **ctor** `error("Interactions exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for SoundEventIds")`
+- **ctor** `error("Offset out of bounds for SoundEventIds")`
+- **ctor** `error("Invalid array count for SoundEventIds")`
+- **ctor** `error("SoundEventIds exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading SoundEventIds")`
+- **ctor** `error("Invalid offset for InteractionHint")`
+- **ctor** `error("Offset out of bounds for InteractionHint")`
+- **ctor** `error("Invalid string length for InteractionHint")`
+- **ctor** `error("InteractionHint exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading InteractionHint")`
+- **ctor** `error("Invalid offset for ActiveAnimations")`
+- **ctor** `error("Offset out of bounds for ActiveAnimations")`
+- **ctor** `error("Invalid array count for ActiveAnimations")`
+- **ctor** `error("ActiveAnimations exceeds max length 4096000")`
+- **ctor** `error("Invalid string length in ActiveAnimations")`
+- **ctor** `error("Buffer overflow reading string in ActiveAnimations")`
+- **ctor** `for(int i = 0; i < entityUIComponentsCount; i++)`
+- **ctor** `for(int i = 0; i < entityStatUpdatesCount; i++)`
+- **ctor** `for(int valIdx = 0; valIdx < valLen; valIdx++)`
+- **ctor** `for(int i = 0; i < entityEffectUpdatesCount; i++)`
+- **ctor** `for(int i = 0; i < interactionsCount; i++)`
+- **ctor** `for(int i = 0; i < soundEventIdsCount; i++)`
+- **ctor** `for(int i = 0; i < activeAnimationsCount; i++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(i = 0; i < this.activeAnimations.length; i++)`
+- **ctor** `for(i = 0; i < this.activeAnimations.length; i++)`
+- **ctor** `for(String elem : this.activeAnimations)`
+- **ctor** `for(int i = 0; i < entityStatUpdatesCount; i++)`
+- **ctor** `for(int valueArrIdx = 0; valueArrIdx < valueArrCount; valueArrIdx++)`
+- **ctor** `for(int i = 0; i < entityEffectUpdatesCount; i++)`
+- **ctor** `for(int i = 0; i < interactionsCount; i++)`
+- **ctor** `for(int i = 0; i < activeAnimationsCount; i++)`
+- **ctor** `getFloatLE(offset + 8)`
+- **ctor** `getIntLE(offset + 4)`
+- **ctor** `getIntLE(offset + 87)`
+- **ctor** `getIntLE(offset + 91)`
+- **ctor** `getIntLE(offset + 159)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(varPos1 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(varPos10 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **ctor** `getIntLE(offset + 159)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **ctor** `getIntLE(offset + 159)`
+- **ctor** `getIntLE(offset + 163)`
+- **ctor** `getIntLE(offset + 167)`
+- **ctor** `getIntLE(offset + 171)`
+- **ctor** `getIntLE(offset + 175)`
+- **ctor** `getIntLE(offset + 179)`
+- **ctor** `getIntLE(offset + 183)`
+- **ctor** `getIntLE(offset + 187)`
+- **ctor** `getIntLE(offset + 191)`
+- **ctor** `getIntLE(offset + 195)`
+- **ctor** `getIntLE(offset + 199)`
+- **ctor** `getIntLE(offset + 203)`
+- **ctor** `getIntLE(offset + 207)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.type)`
+- **ctor** `hashCode(this.nameplate)`
+- **ctor** `hashCode(this.entityUIComponents)`
+- **ctor** `hashCode(this.combatTextUpdate)`
+- **ctor** `hashCode(this.model)`
+- **ctor** `hashCode(this.skin)`
+- **ctor** `hashCode(this.item)`
+- **ctor** `hashCode(this.blockId)`
+- **ctor** `hashCode(this.entityScale)`
+- **ctor** `hashCode(this.equipment)`
+- **ctor** `hashCode(this.entityStatUpdates)`
+- **ctor** `hashCode(this.transform)`
+- **ctor** `hashCode(this.movementStates)`
+- **ctor** `hashCode(this.interactions)`
+- **ctor** `hashCode(this.dynamicLight)`
+- **ctor** `hashCode(this.hitboxCollisionConfigIndex)`
+- **ctor** `hashCode(this.repulsionConfigIndex)`
+- **ctor** `hashCode(this.predictionId)`
+- **ctor** `hashCode(this.soundEventIds)`
+- **ctor** `hashCode(this.interactionHint)`
+- **ctor** `hashCode(this.mounted)`
+- **ctor** `if(this.transform != null)`
+- **ctor** `if(this.movementStates != null)`
+- **ctor** `if(this.dynamicLight != null)`
+- **ctor** `if(this.mounted != null)`
+- **ctor** `if(this.nameplate != null)`
+- **ctor** `if(this.entityUIComponents != null)`
+- **ctor** `if(this.combatTextUpdate != null)`
+- **ctor** `if(this.model != null)`
+- **ctor** `if(this.skin != null)`
+- **ctor** `if(this.item != null)`
+- **ctor** `if(this.equipment != null)`
+- **ctor** `if(this.entityEffectUpdates != null)`
+- **ctor** `if(this.soundEventIds != null)`
+- **ctor** `if(this.interactionHint != null)`
+- **ctor** `if(this.activeAnimations != null)`
+- **ctor** `if(this.entityStatUpdates != null)`
+- **ctor** `if(this.entityEffectUpdates != null)`
+- **ctor** `if(this.activeAnimations != null)`
+- **ctor** `if(nameplateOffset < 0)`
+- **ctor** `if(entityUIComponentsOffset < 0)`
+- **ctor** `if(entityUIComponentsCount < 0)`
+- **ctor** `if(entityUIComponentsCount > 4096000)`
+- **ctor** `if(combatTextUpdateOffset < 0)`
+- **ctor** `if(modelOffset < 0)`
+- **ctor** `if(skinOffset < 0)`
+- **ctor** `if(itemOffset < 0)`
+- **ctor** `if(equipmentOffset < 0)`
+- **ctor** `if(entityStatUpdatesOffset < 0)`
+- **ctor** `if(entityStatUpdatesCount < 0)`
+- **ctor** `if(entityStatUpdatesCount > 4096000)`
+- **ctor** `if(valueArrCount < 0)`
+- **ctor** `if(entityEffectUpdatesOffset < 0)`
+- **ctor** `if(entityEffectUpdatesCount < 0)`
+- **ctor** `if(entityEffectUpdatesCount > 4096000)`
+- **ctor** `if(interactionsOffset < 0)`
+- **ctor** `if(interactionsCount < 0)`
+- **ctor** `if(interactionsCount > 4096000)`
+- **ctor** `if(soundEventIdsOffset < 0)`
+- **ctor** `if(soundEventIdsCount < 0)`
+- **ctor** `if(soundEventIdsCount > 4096000)`
+- **ctor** `if(interactionHintOffset < 0)`
+- **ctor** `if(interactionHintLen < 0)`
+- **ctor** `if(interactionHintLen > 4096000)`
+- **ctor** `if(activeAnimationsOffset < 0)`
+- **ctor** `if(activeAnimationsCount < 0)`
+- **ctor** `if(activeAnimationsCount > 4096000)`
+- **ctor** `if(strLen < 0)`
+- **ctor** `if(this.entityStatUpdates != null)`
+- **ctor** `if(obj instanceof ComponentUpdate)`
+- **ctor** `length(buf, varPos1)`
+- **ctor** `length(buf, varPos7)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos8)`
+- **ctor** `length(buf, varPos9)`
+- **ctor** `length(buf, varPos10)`
+- **ctor** `length(buf, varPos12)`
+- **ctor** `length(buf, elemPos)`
+- **ctor** `length(buf, pos7)`
+- **ctor** `length(buf, pos8)`
+- **ctor** `length(buf, pos9)`
+- **ctor** `length(buf, pos12)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("EntityUIComponents", entityUIComponentsCount)`
+- **ctor** `negativeLength("EntityStatUpdates", entityStatUpdatesCount)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("EntityEffectUpdates", entityEffectUpdatesCount)`
+- **ctor** `negativeLength("Interactions", interactionsCount)`
+- **ctor** `negativeLength("SoundEventIds", soundEventIdsCount)`
+- **ctor** `negativeLength("InteractionHint", interactionHintLen)`
+- **ctor** `negativeLength("ActiveAnimations", activeAnimationsCount)`
+- **ctor** `negativeLength("activeAnimations[" + i + "]", strLen)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, varPos9)`
+- **ctor** `peek(buf, varPos10)`
+- **ctor** `peek(buf, varPos11)`
+- **ctor** `peek(buf, varPos12)`
+- **ctor** `peek(buf, elemPos)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buf, pos9)`
+- **ctor** `peek(buf, pos10)`
+- **ctor** `peek(buf, pos11)`
+- **ctor** `peek(buf, pos12)`
+- **ctor** `peek(buf, pos12)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 3)`
+- **ctor** `readBytes(buf, varPos12 + varIntLen, activeAnimationsBitfieldSize)`
+- **ctor** `readBytes(buf, offset, 3)`
+- **ctor** `readBytes(buf, pos12, bitfieldSize)`
+- **ctor** `readBytes(buffer, offset, 3)`
+- **ctor** `readUUID(buf, offset + 95)`
+- **ctor** `readVarString(buf, varPos11, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, elemPos)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(nameplateOffsetSlot, -1)`
+- **ctor** `setIntLE(entityUIComponentsOffsetSlot, -1)`
+- **ctor** `setIntLE(combatTextUpdateOffsetSlot, -1)`
+- **ctor** `setIntLE(modelOffsetSlot, -1)`
+- **ctor** `setIntLE(skinOffsetSlot, -1)`
+- **ctor** `setIntLE(itemOffsetSlot, -1)`
+- **ctor** `setIntLE(equipmentOffsetSlot, -1)`
+- **ctor** `setIntLE(entityStatUpdatesOffsetSlot, -1)`
+- **ctor** `setIntLE(entityEffectUpdatesOffsetSlot, -1)`
+- **ctor** `setIntLE(interactionsOffsetSlot, -1)`
+- **ctor** `setIntLE(soundEventIdsOffsetSlot, -1)`
+- **ctor** `setIntLE(interactionHintOffsetSlot, -1)`
+- **ctor** `setIntLE(activeAnimationsOffsetSlot, -1)`
+- **ctor** `stringSize(this.interactionHint)`
+- **ctor** `stringSize(elem)`
+- **ctor** `stringTooLong("InteractionHint", interactionHintLen, 4096000)`
+- **ctor** `stringTooLong("activeAnimations[" + i + "]", strLen, 4096000)`
+- **ctor** `sum()`
+- **method** `new UUID(0L, 0L)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `write(buf, this.entityUIComponents.length)`
+- **ctor** `write(buf, this.entityEffectUpdates.length)`
+- **ctor** `write(buf, this.soundEventIds.length)`
+- **ctor** `write(buf, this.activeAnimations.length)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeBytes(activeAnimationsBitfield)`
+- **ctor** `writeFloatLE(this.entityScale)`
+- **ctor** `writeIntLE(this.blockId)`
+- **ctor** `writeIntLE(this.hitboxCollisionConfigIndex)`
+- **ctor** `writeIntLE(this.repulsionConfigIndex)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeUUID(buf, this.predictionId)`
+- **ctor** `writeVarString(buf, this.interactionHint, 4096000)`
+- **ctor** `writeVarString(buf, this.activeAnimations[i], 4096000)`
+- **ctor** `writeZero(49)`
+- **ctor** `writeZero(22)`
+- **ctor** `writeZero(4)`
+- **ctor** `writeZero(48)`
+

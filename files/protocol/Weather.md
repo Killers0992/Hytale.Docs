@@ -1,0 +1,1269 @@
+﻿# protocol/Weather.java
+
+- **Source:** `C:/Users/Kille/Downloads/HytaleServer.jar.src/com/hypixel/hytale/protocol/Weather.java`
+
+## Types
+
+### class `Weather`
+
+```java
+public class Weather
+```
+
+#### Fields
+
+- `int arrLen`
+- `int arrLen`
+- `< arrLen`
+- `Cloud[] clouds`  
+  _public_
+- `int cloudsCount`
+- `< cloudsCount`
+- `int cloudsCount`
+- `< cloudsCount`
+- `int cloudsOffset`
+- `int cloudsOffsetSlot`
+- `int cloudsSize`
+- `Color> colorFilters`
+- `int colorFiltersCount`
+- `< colorFiltersCount`
+- `int colorFiltersCount`
+- `< colorFiltersCount`
+- `int colorFiltersOffset`
+- `int colorFiltersOffsetSlot`
+- `Weather copy`
+- `return copy`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictLen`
+- `< dictLen`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int dictPos`
+- `int elemPos`
+- `return false`
+- `int fieldOffset0`
+- `int fieldOffset1`
+- `int fieldOffset10`
+- `int fieldOffset11`
+- `int fieldOffset12`
+- `int fieldOffset13`
+- `int fieldOffset14`
+- `int fieldOffset15`
+- `int fieldOffset16`
+- `int fieldOffset17`
+- `int fieldOffset18`
+- `int fieldOffset19`
+- `int fieldOffset2`
+- `int fieldOffset20`
+- `int fieldOffset21`
+- `int fieldOffset22`
+- `int fieldOffset23`
+- `int fieldOffset3`
+- `int fieldOffset4`
+- `int fieldOffset5`
+- `int fieldOffset6`
+- `int fieldOffset7`
+- `int fieldOffset8`
+- `int fieldOffset9`
+- `int FIXED_BLOCK_SIZE`  
+  _final_
+- `NearFar fog`  
+  _public_
+- `Color> fogColors`
+- `int fogColorsCount`
+- `< fogColorsCount`
+- `int fogColorsCount`
+- `< fogColorsCount`
+- `int fogColorsOffset`
+- `int fogColorsOffsetSlot`
+- `Float> fogDensities`
+- `int fogDensitiesCount`
+- `< fogDensitiesCount`
+- `int fogDensitiesCount`
+- `< fogDensitiesCount`
+- `int fogDensitiesOffset`
+- `int fogDensitiesOffsetSlot`
+- `Float> fogHeightFalloffs`
+- `int fogHeightFalloffsCount`
+- `< fogHeightFalloffsCount`
+- `int fogHeightFalloffsCount`
+- `< fogHeightFalloffsCount`
+- `int fogHeightFalloffsOffset`
+- `int fogHeightFalloffsOffsetSlot`
+- `FogOptions fogOptions`  
+  _public_
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `int i`
+- `String id`  
+  _public_
+- `int idLen`
+- `int idLen`
+- `int idOffset`
+- `int idOffsetSlot`
+- `int key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `float key`
+- `Color> m`
+- `ColorAlpha> m`
+- `ColorAlpha> m`
+- `ColorAlpha> m`
+- `Color> m`
+- `ColorAlpha> m`
+- `ColorAlpha> m`
+- `ColorAlpha> m`
+- `Color> m`
+- `ColorAlpha> m`
+- `Color> m`
+- `Color> m`
+- `int MAX_SIZE`  
+  _final_
+- `int maxEnd`
+- `return maxEnd`
+- `ColorAlpha> moonColors`
+- `int moonColorsCount`
+- `< moonColorsCount`
+- `int moonColorsCount`
+- `< moonColorsCount`
+- `int moonColorsOffset`
+- `int moonColorsOffsetSlot`
+- `ColorAlpha> moonGlowColors`
+- `int moonGlowColorsCount`
+- `< moonGlowColorsCount`
+- `int moonGlowColorsCount`
+- `< moonGlowColorsCount`
+- `int moonGlowColorsOffset`
+- `int moonGlowColorsOffsetSlot`
+- `String> moons`
+- `Float> moonScales`
+- `int moonScalesCount`
+- `< moonScalesCount`
+- `int moonScalesCount`
+- `< moonScalesCount`
+- `int moonScalesOffset`
+- `int moonScalesOffsetSlot`
+- `int moonsCount`
+- `< moonsCount`
+- `int moonsCount`
+- `< moonsCount`
+- `int moonsOffset`
+- `int moonsOffsetSlot`
+- `int moonsSize`
+- `int NULLABLE_BIT_FIELD_SIZE`  
+  _final_
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `byte[] nullBits`
+- `Weather obj`
+- `return obj`
+- `Weather other`
+- `WeatherParticle particle`  
+  _public_
+- `int particleOffset`
+- `int particleOffsetSlot`
+- `ValidationResult particleResult`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos`
+- `int pos0`
+- `int pos1`
+- `int pos10`
+- `int pos11`
+- `int pos12`
+- `int pos13`
+- `int pos14`
+- `int pos15`
+- `int pos16`
+- `int pos17`
+- `int pos18`
+- `int pos19`
+- `int pos2`
+- `int pos20`
+- `int pos21`
+- `int pos22`
+- `int pos23`
+- `int pos3`
+- `int pos4`
+- `int pos5`
+- `int pos6`
+- `int pos7`
+- `int pos8`
+- `int pos9`
+- `int result`
+- `return result`
+- `String screenEffect`  
+  _public_
+- `ColorAlpha> screenEffectColors`
+- `int screenEffectColorsCount`
+- `< screenEffectColorsCount`
+- `int screenEffectColorsCount`
+- `< screenEffectColorsCount`
+- `int screenEffectColorsOffset`
+- `int screenEffectColorsOffsetSlot`
+- `int screenEffectLen`
+- `int screenEffectLen`
+- `int screenEffectOffset`
+- `int screenEffectOffsetSlot`
+- `int size`
+- `return size`
+- `ColorAlpha> skyBottomColors`
+- `int skyBottomColorsCount`
+- `< skyBottomColorsCount`
+- `int skyBottomColorsCount`
+- `< skyBottomColorsCount`
+- `int skyBottomColorsOffset`
+- `int skyBottomColorsOffsetSlot`
+- `ColorAlpha> skySunsetColors`
+- `int skySunsetColorsCount`
+- `< skySunsetColorsCount`
+- `int skySunsetColorsCount`
+- `< skySunsetColorsCount`
+- `int skySunsetColorsOffset`
+- `int skySunsetColorsOffsetSlot`
+- `ColorAlpha> skyTopColors`
+- `int skyTopColorsCount`
+- `< skyTopColorsCount`
+- `int skyTopColorsCount`
+- `< skyTopColorsCount`
+- `int skyTopColorsOffset`
+- `int skyTopColorsOffsetSlot`
+- `int sl`
+- `int sl`
+- `int sl`
+- `int sl`
+- `String stars`  
+  _public_
+- `int starsLen`
+- `int starsLen`
+- `int starsOffset`
+- `int starsOffsetSlot`
+- `int startPos`
+- `ValidationResult structResult`
+- `Color> sunColors`
+- `int sunColorsCount`
+- `< sunColorsCount`
+- `int sunColorsCount`
+- `< sunColorsCount`
+- `int sunColorsOffset`
+- `int sunColorsOffsetSlot`
+- `ColorAlpha> sunGlowColors`
+- `int sunGlowColorsCount`
+- `< sunGlowColorsCount`
+- `int sunGlowColorsCount`
+- `< sunGlowColorsCount`
+- `int sunGlowColorsOffset`
+- `int sunGlowColorsOffsetSlot`
+- `Color> sunlightColors`
+- `int sunlightColorsCount`
+- `< sunlightColorsCount`
+- `int sunlightColorsCount`
+- `< sunlightColorsCount`
+- `int sunlightColorsOffset`
+- `int sunlightColorsOffsetSlot`
+- `Float> sunlightDampingMultiplier`
+- `int sunlightDampingMultiplierCount`
+- `< sunlightDampingMultiplierCount`
+- `int sunlightDampingMultiplierCount`
+- `< sunlightDampingMultiplierCount`
+- `int sunlightDampingMultiplierOffset`
+- `int sunlightDampingMultiplierOffsetSlot`
+- `Float> sunScales`
+- `int sunScalesCount`
+- `< sunScalesCount`
+- `int sunScalesCount`
+- `< sunScalesCount`
+- `int sunScalesOffset`
+- `int sunScalesOffsetSlot`
+- `int[] tagIndexes`  
+  _public_
+- `int tagIndexesCount`
+- `< tagIndexesCount`
+- `int tagIndexesCount`
+- `int tagIndexesOffset`
+- `int tagIndexesOffsetSlot`
+- `return true`
+- `String val`
+- `float val`
+- `Color val`
+- `ColorAlpha val`
+- `ColorAlpha val`
+- `ColorAlpha val`
+- `Color val`
+- `float val`
+- `ColorAlpha val`
+- `ColorAlpha val`
+- `float val`
+- `ColorAlpha val`
+- `Color val`
+- `float val`
+- `float val`
+- `ColorAlpha val`
+- `Color val`
+- `Color val`
+- `int valLen`
+- `int valueLen`
+- `int valVarLen`
+- `int varBlockStart`
+- `int VARIABLE_BLOCK_START`  
+  _final_
+- `int VARIABLE_FIELD_COUNT`  
+  _final_
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varIntLen`
+- `int varPos0`
+- `int varPos1`
+- `int varPos10`
+- `int varPos11`
+- `int varPos12`
+- `int varPos13`
+- `int varPos14`
+- `int varPos15`
+- `int varPos16`
+- `int varPos17`
+- `int varPos18`
+- `int varPos19`
+- `int varPos2`
+- `int varPos20`
+- `int varPos21`
+- `int varPos22`
+- `int varPos23`
+- `int varPos3`
+- `int varPos4`
+- `int varPos5`
+- `int varPos6`
+- `int varPos7`
+- `int varPos8`
+- `int varPos9`
+- `Color> waterTints`
+- `int waterTintsCount`
+- `< waterTintsCount`
+- `int waterTintsCount`
+- `< waterTintsCount`
+- `int waterTintsOffset`
+- `int waterTintsOffsetSlot`
+
+#### Methods / Constructors
+
+- **ctor** `arrayTooLong("TagIndexes", tagIndexesCount, 4096000)`
+- **ctor** `arrayTooLong("Clouds", cloudsCount, 4096000)`
+- **ctor** `arrayTooLong("TagIndexes", this.tagIndexes.length, 4096000)`
+- **ctor** `arrayTooLong("Clouds", this.clouds.length, 4096000)`
+- **method** `Weather clone()`  
+  _public_
+- **ctor** `computeBytesConsumed(buf, elemPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **ctor** `computeBytesConsumed(buf, dictPos)`
+- **method** `int computeBytesConsumed(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `computeBytesConsumed(buf, pos4)`
+- **ctor** `computeBytesConsumed(buf, pos6)`
+- **ctor** `computeBytesConsumed(buf, pos7)`
+- **ctor** `computeBytesConsumed(buf, pos8)`
+- **ctor** `computeBytesConsumed(buf, pos9)`
+- **ctor** `computeBytesConsumed(buf, pos10)`
+- **ctor** `computeBytesConsumed(buf, pos12)`
+- **ctor** `computeBytesConsumed(buf, pos13)`
+- **ctor** `computeBytesConsumed(buf, pos15)`
+- **ctor** `computeBytesConsumed(buf, pos16)`
+- **ctor** `computeBytesConsumed(buf, pos20)`
+- **ctor** `computeBytesConsumed(buf, pos21)`
+- **ctor** `computeBytesConsumed(buf, pos22)`
+- **ctor** `computeBytesConsumed(buf, pos23)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **ctor** `computeBytesConsumed(buffer, pos)`
+- **method** `int computeSize()`  
+  _public_
+- **ctor** `computeSize()`
+- **ctor** `computeSize()`
+- **method** `Weather deserialize(@Nonnull ByteBuf buf, int offset)`  
+  _static_
+- **ctor** `deserialize(buf, offset + 4)`
+- **ctor** `deserialize(buf, offset + 12)`
+- **ctor** `deserialize(buf, elemPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, dictPos)`
+- **ctor** `deserialize(buf, varPos23)`
+- **ctor** `dictionaryTooLarge("Moons", moonsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SunlightDampingMultiplier", sunlightDampingMultiplierCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SunlightColors", sunlightColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SkyTopColors", skyTopColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SkyBottomColors", skyBottomColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SkySunsetColors", skySunsetColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SunColors", sunColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SunScales", sunScalesCount, 4096000)`
+- **ctor** `dictionaryTooLarge("SunGlowColors", sunGlowColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("MoonColors", moonColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("MoonScales", moonScalesCount, 4096000)`
+- **ctor** `dictionaryTooLarge("MoonGlowColors", moonGlowColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("FogColors", fogColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("FogHeightFalloffs", fogHeightFalloffsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("FogDensities", fogDensitiesCount, 4096000)`
+- **ctor** `dictionaryTooLarge("ScreenEffectColors", screenEffectColorsCount, 4096000)`
+- **ctor** `dictionaryTooLarge("ColorFilters", colorFiltersCount, 4096000)`
+- **ctor** `dictionaryTooLarge("WaterTints", waterTintsCount, 4096000)`
+- **method** `boolean equals(Object obj)`  
+  _public_
+- **ctor** `error("Buffer too small: expected at least 126 bytes")`
+- **ctor** `error("Invalid offset for Id")`
+- **ctor** `error("Offset out of bounds for Id")`
+- **ctor** `error("Invalid string length for Id")`
+- **ctor** `error("Id exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Id")`
+- **ctor** `error("Invalid offset for TagIndexes")`
+- **ctor** `error("Offset out of bounds for TagIndexes")`
+- **ctor** `error("Invalid array count for TagIndexes")`
+- **ctor** `error("TagIndexes exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading TagIndexes")`
+- **ctor** `error("Invalid offset for Stars")`
+- **ctor** `error("Offset out of bounds for Stars")`
+- **ctor** `error("Invalid string length for Stars")`
+- **ctor** `error("Stars exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading Stars")`
+- **ctor** `error("Invalid offset for Moons")`
+- **ctor** `error("Offset out of bounds for Moons")`
+- **ctor** `error("Invalid dictionary count for Moons")`
+- **ctor** `error("Moons exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid string length for value")`
+- **ctor** `error("value exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for Clouds")`
+- **ctor** `error("Offset out of bounds for Clouds")`
+- **ctor** `error("Invalid array count for Clouds")`
+- **ctor** `error("Clouds exceeds max length 4096000")`
+- **ctor** `error("Invalid offset for SunlightDampingMultiplier")`
+- **ctor** `error("Offset out of bounds for SunlightDampingMultiplier")`
+- **ctor** `error("Invalid dictionary count for SunlightDampingMultiplier")`
+- **ctor** `error("SunlightDampingMultiplier exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for SunlightColors")`
+- **ctor** `error("Offset out of bounds for SunlightColors")`
+- **ctor** `error("Invalid dictionary count for SunlightColors")`
+- **ctor** `error("SunlightColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for SkyTopColors")`
+- **ctor** `error("Offset out of bounds for SkyTopColors")`
+- **ctor** `error("Invalid dictionary count for SkyTopColors")`
+- **ctor** `error("SkyTopColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for SkyBottomColors")`
+- **ctor** `error("Offset out of bounds for SkyBottomColors")`
+- **ctor** `error("Invalid dictionary count for SkyBottomColors")`
+- **ctor** `error("SkyBottomColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for SkySunsetColors")`
+- **ctor** `error("Offset out of bounds for SkySunsetColors")`
+- **ctor** `error("Invalid dictionary count for SkySunsetColors")`
+- **ctor** `error("SkySunsetColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for SunColors")`
+- **ctor** `error("Offset out of bounds for SunColors")`
+- **ctor** `error("Invalid dictionary count for SunColors")`
+- **ctor** `error("SunColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for SunScales")`
+- **ctor** `error("Offset out of bounds for SunScales")`
+- **ctor** `error("Invalid dictionary count for SunScales")`
+- **ctor** `error("SunScales exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for SunGlowColors")`
+- **ctor** `error("Offset out of bounds for SunGlowColors")`
+- **ctor** `error("Invalid dictionary count for SunGlowColors")`
+- **ctor** `error("SunGlowColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for MoonColors")`
+- **ctor** `error("Offset out of bounds for MoonColors")`
+- **ctor** `error("Invalid dictionary count for MoonColors")`
+- **ctor** `error("MoonColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for MoonScales")`
+- **ctor** `error("Offset out of bounds for MoonScales")`
+- **ctor** `error("Invalid dictionary count for MoonScales")`
+- **ctor** `error("MoonScales exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for MoonGlowColors")`
+- **ctor** `error("Offset out of bounds for MoonGlowColors")`
+- **ctor** `error("Invalid dictionary count for MoonGlowColors")`
+- **ctor** `error("MoonGlowColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for FogColors")`
+- **ctor** `error("Offset out of bounds for FogColors")`
+- **ctor** `error("Invalid dictionary count for FogColors")`
+- **ctor** `error("FogColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for FogHeightFalloffs")`
+- **ctor** `error("Offset out of bounds for FogHeightFalloffs")`
+- **ctor** `error("Invalid dictionary count for FogHeightFalloffs")`
+- **ctor** `error("FogHeightFalloffs exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for FogDensities")`
+- **ctor** `error("Offset out of bounds for FogDensities")`
+- **ctor** `error("Invalid dictionary count for FogDensities")`
+- **ctor** `error("FogDensities exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Buffer overflow reading value")`
+- **ctor** `error("Invalid offset for ScreenEffect")`
+- **ctor** `error("Offset out of bounds for ScreenEffect")`
+- **ctor** `error("Invalid string length for ScreenEffect")`
+- **ctor** `error("ScreenEffect exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading ScreenEffect")`
+- **ctor** `error("Invalid offset for ScreenEffectColors")`
+- **ctor** `error("Offset out of bounds for ScreenEffectColors")`
+- **ctor** `error("Invalid dictionary count for ScreenEffectColors")`
+- **ctor** `error("ScreenEffectColors exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for ColorFilters")`
+- **ctor** `error("Offset out of bounds for ColorFilters")`
+- **ctor** `error("Invalid dictionary count for ColorFilters")`
+- **ctor** `error("ColorFilters exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for WaterTints")`
+- **ctor** `error("Offset out of bounds for WaterTints")`
+- **ctor** `error("Invalid dictionary count for WaterTints")`
+- **ctor** `error("WaterTints exceeds max length 4096000")`
+- **ctor** `error("Buffer overflow reading key")`
+- **ctor** `error("Invalid offset for Particle")`
+- **ctor** `error("Offset out of bounds for Particle")`
+- **ctor** `for(int i = 0; i < tagIndexesCount; i++)`
+- **ctor** `for(int i = 0; i < moonsCount; i++)`
+- **ctor** `for(int i = 0; i < cloudsCount; i++)`
+- **ctor** `for(int i = 0; i < sunlightDampingMultiplierCount; i++)`
+- **ctor** `for(int i = 0; i < sunlightColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skyTopColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skyBottomColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skySunsetColorsCount; i++)`
+- **ctor** `for(int i = 0; i < sunColorsCount; i++)`
+- **ctor** `for(int i = 0; i < sunScalesCount; i++)`
+- **ctor** `for(int i = 0; i < sunGlowColorsCount; i++)`
+- **ctor** `for(int i = 0; i < moonColorsCount; i++)`
+- **ctor** `for(int i = 0; i < moonScalesCount; i++)`
+- **ctor** `for(int i = 0; i < moonGlowColorsCount; i++)`
+- **ctor** `for(int i = 0; i < fogColorsCount; i++)`
+- **ctor** `for(int i = 0; i < fogHeightFalloffsCount; i++)`
+- **ctor** `for(int i = 0; i < fogDensitiesCount; i++)`
+- **ctor** `for(int i = 0; i < screenEffectColorsCount; i++)`
+- **ctor** `for(int i = 0; i < colorFiltersCount; i++)`
+- **ctor** `for(int i = 0; i < waterTintsCount; i++)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < arrLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < dictLen;)`
+- **ctor** `for(int i = 0; i < moonsCount; i++)`
+- **ctor** `for(int i = 0; i < cloudsCount; i++)`
+- **ctor** `for(int i = 0; i < sunlightDampingMultiplierCount; i++)`
+- **ctor** `for(int i = 0; i < sunlightColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skyTopColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skyBottomColorsCount; i++)`
+- **ctor** `for(int i = 0; i < skySunsetColorsCount; i++)`
+- **ctor** `for(int i = 0; i < sunColorsCount; i++)`
+- **ctor** `for(int i = 0; i < sunScalesCount; i++)`
+- **ctor** `for(int i = 0; i < sunGlowColorsCount; i++)`
+- **ctor** `for(int i = 0; i < moonColorsCount; i++)`
+- **ctor** `for(int i = 0; i < moonScalesCount; i++)`
+- **ctor** `for(int i = 0; i < moonGlowColorsCount; i++)`
+- **ctor** `for(int i = 0; i < fogColorsCount; i++)`
+- **ctor** `for(int i = 0; i < fogHeightFalloffsCount; i++)`
+- **ctor** `for(int i = 0; i < fogDensitiesCount; i++)`
+- **ctor** `for(int i = 0; i < screenEffectColorsCount; i++)`
+- **ctor** `for(int i = 0; i < colorFiltersCount; i++)`
+- **ctor** `for(int i = 0; i < waterTintsCount; i++)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getFloatLE(dictPos)`
+- **ctor** `getIntLE(offset + 30)`
+- **ctor** `getIntLE(offset + 34)`
+- **ctor** `getIntLE(varPos1 + varIntLen + i * 4)`
+- **ctor** `getIntLE(offset + 38)`
+- **ctor** `getIntLE(offset + 42)`
+- **ctor** `getIntLE(dictPos)`
+- **ctor** `getIntLE(offset + 46)`
+- **ctor** `getIntLE(offset + 50)`
+- **ctor** `getIntLE(offset + 54)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(offset + 86)`
+- **ctor** `getIntLE(offset + 90)`
+- **ctor** `getIntLE(offset + 94)`
+- **ctor** `getIntLE(offset + 98)`
+- **ctor** `getIntLE(offset + 102)`
+- **ctor** `getIntLE(offset + 106)`
+- **ctor** `getIntLE(offset + 110)`
+- **ctor** `getIntLE(offset + 114)`
+- **ctor** `getIntLE(offset + 118)`
+- **ctor** `getIntLE(offset + 122)`
+- **ctor** `getIntLE(offset + 30)`
+- **ctor** `getIntLE(offset + 34)`
+- **ctor** `getIntLE(offset + 38)`
+- **ctor** `getIntLE(offset + 42)`
+- **ctor** `getIntLE(offset + 46)`
+- **ctor** `getIntLE(offset + 50)`
+- **ctor** `getIntLE(offset + 54)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(offset + 86)`
+- **ctor** `getIntLE(offset + 90)`
+- **ctor** `getIntLE(offset + 94)`
+- **ctor** `getIntLE(offset + 98)`
+- **ctor** `getIntLE(offset + 102)`
+- **ctor** `getIntLE(offset + 106)`
+- **ctor** `getIntLE(offset + 110)`
+- **ctor** `getIntLE(offset + 114)`
+- **ctor** `getIntLE(offset + 118)`
+- **ctor** `getIntLE(offset + 122)`
+- **ctor** `getIntLE(offset + 30)`
+- **ctor** `getIntLE(offset + 34)`
+- **ctor** `getIntLE(offset + 38)`
+- **ctor** `getIntLE(offset + 42)`
+- **ctor** `getIntLE(offset + 46)`
+- **ctor** `getIntLE(offset + 50)`
+- **ctor** `getIntLE(offset + 54)`
+- **ctor** `getIntLE(offset + 58)`
+- **ctor** `getIntLE(offset + 62)`
+- **ctor** `getIntLE(offset + 66)`
+- **ctor** `getIntLE(offset + 70)`
+- **ctor** `getIntLE(offset + 74)`
+- **ctor** `getIntLE(offset + 78)`
+- **ctor** `getIntLE(offset + 82)`
+- **ctor** `getIntLE(offset + 86)`
+- **ctor** `getIntLE(offset + 90)`
+- **ctor** `getIntLE(offset + 94)`
+- **ctor** `getIntLE(offset + 98)`
+- **ctor** `getIntLE(offset + 102)`
+- **ctor** `getIntLE(offset + 106)`
+- **ctor** `getIntLE(offset + 110)`
+- **ctor** `getIntLE(offset + 114)`
+- **ctor** `getIntLE(offset + 118)`
+- **ctor** `getIntLE(offset + 122)`
+- **method** `int hashCode()`  
+  _public_
+- **ctor** `hashCode(this.id)`
+- **ctor** `hashCode(this.tagIndexes)`
+- **ctor** `hashCode(this.stars)`
+- **ctor** `hashCode(this.moons)`
+- **ctor** `hashCode(this.sunlightDampingMultiplier)`
+- **ctor** `hashCode(this.sunlightColors)`
+- **ctor** `hashCode(this.skyTopColors)`
+- **ctor** `hashCode(this.skyBottomColors)`
+- **ctor** `hashCode(this.skySunsetColors)`
+- **ctor** `hashCode(this.sunColors)`
+- **ctor** `hashCode(this.sunScales)`
+- **ctor** `hashCode(this.sunGlowColors)`
+- **ctor** `hashCode(this.moonColors)`
+- **ctor** `hashCode(this.moonScales)`
+- **ctor** `hashCode(this.moonGlowColors)`
+- **ctor** `hashCode(this.fogColors)`
+- **ctor** `hashCode(this.fogHeightFalloffs)`
+- **ctor** `hashCode(this.fogDensities)`
+- **ctor** `hashCode(this.screenEffect)`
+- **ctor** `hashCode(this.screenEffectColors)`
+- **ctor** `hashCode(this.colorFilters)`
+- **ctor** `hashCode(this.waterTints)`
+- **ctor** `hashCode(this.particle)`
+- **ctor** `hashCode(this.fog)`
+- **ctor** `hashCode(this.fogOptions)`
+- **ctor** `if(this.fog != null)`
+- **ctor** `if(this.fogOptions != null)`
+- **ctor** `if(this.id != null)`
+- **ctor** `if(this.tagIndexes != null)`
+- **ctor** `if(this.stars != null)`
+- **ctor** `if(this.clouds != null)`
+- **ctor** `if(this.screenEffect != null)`
+- **ctor** `if(this.particle != null)`
+- **ctor** `if(this.moons != null)`
+- **ctor** `if(this.clouds != null)`
+- **ctor** `if(idOffset < 0)`
+- **ctor** `if(idLen < 0)`
+- **ctor** `if(idLen > 4096000)`
+- **ctor** `if(tagIndexesOffset < 0)`
+- **ctor** `if(tagIndexesCount < 0)`
+- **ctor** `if(tagIndexesCount > 4096000)`
+- **ctor** `if(starsOffset < 0)`
+- **ctor** `if(starsLen < 0)`
+- **ctor** `if(starsLen > 4096000)`
+- **ctor** `if(moonsOffset < 0)`
+- **ctor** `if(moonsCount < 0)`
+- **ctor** `if(moonsCount > 4096000)`
+- **ctor** `if(valueLen < 0)`
+- **ctor** `if(valueLen > 4096000)`
+- **ctor** `if(cloudsOffset < 0)`
+- **ctor** `if(cloudsCount < 0)`
+- **ctor** `if(cloudsCount > 4096000)`
+- **ctor** `if(sunlightDampingMultiplierOffset < 0)`
+- **ctor** `if(sunlightDampingMultiplierCount < 0)`
+- **ctor** `if(sunlightDampingMultiplierCount > 4096000)`
+- **ctor** `if(sunlightColorsOffset < 0)`
+- **ctor** `if(sunlightColorsCount < 0)`
+- **ctor** `if(sunlightColorsCount > 4096000)`
+- **ctor** `if(skyTopColorsOffset < 0)`
+- **ctor** `if(skyTopColorsCount < 0)`
+- **ctor** `if(skyTopColorsCount > 4096000)`
+- **ctor** `if(skyBottomColorsOffset < 0)`
+- **ctor** `if(skyBottomColorsCount < 0)`
+- **ctor** `if(skyBottomColorsCount > 4096000)`
+- **ctor** `if(skySunsetColorsOffset < 0)`
+- **ctor** `if(skySunsetColorsCount < 0)`
+- **ctor** `if(skySunsetColorsCount > 4096000)`
+- **ctor** `if(sunColorsOffset < 0)`
+- **ctor** `if(sunColorsCount < 0)`
+- **ctor** `if(sunColorsCount > 4096000)`
+- **ctor** `if(sunScalesOffset < 0)`
+- **ctor** `if(sunScalesCount < 0)`
+- **ctor** `if(sunScalesCount > 4096000)`
+- **ctor** `if(sunGlowColorsOffset < 0)`
+- **ctor** `if(sunGlowColorsCount < 0)`
+- **ctor** `if(sunGlowColorsCount > 4096000)`
+- **ctor** `if(moonColorsOffset < 0)`
+- **ctor** `if(moonColorsCount < 0)`
+- **ctor** `if(moonColorsCount > 4096000)`
+- **ctor** `if(moonScalesOffset < 0)`
+- **ctor** `if(moonScalesCount < 0)`
+- **ctor** `if(moonScalesCount > 4096000)`
+- **ctor** `if(moonGlowColorsOffset < 0)`
+- **ctor** `if(moonGlowColorsCount < 0)`
+- **ctor** `if(moonGlowColorsCount > 4096000)`
+- **ctor** `if(fogColorsOffset < 0)`
+- **ctor** `if(fogColorsCount < 0)`
+- **ctor** `if(fogColorsCount > 4096000)`
+- **ctor** `if(fogHeightFalloffsOffset < 0)`
+- **ctor** `if(fogHeightFalloffsCount < 0)`
+- **ctor** `if(fogHeightFalloffsCount > 4096000)`
+- **ctor** `if(fogDensitiesOffset < 0)`
+- **ctor** `if(fogDensitiesCount < 0)`
+- **ctor** `if(fogDensitiesCount > 4096000)`
+- **ctor** `if(screenEffectOffset < 0)`
+- **ctor** `if(screenEffectLen < 0)`
+- **ctor** `if(screenEffectLen > 4096000)`
+- **ctor** `if(screenEffectColorsOffset < 0)`
+- **ctor** `if(screenEffectColorsCount < 0)`
+- **ctor** `if(screenEffectColorsCount > 4096000)`
+- **ctor** `if(colorFiltersOffset < 0)`
+- **ctor** `if(colorFiltersCount < 0)`
+- **ctor** `if(colorFiltersCount > 4096000)`
+- **ctor** `if(waterTintsOffset < 0)`
+- **ctor** `if(waterTintsCount < 0)`
+- **ctor** `if(waterTintsCount > 4096000)`
+- **ctor** `if(particleOffset < 0)`
+- **ctor** `if(this.sunlightColors != null)`
+- **ctor** `if(this.skyTopColors != null)`
+- **ctor** `if(this.skyBottomColors != null)`
+- **ctor** `if(this.skySunsetColors != null)`
+- **ctor** `if(this.sunColors != null)`
+- **ctor** `if(this.sunGlowColors != null)`
+- **ctor** `if(this.moonColors != null)`
+- **ctor** `if(this.moonGlowColors != null)`
+- **ctor** `if(this.fogColors != null)`
+- **ctor** `if(this.screenEffectColors != null)`
+- **ctor** `if(this.colorFilters != null)`
+- **ctor** `if(this.waterTints != null)`
+- **ctor** `if(obj instanceof Weather)`
+- **ctor** `length(buf, varPos1)`
+- **ctor** `length(buf, varPos3)`
+- **ctor** `length(buf, dictPos)`
+- **ctor** `length(buf, varPos4)`
+- **ctor** `length(buf, varPos5)`
+- **ctor** `length(buf, varPos6)`
+- **ctor** `length(buf, varPos7)`
+- **ctor** `length(buf, varPos8)`
+- **ctor** `length(buf, varPos9)`
+- **ctor** `length(buf, varPos10)`
+- **ctor** `length(buf, varPos11)`
+- **ctor** `length(buf, varPos12)`
+- **ctor** `length(buf, varPos13)`
+- **ctor** `length(buf, varPos14)`
+- **ctor** `length(buf, varPos15)`
+- **ctor** `length(buf, varPos16)`
+- **ctor** `length(buf, varPos17)`
+- **ctor** `length(buf, varPos18)`
+- **ctor** `length(buf, varPos20)`
+- **ctor** `length(buf, varPos21)`
+- **ctor** `length(buf, varPos22)`
+- **ctor** `length(buf, pos3)`
+- **ctor** `length(buf, pos4)`
+- **ctor** `length(buf, pos5)`
+- **ctor** `length(buf, pos6)`
+- **ctor** `length(buf, pos7)`
+- **ctor** `length(buf, pos8)`
+- **ctor** `length(buf, pos9)`
+- **ctor** `length(buf, pos10)`
+- **ctor** `length(buf, pos11)`
+- **ctor** `length(buf, pos12)`
+- **ctor** `length(buf, pos13)`
+- **ctor** `length(buf, pos14)`
+- **ctor** `length(buf, pos15)`
+- **ctor** `length(buf, pos16)`
+- **ctor** `length(buf, pos17)`
+- **ctor** `length(buf, pos18)`
+- **ctor** `length(buf, pos20)`
+- **ctor** `length(buf, pos21)`
+- **ctor** `length(buf, pos22)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `length(buffer, pos)`
+- **ctor** `negativeLength("Id", idLen)`
+- **ctor** `negativeLength("TagIndexes", tagIndexesCount)`
+- **ctor** `negativeLength("Stars", starsLen)`
+- **ctor** `negativeLength("Moons", moonsCount)`
+- **ctor** `negativeLength("val", valLen)`
+- **ctor** `negativeLength("Clouds", cloudsCount)`
+- **ctor** `negativeLength("SunlightDampingMultiplier", sunlightDampingMultiplierCount)`
+- **ctor** `negativeLength("SunlightColors", sunlightColorsCount)`
+- **ctor** `negativeLength("SkyTopColors", skyTopColorsCount)`
+- **ctor** `negativeLength("SkyBottomColors", skyBottomColorsCount)`
+- **ctor** `negativeLength("SkySunsetColors", skySunsetColorsCount)`
+- **ctor** `negativeLength("SunColors", sunColorsCount)`
+- **ctor** `negativeLength("SunScales", sunScalesCount)`
+- **ctor** `negativeLength("SunGlowColors", sunGlowColorsCount)`
+- **ctor** `negativeLength("MoonColors", moonColorsCount)`
+- **ctor** `negativeLength("MoonScales", moonScalesCount)`
+- **ctor** `negativeLength("MoonGlowColors", moonGlowColorsCount)`
+- **ctor** `negativeLength("FogColors", fogColorsCount)`
+- **ctor** `negativeLength("FogHeightFalloffs", fogHeightFalloffsCount)`
+- **ctor** `negativeLength("FogDensities", fogDensitiesCount)`
+- **ctor** `negativeLength("ScreenEffect", screenEffectLen)`
+- **ctor** `negativeLength("ScreenEffectColors", screenEffectColorsCount)`
+- **ctor** `negativeLength("ColorFilters", colorFiltersCount)`
+- **ctor** `negativeLength("WaterTints", waterTintsCount)`
+- **ctor** `peek(buf, varPos0)`
+- **ctor** `peek(buf, varPos1)`
+- **ctor** `peek(buf, varPos2)`
+- **ctor** `peek(buf, varPos3)`
+- **ctor** `peek(buf, dictPos)`
+- **ctor** `peek(buf, varPos4)`
+- **ctor** `peek(buf, varPos5)`
+- **ctor** `peek(buf, varPos6)`
+- **ctor** `peek(buf, varPos7)`
+- **ctor** `peek(buf, varPos8)`
+- **ctor** `peek(buf, varPos9)`
+- **ctor** `peek(buf, varPos10)`
+- **ctor** `peek(buf, varPos11)`
+- **ctor** `peek(buf, varPos12)`
+- **ctor** `peek(buf, varPos13)`
+- **ctor** `peek(buf, varPos14)`
+- **ctor** `peek(buf, varPos15)`
+- **ctor** `peek(buf, varPos16)`
+- **ctor** `peek(buf, varPos17)`
+- **ctor** `peek(buf, varPos18)`
+- **ctor** `peek(buf, varPos19)`
+- **ctor** `peek(buf, varPos20)`
+- **ctor** `peek(buf, varPos21)`
+- **ctor** `peek(buf, varPos22)`
+- **ctor** `peek(buf, pos0)`
+- **ctor** `peek(buf, pos1)`
+- **ctor** `peek(buf, pos2)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos3)`
+- **ctor** `peek(buf, pos4)`
+- **ctor** `peek(buf, pos5)`
+- **ctor** `peek(buf, pos6)`
+- **ctor** `peek(buf, pos7)`
+- **ctor** `peek(buf, pos8)`
+- **ctor** `peek(buf, pos9)`
+- **ctor** `peek(buf, pos10)`
+- **ctor** `peek(buf, pos11)`
+- **ctor** `peek(buf, pos12)`
+- **ctor** `peek(buf, pos13)`
+- **ctor** `peek(buf, pos14)`
+- **ctor** `peek(buf, pos15)`
+- **ctor** `peek(buf, pos16)`
+- **ctor** `peek(buf, pos17)`
+- **ctor** `peek(buf, pos18)`
+- **ctor** `peek(buf, pos19)`
+- **ctor** `peek(buf, pos20)`
+- **ctor** `peek(buf, pos21)`
+- **ctor** `peek(buf, pos22)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `peek(buffer, pos)`
+- **ctor** `readBytes(buf, offset, 4)`
+- **ctor** `readBytes(buf, offset, 4)`
+- **ctor** `readBytes(buffer, offset, 4)`
+- **ctor** `readVarString(buf, varPos0, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, varPos2, PacketIO.UTF8)`
+- **ctor** `readVarString(buf, dictPos)`
+- **ctor** `readVarString(buf, varPos19, PacketIO.UTF8)`
+- **method** `void serialize(@Nonnull ByteBuf buf)`  
+  _public_
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `serialize(buf)`
+- **ctor** `setIntLE(idOffsetSlot, -1)`
+- **ctor** `setIntLE(tagIndexesOffsetSlot, -1)`
+- **ctor** `setIntLE(starsOffsetSlot, -1)`
+- **ctor** `setIntLE(moonsOffsetSlot, -1)`
+- **ctor** `setIntLE(cloudsOffsetSlot, -1)`
+- **ctor** `setIntLE(sunlightDampingMultiplierOffsetSlot, -1)`
+- **ctor** `setIntLE(sunlightColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(skyTopColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(skyBottomColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(skySunsetColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(sunColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(sunScalesOffsetSlot, -1)`
+- **ctor** `setIntLE(sunGlowColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(moonColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(moonScalesOffsetSlot, -1)`
+- **ctor** `setIntLE(moonGlowColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(fogColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(fogHeightFalloffsOffsetSlot, -1)`
+- **ctor** `setIntLE(fogDensitiesOffsetSlot, -1)`
+- **ctor** `setIntLE(screenEffectOffsetSlot, -1)`
+- **ctor** `setIntLE(screenEffectColorsOffsetSlot, -1)`
+- **ctor** `setIntLE(colorFiltersOffsetSlot, -1)`
+- **ctor** `setIntLE(waterTintsOffsetSlot, -1)`
+- **ctor** `setIntLE(particleOffsetSlot, -1)`
+- **ctor** `stringSize(this.id)`
+- **ctor** `stringSize(this.stars)`
+- **ctor** `stringSize(this.screenEffect)`
+- **ctor** `stringTooLong("Id", idLen, 4096000)`
+- **ctor** `stringTooLong("Stars", starsLen, 4096000)`
+- **ctor** `stringTooLong("val", valLen, 4096000)`
+- **ctor** `stringTooLong("ScreenEffect", screenEffectLen, 4096000)`
+- **method** `ValidationResult validateStructure(@Nonnull ByteBuf buffer, int offset)`  
+  _static_
+- **ctor** `validateStructure(buffer, pos)`
+- **ctor** `validateStructure(buffer, pos)`
+- **method** `public Weather(@Nullable String id, @Nullable int[] tagIndexes, @Nullable String stars, @Nullable Map<Integer, String> moons, @Nullable Cloud[] clouds, @Nullable Map<Float, Float> sunlightDampingMultiplier, @Nullable Map<Float, Color> sunlightColors, @Nullable Map<Float, ColorAlpha> skyTopColors, @Nullable Map<Float, ColorAlpha> skyBottomColors, @Nullable Map<Float, ColorAlpha> skySunsetColors, @Nullable Map<Float, Color> sunColors, @Nullable Map<Float, Float> sunScales, @Nullable Map<Float, ColorAlpha> sunGlowColors, @Nullable Map<Float, ColorAlpha> moonColors, @Nullable Map<Float, Float> moonScales, @Nullable Map<Float, ColorAlpha> moonGlowColors, @Nullable Map<Float, Color> fogColors, @Nullable Map<Float, Float> fogHeightFalloffs, @Nullable Map<Float, Float> fogDensities, @Nullable String screenEffect, @Nullable Map<Float, ColorAlpha> screenEffectColors, @Nullable Map<Float, Color> colorFilters, @Nullable Map<Float, Color> waterTints, @Nullable WeatherParticle particle, @Nullable NearFar fog, @Nullable FogOptions fogOptions)`
+- **method** `public Weather()`
+- **method** `public Weather(@Nonnull Weather other)`
+- **method** `new Weather()`
+- **method** `new Weather()`
+- **ctor** `write(buf, this.tagIndexes.length)`
+- **ctor** `write(buf, this.clouds.length)`
+- **ctor** `writeBytes(nullBits)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(0)`
+- **ctor** `writeIntLE(item)`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writerIndex()`
+- **ctor** `writeVarString(buf, this.id, 4096000)`
+- **ctor** `writeVarString(buf, this.stars, 4096000)`
+- **ctor** `writeVarString(buf, this.screenEffect, 4096000)`
+- **ctor** `writeZero(8)`
+- **ctor** `writeZero(18)`
+
